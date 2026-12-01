@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Entraîneur Animé — 5 Enchaînements Gymnastiques (2A 3B 2C)</title>
+  <title>Entraîneur Animé — 8 Enchaînements Gymnastiques (2A 3B 2C)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -19,7 +19,7 @@
           colors: {
             slate: {
               850: '#151e32',
-              925: '#0b1120',
+              925: '#0a0f1d',
             }
           }
         }
@@ -29,11 +29,10 @@
   <style>
     body {
       font-family: 'Inter', sans-serif;
-      background-color: #0b1120;
+      background-color: #0a0f1d;
       color: #f8fafc;
       overflow-x: hidden;
     }
-    /* Custom subtle scrollbars */
     ::-webkit-scrollbar {
       width: 6px;
       height: 6px;
@@ -48,162 +47,233 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #475569;
     }
-    .canvas-container {
+    .canvas-stage {
       position: relative;
       width: 100%;
       aspect-ratio: 16 / 9;
-      min-height: 290px;
-      max-height: 440px;
+      min-height: 310px;
+      max-height: 460px;
     }
     @media (max-width: 640px) {
-      .canvas-container {
+      .canvas-stage {
         aspect-ratio: 4 / 3;
-        min-height: 260px;
+        min-height: 275px;
       }
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col bg-slate-925 text-slate-100 selection:bg-sky-500 selection:text-white">
+<body class="min-h-screen flex flex-col bg-slate-925 text-slate-100 selection:bg-blue-500 selection:text-white">
 
-  <!-- Top Header -->
-  <header class="border-b border-slate-800/80 bg-slate-900/90 backdrop-blur-md sticky top-0 z-30">
+  <!-- TOP ATHLETIC HEADER -->
+  <header class="border-b border-slate-800/90 bg-slate-900/95 backdrop-blur-md sticky top-0 z-30">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-500 to-blue-600 flex items-center justify-center shadow-lg shadow-sky-500/20 shrink-0">
-          <!-- Gymnast SVG Icon -->
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-emerald-500 flex items-center justify-center shadow-lg shadow-blue-600/20 shrink-0">
           <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="4" r="2" />
-            <path d="M5 8l7 2 7-2" />
-            <path d="M12 10v5" />
-            <path d="M9 21l3-6 3 6" />
+            <path d="M4 9l8 2 8-2" />
+            <path d="M12 11v5" />
+            <path d="M8.5 21l3.5-5 3.5 5" />
           </svg>
         </div>
         <div>
-          <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-white leading-tight">
-            Entraîneur Animé <span class="text-sky-400">2A · 3B · 2C</span>
+          <h1 class="text-base sm:text-lg font-black tracking-tight text-white leading-tight">
+            Coach Gymnastique Sol <span class="text-blue-400">2A · 3B · 2C</span>
           </h1>
           <p class="text-xs text-slate-400">
-            5 enchaînements sahlin fl-7fd · Schémas animés &amp; parcours au sol (12m × 12m)
+            8 Enchaînements complets · Animation anatomique haute précision · Explications biomécaniques
           </p>
         </div>
       </div>
 
-      <!-- Composition Badge Summary -->
-      <div class="flex items-center gap-2 bg-slate-800/80 border border-slate-700/70 px-3 py-1.5 rounded-xl text-xs font-semibold">
-        <span class="text-slate-400 hidden sm:inline">Barème :</span>
-        <span class="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">2 × A</span>
-        <span class="px-2 py-0.5 rounded-md bg-sky-500/15 text-sky-300 border border-sky-500/30">3 × B</span>
-        <span class="px-2 py-0.5 rounded-md bg-amber-500/15 text-amber-300 border border-amber-500/30">2 × C</span>
-        <span class="text-slate-400 ml-1">= 7 éléments</span>
+      <!-- Difficulty & Composition Verifier Badge -->
+      <div class="flex flex-wrap items-center gap-2 bg-slate-850 border border-slate-700/80 px-3 py-1.5 rounded-xl text-xs font-semibold">
+        <span class="inline-flex items-center gap-1 text-emerald-400 font-bold">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+          </svg>
+          Barème Validé :
+        </span>
+        <span class="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-bold">2 × A</span>
+        <span class="px-2 py-0.5 rounded-md bg-blue-500/15 text-blue-300 border border-blue-500/30 font-bold">3 × B</span>
+        <span class="px-2 py-0.5 rounded-md bg-amber-500/15 text-amber-300 border border-amber-500/30 font-bold">2 × C</span>
+        <span class="text-slate-400 hidden md:inline">· 5 Familles gymniques</span>
       </div>
     </div>
   </header>
 
-  <!-- Main Workspace -->
+  <!-- MAIN APPLICATION CONTAINER -->
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-5 space-y-5">
 
-    <!-- Routine Selector Tabs (5 Routines) -->
-    <section aria-label="Sélecteur d'enchaînements" class="space-y-3">
-      <div class="flex items-center justify-between">
-        <h2 class="text-xs font-bold uppercase tracking-wider text-slate-400">
-          1. Khtar l-enchaînement li mnasbek (5 Exemples)
+    <!-- 1. ROUTINE SELECTOR GRID (8 COMPLETE ROUTINES) -->
+    <section aria-label="Sélecteur des 8 enchaînements" class="space-y-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-xs font-extrabold uppercase tracking-wider text-slate-400">
+          1. Choisis ton Enchaînement (8 Exemples Sahlin fl-7fd)
         </h2>
-        <span class="text-xs text-sky-400 font-medium hidden sm:inline">Clique pour changer de chorégraphie</span>
+        <button id="btnToggleSummaryTable" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-blue-300 border border-slate-700 transition flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+          </svg>
+          <span id="summaryTableBtnLabel">Voir le Tableau Récapitulatif (7 éléments)</span>
+        </button>
       </div>
-      <div id="routineTabs" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5">
+
+      <div id="routineTabs" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
         <!-- Populated dynamically by JS -->
       </div>
     </section>
 
-    <!-- Memory Trick Banner (Darija + Français) -->
-    <section class="bg-gradient-to-r from-sky-950/70 via-slate-900 to-indigo-950/60 border border-sky-500/30 rounded-2xl p-4 shadow-lg">
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
-        <div class="space-y-1">
-          <div class="flex items-center gap-2">
-            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-bold bg-sky-500/20 text-sky-300 border border-sky-500/30">
-              <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
-              </svg>
-              Astuce Mémorisation (Sahl fl-7fd)
-            </span>
-            <span id="routineSubtitle" class="text-xs font-medium text-slate-400"></span>
-          </div>
-          <p id="memoryTrickText" class="text-sm sm:text-base font-bold text-white tracking-tight"></p>
-          <p id="memoryDarijaNote" class="text-xs text-slate-300"></p>
+    <!-- COLLAPSIBLE FULL-ROUTINE SUMMARY TABLE -->
+    <section id="summaryTableSection" class="hidden bg-slate-900 border border-slate-700/80 rounded-2xl overflow-hidden shadow-xl">
+      <div class="px-4 py-3 bg-slate-850 border-b border-slate-800 flex items-center justify-between">
+        <div>
+          <h3 id="summaryTableTitle" class="text-sm font-bold text-white">Tableau Récapitulatif de l'Enchaînement</h3>
+          <p class="text-xs text-slate-400">Vue d'ensemble des 7 éléments codifiés, familles gymniques et liaisons</p>
         </div>
-        <div class="flex items-center gap-2 shrink-0">
-          <button id="btnToggleStickFigure" class="px-3 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition flex items-center gap-1.5" title="Afficher les repères articulaires et angles">
-            <svg class="w-4 h-4 text-sky-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-              <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+        <button id="btnCloseSummaryTable" class="text-xs font-semibold text-slate-400 hover:text-white px-2.5 py-1 rounded-lg bg-slate-800">Fermer ✕</button>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="bg-slate-950/60 text-slate-400 border-b border-slate-800 text-[11px] uppercase tracking-wider">
+              <th class="py-2.5 px-3 font-bold">#</th>
+              <th class="py-2.5 px-3 font-bold">Élément Gymnique</th>
+              <th class="py-2.5 px-3 font-bold text-center">Niveau</th>
+              <th class="py-2.5 px-3 font-bold">Famille</th>
+              <th class="py-2.5 px-3 font-bold">Liaison / Trajet</th>
+              <th class="py-2.5 px-3 font-bold">Critère Clé Jury</th>
+            </tr>
+          </thead>
+          <tbody id="summaryTableBody" class="divide-y divide-slate-800/70">
+            <!-- Populated dynamically -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- MEMORY FORMULA BANNER -->
+    <section class="bg-gradient-to-r from-blue-950/80 via-slate-900 to-emerald-950/50 border border-blue-500/30 rounded-2xl p-4 shadow-lg">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <div class="space-y-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-blue-500/20 text-blue-300 border border-blue-500/40">
+              🧠 Méthode de Mémorisation Express (5 min)
+            </span>
+            <span id="routineTitleBadge" class="text-xs font-bold text-emerald-300"></span>
+          </div>
+          <p id="memoryFormulaText" class="text-sm sm:text-base font-extrabold text-white tracking-tight"></p>
+          <p id="memoryDarijaExplanation" class="text-xs sm:text-sm text-slate-300 leading-relaxed"></p>
+        </div>
+
+        <!-- Visual Overlays Toggles -->
+        <div class="flex flex-wrap items-center gap-2 shrink-0">
+          <button id="btnToggleGhost" class="px-3 py-2 rounded-xl text-xs font-bold bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/40 transition flex items-center gap-1.5" title="Afficher la silhouette repère de la position idéale à atteindre">
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
             </svg>
-            <span id="jointsLabel">Repères: ON</span>
+            <span id="ghostLabel">Silhouette Repère: ON</span>
+          </button>
+
+          <button id="btnToggleTrajectory" class="px-3 py-2 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-blue-300 border border-slate-700 transition flex items-center gap-1.5" title="Afficher la trajectoire du centre de gravité">
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+            </svg>
+            <span id="trajLabel">Trajectoire: ON</span>
           </button>
         </div>
       </div>
     </section>
 
-    <!-- Main Visual Stage: Side-View Biomechanical Canvas + Top-Down 12x12m Floor Map -->
+    <!-- 2. ANATOMICAL ANIMATION STAGE (LEFT 8 COLS) + 12x12m PRATICABLE MAP (RIGHT 4 COLS) -->
     <section class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
 
-      <!-- Left / Main: Articulated Gymnast Animation Canvas (8 cols) -->
+      <!-- LEFT: ULTRA-CLEAR ANATOMICAL SIDE-VIEW CANVAS -->
       <div class="lg:col-span-8 bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col shadow-xl">
-        <!-- Stage Top Overlay Bar -->
+        <!-- Active Element Header Bar -->
         <div class="px-4 py-3 bg-slate-850 border-b border-slate-800 flex flex-wrap items-center justify-between gap-2">
-          <div class="flex items-center gap-2.5">
-            <span id="activeStepBadge" class="w-7 h-7 rounded-lg bg-sky-500 text-slate-950 font-extrabold text-sm flex items-center justify-center shadow">1</span>
+          <div class="flex items-center gap-3">
+            <span id="activeStepNumber" class="w-8 h-8 rounded-xl bg-blue-600 text-white font-black text-sm flex items-center justify-center shadow-md shadow-blue-600/30">1</span>
             <div>
-              <div class="flex items-center gap-2">
-                <h3 id="activeMoveTitle" class="text-sm sm:text-base font-bold text-white">Roulade avant groupée</h3>
-                <span id="activeMoveDifficulty" class="px-2 py-0.5 rounded text-xs font-extrabold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">A</span>
+              <div class="flex flex-wrap items-center gap-2">
+                <h3 id="activeMoveTitle" class="text-sm sm:text-base font-extrabold text-white">Planche faciale 2s</h3>
+                <span id="activeMoveDiff" class="px-2 py-0.5 rounded-md text-xs font-extrabold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">Niveau A</span>
+                <span id="activeMoveFamily" class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-800 text-slate-300 border border-slate-700">Équilibre</span>
               </div>
-              <p id="activeMoveLocation" class="text-xs text-slate-400">Diagonale 1 (Aller)</p>
+              <p id="activeMoveLocation" class="text-xs text-slate-400 mt-0.5">Diagonale 1 · Départ calme</p>
             </div>
           </div>
 
-          <!-- Hold / Phase Indicator Pill -->
-          <div id="phaseBadge" class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-800 text-sky-300 border border-slate-700">
-            Phase : Exécution
+          <div id="canvasPhasePill" class="px-3 py-1 rounded-full text-xs font-bold bg-blue-500/15 text-blue-300 border border-blue-500/30">
+            Phase 2 : Position Clé
           </div>
         </div>
 
-        <!-- Canvas Wrapper -->
-        <div class="canvas-container bg-slate-950 relative select-none">
+        <!-- Anatomical HTML5 Canvas Stage -->
+        <div class="canvas-stage bg-slate-950 relative select-none">
           <canvas id="gymCanvas" class="w-full h-full block"></canvas>
 
-          <!-- Floating Coach Cue Bottom Overlay -->
-          <div class="absolute bottom-3 left-3 right-3 pointer-events-none flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-            <div class="bg-slate-900/90 backdrop-blur-md border border-slate-700/80 rounded-xl px-3.5 py-2 max-w-xl shadow-lg">
-              <div class="text-[11px] font-bold uppercase tracking-wider text-sky-400 mb-0.5">Conseil Coach / Exécution</div>
-              <p id="activeMoveTip" class="text-xs sm:text-sm text-slate-100 leading-snug">
-                Menton collé à la poitrine, dos rond, pousser fort sur les jambes sans poser la tête.
-              </p>
-            </div>
+          <!-- Top-Left Gaze & Alignment Legend -->
+          <div class="absolute top-3 left-3 pointer-events-none flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-1 rounded-lg bg-slate-900/85 backdrop-blur-sm border border-slate-700/80 text-[11px] font-semibold text-slate-300 flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+              Regard &amp; Tête
+            </span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-900/85 backdrop-blur-sm border border-slate-700/80 text-[11px] font-semibold text-emerald-300 flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              Repère Idéal
+            </span>
+          </div>
 
-            <!-- Hold Countdown Pill (visible during 2s/3s holds) -->
-            <div id="holdOverlay" class="hidden bg-amber-500/95 text-slate-950 font-extrabold px-3.5 py-2 rounded-xl shadow-lg text-xs sm:text-sm items-center gap-2 self-start sm:self-end">
-              <span class="w-2.5 h-2.5 rounded-full bg-slate-950 animate-ping"></span>
-              <span id="holdOverlayText">Maintien : 2.0s</span>
+          <!-- Top-Right Live Hold Timer Pill -->
+          <div id="holdBadge" class="hidden absolute top-3 right-3 pointer-events-none bg-amber-500 text-slate-950 font-black px-3.5 py-1.5 rounded-xl shadow-lg text-xs sm:text-sm items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-slate-950 animate-ping"></span>
+            <span id="holdBadgeText">Maintien : 2.0s / 2.0s</span>
+          </div>
+
+          <!-- Bottom Quick Biomechanical Cue -->
+          <div class="absolute bottom-3 left-3 right-3 pointer-events-none">
+            <div class="bg-slate-900/90 backdrop-blur-md border border-slate-700/80 rounded-xl px-3.5 py-2 shadow-lg">
+              <div class="flex items-center justify-between gap-2 mb-0.5">
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-blue-400">Point Technique &amp; Regard</span>
+                <span id="activeGazeCue" class="text-[11px] font-bold text-amber-300">👁 Regard : Horizon devant</span>
+              </div>
+              <p id="activeQuickCue" class="text-xs sm:text-sm text-slate-100 leading-snug"></p>
             </div>
           </div>
         </div>
 
-        <!-- Playback Controls Bar -->
+        <!-- INTERACTIVE PLAYBACK & PHASE JUMP CONTROLS -->
         <div class="p-3.5 bg-slate-850 border-t border-slate-800 space-y-3">
-          <!-- Interactive Scrubber Bar -->
-          <div class="flex items-center gap-3">
-            <span id="stepProgressLabel" class="text-xs font-mono text-slate-400 w-14 text-right">1 / 7</span>
-            <div id="scrubberTrack" class="flex-1 h-2.5 bg-slate-800 rounded-full overflow-hidden cursor-pointer relative group" title="Cliquer pour avancer dans l'élément">
-              <div id="scrubberFill" class="h-full bg-gradient-to-r from-sky-500 to-blue-400 rounded-full transition-all duration-75" style="width: 0%"></div>
+          <!-- Direct Phase Jump Buttons -->
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Aller à la phase :</span>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <button data-phase="0.12" class="phase-jump-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-slate-800 hover:bg-blue-600 hover:text-white text-slate-200 border border-slate-700 transition">
+                1. Préparation / Impulsion
+              </button>
+              <button data-phase="0.50" class="phase-jump-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-emerald-500/15 hover:bg-emerald-500 hover:text-slate-950 text-emerald-300 border border-emerald-500/40 transition">
+                2. Position Clé / Maintien
+              </button>
+              <button data-phase="0.88" class="phase-jump-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-slate-800 hover:bg-blue-600 hover:text-white text-slate-200 border border-slate-700 transition">
+                3. Réception / Liaison
+              </button>
             </div>
-            <span id="percentLabel" class="text-xs font-mono text-slate-400 w-10">0%</span>
           </div>
 
-          <!-- Buttons Row -->
+          <!-- Timeline Scrubber Bar -->
+          <div class="flex items-center gap-3">
+            <span id="stepRatioLabel" class="text-xs font-mono font-bold text-slate-300 w-12 text-right">1 / 7</span>
+            <div id="scrubberTrack" class="flex-1 h-3 bg-slate-800 rounded-full overflow-hidden cursor-pointer relative border border-slate-700/60" title="Cliquer ou glisser pour explorer le mouvement">
+              <div id="scrubberFill" class="h-full bg-gradient-to-r from-blue-500 via-sky-400 to-emerald-400 rounded-full" style="width: 0%"></div>
+            </div>
+            <span id="percentText" class="text-xs font-mono font-bold text-slate-300 w-10">0%</span>
+          </div>
+
+          <!-- Main Transport & Speed Controls -->
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <!-- Transport Buttons -->
             <div class="flex items-center gap-1.5">
-              <button id="btnRestart" class="p-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 active:scale-95 text-slate-200 border border-slate-700 transition" title="Recommencer depuis le début">
+              <button id="btnRestart" class="p-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 active:scale-95 text-slate-200 border border-slate-700 transition" title="Recommencer l'enchaînement">
                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
                 </svg>
@@ -215,14 +285,14 @@
                 </svg>
               </button>
 
-              <button id="btnPlayPause" class="px-4 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 active:scale-95 text-slate-950 font-bold text-xs sm:text-sm flex items-center gap-2 shadow-lg shadow-sky-500/20 transition">
+              <button id="btnPlayPause" class="px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 active:scale-95 text-white font-extrabold text-xs sm:text-sm flex items-center gap-2 shadow-lg shadow-blue-600/25 transition">
                 <svg id="iconPlay" class="w-4 h-4 hidden" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M8 5v14l11-7z" />
                 </svg>
                 <svg id="iconPause" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
                 </svg>
-                <span id="playPauseText">Pause</span>
+                <span id="playPauseLabel">Pause</span>
               </button>
 
               <button id="btnNext" class="p-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 active:scale-95 text-slate-200 border border-slate-700 transition" title="Élément suivant">
@@ -232,78 +302,147 @@
               </button>
             </div>
 
-            <!-- Loop Step & Speed Controls -->
             <div class="flex flex-wrap items-center gap-2">
-              <button id="btnLoopStep" class="px-3 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition flex items-center gap-1.5" title="Répéter en boucle l'élément actuel pour s'entraîner">
-                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h5M20 20v-5h-5M4 9a9 9 0 0114.13-3.36L20 7M20 15a9 9 0 01-14.13 3.36L4 17" />
-                </svg>
-                <span>Boucle étape : <strong id="loopStatusText" class="text-slate-400">OFF</strong></span>
-              </button>
+              <label class="px-3 py-2 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 cursor-pointer flex items-center gap-2 select-none transition">
+                <input id="chkLoopStep" type="checkbox" class="rounded text-blue-500 focus:ring-0 bg-slate-900 border-slate-600" />
+                <span>Boucler cet élément</span>
+              </label>
 
-              <div class="flex items-center bg-slate-800 border border-slate-700 rounded-xl p-1 text-xs font-semibold">
-                <button data-speed="0.5" class="speed-btn px-2.5 py-1 rounded-lg text-slate-400 hover:text-white transition">0.5× Ralenti</button>
-                <button data-speed="1" class="speed-btn px-2.5 py-1 rounded-lg bg-sky-500 text-slate-950 font-bold transition">1.0×</button>
-                <button data-speed="1.25" class="speed-btn px-2.5 py-1 rounded-lg text-slate-400 hover:text-white transition">1.25×</button>
+              <div class="flex items-center bg-slate-800 border border-slate-700 rounded-xl p-1 text-xs font-bold">
+                <button data-speed="0.25" class="speed-btn px-2 py-1 rounded-lg text-slate-400 hover:text-white transition">0.25×</button>
+                <button data-speed="0.5" class="speed-btn px-2 py-1 rounded-lg text-slate-400 hover:text-white transition">0.5×</button>
+                <button data-speed="1" class="speed-btn px-2.5 py-1 rounded-lg bg-blue-600 text-white transition">1.0×</button>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Right: Top-Down 12m x 12m Floor Mat Trajectory Map (4 cols) -->
+      <!-- RIGHT: TOP-DOWN 12m x 12m PRATICABLE MAP -->
       <div class="lg:col-span-4 bg-slate-900 border border-slate-800 rounded-2xl p-4 flex flex-col justify-between shadow-xl">
         <div class="space-y-1 mb-3">
           <div class="flex items-center justify-between">
-            <h3 class="text-sm font-bold text-white flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-full bg-sky-400"></span>
-              Plan du Praticable (12m × 12m)
+            <h3 class="text-sm font-extrabold text-white flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-blue-400"></span>
+              Praticable 12m × 12m
             </h3>
-            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">Vue de dessus</span>
+            <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">Vue de dessus</span>
           </div>
           <p class="text-xs text-slate-400">
-            Suis le trajet sur le tapis pour ne jamais te tromper de direction devant le jury.
+            Orientation et parcours exact des 7 éléments sur le tapis réglementaire.
           </p>
         </div>
 
-        <!-- Square Responsive Floor Mat Canvas -->
         <div class="w-full max-w-[300px] mx-auto aspect-square relative rounded-xl overflow-hidden border border-slate-700/80 bg-slate-950 shadow-inner">
           <canvas id="mapCanvas" class="w-full h-full block"></canvas>
         </div>
 
-        <!-- Map Legend -->
-        <div class="mt-3 pt-3 border-t border-slate-800 grid grid-cols-3 gap-2 text-[11px] text-slate-300">
-          <div class="flex items-center gap-1.5">
-            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0"></span>
-            <span>Départ (Salut)</span>
+        <div class="mt-3 pt-3 border-t border-slate-800 space-y-2">
+          <div class="grid grid-cols-3 gap-2 text-[11px] text-slate-300 font-medium">
+            <div class="flex items-center gap-1.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0"></span>
+              <span>Départ</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-blue-400 shrink-0"></span>
+              <span>Gymnaste</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-rose-400 shrink-0"></span>
+              <span>Arrivée</span>
+            </div>
           </div>
-          <div class="flex items-center gap-1.5">
-            <span class="w-2.5 h-2.5 rounded-full bg-sky-400 shrink-0"></span>
-            <span>Position actuelle</span>
-          </div>
-          <div class="flex items-center gap-1.5">
-            <span class="w-2.5 h-2.5 rounded-full bg-rose-400 shrink-0"></span>
-            <span>Arrivée (Fin)</span>
+          <div id="mapLineInfo" class="text-xs text-center font-semibold text-blue-300 bg-blue-950/50 border border-blue-500/20 rounded-lg py-1.5 px-2">
+            Ligne active : Diagonale 1
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Interactive 7-Step Timeline Cards -->
-    <section aria-label="Chronologie des 7 éléments" class="space-y-3 pb-6">
+    <!-- 3. CLICKABLE 7-STEP TIMELINE PILLS -->
+    <section aria-label="Chronologie des 7 éléments" class="space-y-2.5">
       <div class="flex flex-wrap items-center justify-between gap-2">
-        <h2 class="text-xs font-bold uppercase tracking-wider text-slate-400">
-          2. Les 7 Étapes de l'enchaînement (Clique sur une carte pour réviser l'élément)
+        <h2 class="text-xs font-extrabold uppercase tracking-wider text-slate-400">
+          2. Chronologie des 7 Éléments (Clique sur une étape pour l'étudier)
         </h2>
-        <div class="flex items-center gap-3 text-xs text-slate-400">
-          <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-400"></span> Niveau A</span>
-          <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-sky-400"></span> Niveau B</span>
-          <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-amber-400"></span> Niveau C</span>
+        <div class="flex items-center gap-3 text-xs font-semibold text-slate-400">
+          <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-400"></span> A (2)</span>
+          <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-blue-400"></span> B (3)</span>
+          <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-amber-400"></span> C (2)</span>
         </div>
       </div>
 
-      <div id="stepCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-7 gap-3">
-        <!-- Populated dynamically by JS -->
+      <div id="stepPillsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-7 gap-2.5">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+    <!-- 4. DEEP STEP-BY-STEP BIOMECHANICAL & JURY BREAKDOWN PANEL -->
+    <section aria-label="Explication détaillée de l'élément actif" class="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-6 shadow-xl space-y-5 pb-8">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-blue-400">3. Fiche Technique Détaillée</span>
+          <h3 id="detailHeaderTitle" class="text-lg sm:text-xl font-black text-white mt-0.5">
+            Élément 1 : Planche faciale 2s (Niveau A)
+          </h3>
+        </div>
+        <div id="detailFamilyPill" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-800 text-slate-200 border border-slate-700">
+          Famille : Équilibre
+        </div>
+      </div>
+
+      <!-- 4 Structured Pedagogical Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+        <!-- Card A: Préparation & Liaison d'entrée -->
+        <div class="bg-slate-850/90 border border-slate-800 rounded-2xl p-4 space-y-2">
+          <div class="flex items-center gap-2 text-blue-400 font-extrabold text-xs uppercase tracking-wider">
+            <span class="w-6 h-6 rounded-lg bg-blue-500/15 flex items-center justify-center">🔗</span>
+            Préparation &amp; Liaison d'Entrée
+          </div>
+          <p id="detailPrepText" class="text-xs sm:text-sm text-slate-200 leading-relaxed"></p>
+        </div>
+
+        <!-- Card B: Critères de Réussite Jury -->
+        <div class="bg-slate-850/90 border border-emerald-500/25 rounded-2xl p-4 space-y-2">
+          <div class="flex items-center gap-2 text-emerald-400 font-extrabold text-xs uppercase tracking-wider">
+            <span class="w-6 h-6 rounded-lg bg-emerald-500/15 flex items-center justify-center">✅</span>
+            Critères de Réussite Jury (Note max)
+          </div>
+          <p id="detailJuryText" class="text-xs sm:text-sm text-slate-200 leading-relaxed"></p>
+        </div>
+
+        <!-- Card C: Exécution Biomécanique Étape par Étape (Full Width on md+) -->
+        <div class="md:col-span-2 bg-slate-850/90 border border-slate-800 rounded-2xl p-4 space-y-3">
+          <div class="flex items-center gap-2 text-sky-300 font-extrabold text-xs uppercase tracking-wider">
+            <span class="w-6 h-6 rounded-lg bg-sky-500/15 flex items-center justify-center">⚙️</span>
+            Exécution Biomécanique Étape par Étape
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3 space-y-1">
+              <div class="text-xs font-extrabold text-blue-400">Étape 1 · Placement &amp; Impulsion</div>
+              <p id="detailStep1" class="text-xs text-slate-300 leading-relaxed"></p>
+            </div>
+            <div class="bg-slate-900/90 border border-emerald-500/30 rounded-xl p-3 space-y-1">
+              <div class="text-xs font-extrabold text-emerald-400">Étape 2 · Phase Principale / Alignement</div>
+              <p id="detailStep2" class="text-xs text-slate-200 leading-relaxed"></p>
+            </div>
+            <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3 space-y-1">
+              <div class="text-xs font-extrabold text-amber-300">Étape 3 · Reprise d'Appuis / Réception</div>
+              <p id="detailStep3" class="text-xs text-slate-300 leading-relaxed"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card D: Fautes Fréquentes & Pénalités -->
+        <div class="md:col-span-2 bg-rose-950/25 border border-rose-500/30 rounded-2xl p-4 space-y-1.5">
+          <div class="flex items-center gap-2 text-rose-400 font-extrabold text-xs uppercase tracking-wider">
+            <span class="w-6 h-6 rounded-lg bg-rose-500/15 flex items-center justify-center">⚠️</span>
+            Fautes Fréquentes &amp; Pénalités à Éviter (-0.10 à -0.50 pts)
+          </div>
+          <p id="detailFaultsText" class="text-xs sm:text-sm text-rose-100/90 leading-relaxed"></p>
+        </div>
+
       </div>
     </section>
 
@@ -312,458 +451,839 @@
   <script>
     /**
      * ============================================================================
-     * DATA: 5 EASY-TO-MEMORIZE GYMNASTICS FLOOR ROUTINES (2A + 3B + 2C = 7 MOVES)
+     * DATA: 8 COMPLETE 7-ELEMENT GYMNASTICS FLOOR ROUTINES (EXACT 2A + 3B + 2C)
      * ============================================================================
      */
     const ROUTINES = [
       {
         id: 1,
-        shortTitle: "Ex 1 : Ligne Miroir",
+        shortTitle: "Ex 1 : La Ligne Miroir",
+        tag: "Symétrique",
         title: "Ex 1 : La Ligne Miroir (Symétrique)",
-        subtitle: "Structure symétrique Aller-Retour",
-        memoryTrick: "2 Avant (A+C) → Saut 360° (B) → ATR (B) → 2 Arrière (A+C) → Rondade (B)",
-        darijaNote: "Sahl bzaf : katmchi b 2 roulades l-gddam, katdour 360°, katrje3 b ATR o 2 roulades l-lour, o katsali b Rondade !",
-        // Normalized floor coordinates (0..1) for the 12x12m mat path
+        formula: "Planche (A) → Roulade avant (A) → Saut 360° (B) → ATR 2s (B) → Plongée (C) → Roulade arrière piquée (C) → Rondade (B)",
+        darijaNote: "Sahl bzaf fl-7fd : katbda hady b Planche + Roulade, katdour 360° + ATR f l-west, o katsali b 2 C mjehdin (Plongée + Piquée) o Rondade !",
         pathPoints: [
-          { x: 0.14, y: 0.86 }, // Start corner
-          { x: 0.48, y: 0.52 }, // Move 1 end
-          { x: 0.84, y: 0.16 }, // Move 2 end (top-right)
-          { x: 0.84, y: 0.16 }, // Move 3 (360 jump in place / turn)
-          { x: 0.64, y: 0.36 }, // Move 4 (ATR)
-          { x: 0.42, y: 0.58 }, // Move 5 (Roulade arrière)
-          { x: 0.20, y: 0.80 }, // Move 6 (Roulade arrière piquée)
-          { x: 0.84, y: 0.84 }  // Move 7 (Rondade diagonal 3)
+          { x: 0.14, y: 0.86 }, // Start
+          { x: 0.45, y: 0.55 }, // 1. Planche
+          { x: 0.84, y: 0.16 }, // 2. Roulade avant
+          { x: 0.84, y: 0.16 }, // 3. Saut 360
+          { x: 0.62, y: 0.38 }, // 4. ATR 2s
+          { x: 0.38, y: 0.62 }, // 5. Plongée
+          { x: 0.18, y: 0.82 }, // 6. Roulade arrière piquée
+          { x: 0.85, y: 0.85 }  // 7. Rondade
         ],
         moves: [
           {
-            step: 1,
-            name: "Roulade avant groupée",
-            diff: "A",
-            type: "roll_fwd",
-            location: "Diagonale 1 (Aller)",
-            hold: 0,
-            duration: 2.6,
-            tip: "Menton collé à la poitrine, pose la nuque (jamais le sommet du crâne), attrape tes tibias et relève-toi sans les mains."
+            step: 1, name: "Planche faciale 2s", diff: "A", family: "Équilibre",
+            type: "t_scale", location: "Diagonale 1 (Départ)", hold: 2.0, duration: 3.8,
+            gaze: "Horizon devant (fixe)",
+            quickCue: "Buste horizontal parallèle au sol, jambe libre tendue à hauteur de hanche, bras ouverts ou aux oreilles pendant 2s.",
+            prep: "Depuis le salut à l'angle du praticable, fais un grand pas en avant sur la jambe d'appui en ouvrant les bras sur les côtés pour stabiliser le bassin.",
+            step1: "Verrouille le genou de la jambe d'appui au sol et engage les abdominaux avant de basculer le buste.",
+            step2: "Incline le buste à 90° en montant simultanément la jambe arrière tendue (forme un T parfait) et compte '1001, 1002'.",
+            step3: "Redresse le buste en posant le pied arrière vers l'avant pour enchaîner directement sur la pose des mains de la roulade.",
+            jury: "Maintien immobile de 2 secondes minimum, buste et jambe arrière à l'horizontale (90°), genoux parfaitement tendus et pointes de pieds tirées.",
+            faults: "Maintien inférieur à 2s (-0.30 pt), jambe libre trop basse sous l'horizontale (-0.10 à -0.20 pt), genou d'appui fléchi (-0.10 pt)."
           },
           {
-            step: 2,
-            name: "Roulade avant sautée (plongée)",
-            diff: "C",
-            type: "dive_roll",
-            location: "Diagonale 1 (Suite)",
-            hold: 0,
-            duration: 2.9,
-            tip: "Impulsion dynamique des deux pieds vers l'avant-haut, phase d'envol visible corps tendu avant d'amortir avec les bras."
+            step: 2, name: "Roulade avant groupée", diff: "A", family: "Rotation avant",
+            type: "roll_fwd", location: "Diagonale 1 (Suite)", hold: 0, duration: 2.6,
+            gaze: "Menton collé au sternum",
+            quickCue: "Pose les mains largeur d'épaules, rentre la tête pour poser la nuque, attrape tes tibias et relève-toi sans les mains.",
+            prep: "Dans la continuité du redressement de la planche, fléchis les jambes et pose les mains à plat devant toi sans arrêt.",
+            step1: "Pousse sur les deux jambes en fléchissant les bras pour amortir et enrouler la nuque (jamais le sommet du crâne).",
+            step2: "Garde le dos bien rond et attrape tes tibias avec les mains pour accélérer la rotation groupée.",
+            step3: "Projette les épaules et les bras vers l'avant-haut pour te relever debout en équilibre sans poser les mains au sol.",
+            jury: "Enroulement continu de la colonne vertébrale, jambes serrées pendant toute la rotation et relever dynamique sans appui des mains.",
+            faults: "Pose du sommet de la tête au sol (-0.30 pt), jambes croisées ou écartées (-0.10 pt), aide des mains au sol pour se relever (-0.30 pt)."
           },
           {
-            step: 3,
-            name: "Saut tour complet 360°",
-            diff: "B",
-            type: "jump_360",
-            location: "Angle haut (Demi-tour)",
-            hold: 0,
-            duration: 2.4,
-            tip: "Pousse fort sur les pointes de pieds, bras tirés vers le haut, tourne d'un bloc (360°) et réceptionne jambes fléchies stables."
+            step: 3, name: "Saut tour complet 360°", diff: "B", family: "Sauts gymniques",
+            type: "jump_360", location: "Angle haut (Pivot)", hold: 0, duration: 2.5,
+            gaze: "Horizon (repère visuel)",
+            quickCue: "Impulsion verticale explosive bras aux oreilles, rotation complète de 360° corps gainé, réception souple stabilisée.",
+            prep: "En fin de roulade avant, utilise le relever dynamique pour fléchir brièvement les genoux et déclencher l'appel vertical.",
+            step1: "Pousse fortement sur les pointes de pieds en lançant les bras tendus vers le plafond.",
+            step2: "Gaine tout le corps (abdos et fessiers serrés) et tourne d'un seul bloc sur 360° en gardant la tête droite.",
+            step3: "Amortis la réception par une flexion contrôlée des chevilles et des genoux, bras ouverts à l'horizontale pour fixer.",
+            jury: "Rotation complète de 360° réalisée intégralement en l'air, alignement vertical du tronc et réception immobile sans sursaut.",
+            faults: "Rotation incomplète terminée au sol (-0.20 à -0.30 pt), déséquilibre ou pas supplémentaire à la réception (-0.10 à -0.30 pt)."
           },
           {
-            step: 4,
-            name: "ATR (Appui Tendu Renversé) 2s",
-            diff: "B",
-            type: "handstand",
-            location: "Diagonale 2 (Retour)",
-            hold: 2.0,
-            duration: 4.2,
-            tip: "Mains largeur d'épaules, regarde tes mains, serre les abdos et les fessiers pour aligner poignets-épaules-bassin-pieds pendant 2s."
+            step: 4, name: "ATR (Appui Tendu Renversé) 2s", diff: "B", family: "Renversement",
+            type: "handstand", location: "Diagonale 2 (Retour)", hold: 2.0, duration: 4.3,
+            gaze: "Entre les deux mains",
+            quickCue: "Fente longue, pose des mains largeur d'épaules, alignement vertical parfait (poignets-épaules-bassin-pieds) tenu 2s.",
+            prep: "Après le 360°, fais un demi-tour fluide vers le centre du tapis et engage une fente avant profonde bras aux oreilles.",
+            step1: "Pose les mains loin devant le pied d'appui en lançant la jambe arrière tendue vers la verticale.",
+            step2: "Serre les deux jambes à la verticale, repousse le sol avec les épaules (grandissement) et tiens 2 secondes immobiles.",
+            step3: "Redescends une jambe après l'autre en fente avant contrôlée, buste droit et bras levés.",
+            jury: "Verticalité stricte (180°) sans cambrure lombaire, jambes jointes et tendues, maintien fixe de 2 secondes complètes.",
+            faults: "Temps de maintien inférieur à 2s (-0.30 pt), dos creusé ('banane') ou jambes écartées (-0.10 à -0.20 pt), marche sur les mains (-0.20 pt)."
           },
           {
-            step: 5,
-            name: "Roulade arrière simple",
-            diff: "A",
-            type: "roll_bwd",
-            location: "Diagonale 2 (Suite)",
-            hold: 0,
-            duration: 2.6,
-            tip: "Assieds-toi près des talons, mains à plat à côté des oreilles (paumes au plafond), pousse fort avec les bras pour dégager la tête."
+            step: 5, name: "Roulade avant sautée (Plongée)", diff: "C", family: "Rotation avant",
+            type: "dive_roll", location: "Diagonale 2 (Suite)", hold: 0, duration: 3.0,
+            gaze: "Vers les mains puis sternum",
+            quickCue: "Impulsion des deux pieds vers l'avant-haut, phase d'envol visible corps tendu avant d'amortir sur les bras et enrouler.",
+            prep: "Depuis la fente de descente d'ATR, enchaîne deux pas chassés dynamiques pour prendre de la vitesse sur la diagonale.",
+            step1: "Prends appel pieds joints en projetant les hanches vers le haut et l'avant (trajectoire parabolique).",
+            step2: "Maintiens le corps gainé et tendu pendant la phase aérienne, puis pose les mains loin devant en fléchissant les coudes.",
+            step3: "Rentre la tête au dernier moment pour enrouler la nuque et le dos rond jusqu'au relever debout.",
+            jury: "Phase d'envol réelle et ample avant le contact des mains au sol, amorti souple des bras et relever sans arrêt.",
+            faults: "Absence d'envol (mains posées avant de quitter le sol = déclassé en roulade A), chute lourde sur le dos (-0.30 pt)."
           },
           {
-            step: 6,
-            name: "Roulade arrière piquée",
-            diff: "C",
-            type: "roll_bwd_pike",
-            location: "Diagonale 2 (Suite)",
-            hold: 0,
-            duration: 3.1,
-            tip: "Jambes tendues et serrées tout le long ! Poussée explosive des bras pour monter le bassin à la verticale avant de poser les pieds."
+            step: 6, name: "Roulade arrière piquée", diff: "C", family: "Rotation arrière",
+            type: "roll_bwd_pike", location: "Diagonale 2 (Fin)", hold: 0, duration: 3.2,
+            gaze: "Vers les genoux puis les mains",
+            quickCue: "Descente jambes tendues et serrées, mains à plat près des oreilles, poussée explosive des bras pour passer par l'ATR.",
+            prep: "À la fin de la plongée, pivote d'un demi-tour (dos au sens de déplacement) en gardant les bras tendus vers le haut.",
+            step1: "Incline le buste vers l'avant pour poser les mains au sol et freiner l'assise jambes parfaitement tendues.",
+            step2: "Bascule en arrière, place les paumes à plat près des oreilles et pousse fort sur les bras pour monter le bassin à la verticale.",
+            step3: "Passe par l'alignement vertical (ATR) jambes tendues puis referme l'angle tronc-jambes pour te relever debout.",
+            jury: "Jambes strictement tendues du début à la fin, ouverture complète du bassin à la verticale (passage à l'ATR) grâce à la poussée des bras.",
+            faults: "Genoux fléchis pendant la montée ou la descente (-0.20 à -0.30 pt), absence de passage à la verticale (-0.30 pt)."
           },
           {
-            step: 7,
-            name: "Rondade + arrêt stabilisé 3s",
-            diff: "B",
-            type: "roundoff",
-            location: "Diagonale 3 (Sortie)",
-            hold: 3.0,
-            duration: 4.8,
-            tip: "Fente longue, pose des mains décalée avec quart de tour, fouetté des jambes serrées, rebond vertical et arrêt immobile 3 secondes."
+            step: 7, name: "Rondade + arrêt stabilisé 3s", diff: "B", family: "Renversement",
+            type: "roundoff", location: "Diagonale 3 (Sortie)", hold: 3.0, duration: 4.8,
+            gaze: "Vers les mains puis horizon",
+            quickCue: "Course d'élan franche, pose des mains décalée avec 1/4 de tour, fouetté des jambes serrées, rebond vertical et arrêt 3s.",
+            prep: "Tourne vers l'angle opposé, prends 3 à 4 foulées rapides et réalise un sursaut d'attaque long bras aux oreilles.",
+            step1: "Pose les mains l'une après l'autre en effectuant un quart de tour du buste tout en fouettant la jambe arrière.",
+            step2: "Resserre les deux jambes à la verticale (ATR) et repousse fortement le sol avec les épaules (courbette).",
+            step3: "Réceptionne pieds joints face à l'axe de départ avec un rebond vertical, puis immobilise-toi 3 secondes avant le salut.",
+            jury: "Passage par la verticale jambes serrées, impulsion des épaules visible (envol après les mains) et arrêt final immobile de 3s.",
+            faults: "Jambes écartées à la verticale (-0.10 pt), déséquilibre ou pas à l'arrêt final (-0.10 à -0.30 pt), oubli du salut final (-0.10 pt)."
           }
         ]
       },
       {
         id: 2,
-        shortTitle: "Ex 2 : Carré Logique",
-        title: "Ex 2 : Le Carré Logique (1 thème par côté)",
-        subtitle: "Un thème clair sur chaque bord du tapis",
-        memoryTrick: "2 Équilibres (Planche + ATR) → 2 Avant (Groupée + Sautée) → 1 Saut (Chat) → 1 Arrière (Piquée) → 1 Sortie (Rondade)",
-        darijaNote: "Katdour 3la les 4 côtés dyal l-tapis : Côté 1 équilibre, Côté 2 l-gddam, Côté 3 saut + l-lour, Côté 4 sortie b Rondade.",
+        shortTitle: "Ex 2 : Le Carré Logique",
+        tag: "4 Lignes",
+        title: "Ex 2 : Le Carré Logique (4 Lignes du Tapis)",
+        formula: "ATR 2s (B) → Planche (A) → Plongée (C) → Saut de chat (B) → Roulade avant (A) → Roulade arrière piquée (C) → Rondade (B)",
+        darijaNote: "Kolla ligne f l-tapis 3ndha logique dyalha : Ligne 1 équilibre (ATR + Planche), Ligne 2 sauts (Plongée + Chat), Ligne 3 roulades (Avant + Piquée), Ligne 4 sortie (Rondade).",
         pathPoints: [
-          { x: 0.15, y: 0.85 }, // Corner 1 (Bottom-Left)
-          { x: 0.15, y: 0.50 }, // Move 1 (Planche along Left edge)
-          { x: 0.15, y: 0.15 }, // Move 2 (ATR to Top-Left)
-          { x: 0.50, y: 0.15 }, // Move 3 (Roulade avant along Top edge)
-          { x: 0.85, y: 0.15 }, // Move 4 (Plongée to Top-Right)
-          { x: 0.85, y: 0.50 }, // Move 5 (Saut de chat along Right edge)
-          { x: 0.85, y: 0.85 }, // Move 6 (Roulade arrière piquée to Bottom-Right)
-          { x: 0.25, y: 0.85 }  // Move 7 (Rondade along Bottom edge)
+          { x: 0.15, y: 0.85 },
+          { x: 0.15, y: 0.50 }, // 1. ATR
+          { x: 0.15, y: 0.15 }, // 2. Planche
+          { x: 0.52, y: 0.15 }, // 3. Plongée
+          { x: 0.85, y: 0.15 }, // 4. Saut de chat
+          { x: 0.85, y: 0.50 }, // 5. Roulade avant
+          { x: 0.85, y: 0.85 }, // 6. Roulade arrière piquée
+          { x: 0.22, y: 0.85 }  // 7. Rondade
         ],
         moves: [
           {
-            step: 1,
-            name: "Planche faciale 2s",
-            diff: "A",
-            type: "t_scale",
-            location: "Côté 1 (Équilibre)",
-            hold: 2.0,
-            duration: 3.6,
-            tip: "Jambe d'appui tendue, buste et jambe libre horizontaux (en T), bras ouverts ou aux oreilles, regard fixe devant pendant 2s."
+            step: 1, name: "ATR (Appui Tendu Renversé) 2s", diff: "B", family: "Renversement",
+            type: "handstand", location: "Côté Gauche (Ligne 1)", hold: 2.0, duration: 4.3,
+            gaze: "Entre les mains",
+            quickCue: "Montée en fente contrôlée, alignement vertical strict pendant 2 secondes, descente fluide en fente avant.",
+            prep: "Depuis l'angle bas-gauche, engage une fente avant dynamique le long de la ligne gauche.",
+            step1: "Pose les mains largeur d'épaules bras tendus et monte les jambes serrées vers la verticale.",
+            step2: "Verrouille les abdos et les fessiers, pousse dans les épaules et maintiens la ligne verticale 2 secondes.",
+            step3: "Redescends en fente avant en conservant les bras aux oreilles pour préparer la planche.",
+            jury: "Verticalité 180° stable pendant 2s sans déplacement des mains ni cambrure du dos.",
+            faults: "Maintien trop court (-0.30 pt), dos creusé ou genoux fléchis (-0.10 à -0.20 pt)."
           },
           {
-            step: 2,
-            name: "ATR (Appui Tendu Renversé) 2s",
-            diff: "B",
-            type: "handstand",
-            location: "Côté 1 (Équilibre)",
-            hold: 2.0,
-            duration: 4.2,
-            tip: "Monte en fente avant, bloque le bassin à la verticale (gainage fort), pointes de pieds tendues vers le plafond pendant 2s."
+            step: 2, name: "Planche faciale 2s", diff: "A", family: "Équilibre",
+            type: "t_scale", location: "Côté Gauche (Suite)", hold: 2.0, duration: 3.8,
+            gaze: "Horizon devant",
+            quickCue: "Transfert du poids sur la jambe avant, buste et jambe arrière à l'horizontale pendant 2 secondes.",
+            prep: "Depuis la fente de sortie de l'ATR, pousse sur la jambe arrière pour te retrouver en équilibre sur la jambe avant.",
+            step1: "Tends complètement la jambe d'appui et ouvre les bras latéralement.",
+            step2: "Bascule le buste à l'horizontale en élevant la jambe arrière à 90° pendant 2 secondes.",
+            step3: "Redresse le buste et tourne d'un quart de tour à droite pour attaquer le côté haut du tapis.",
+            jury: "Stabilité absolue pendant 2s, alignement horizontal tête-buste-talon libre.",
+            faults: "Tremblements ou pied qui bouge (-0.10 pt), maintien inférieur à 2s (-0.30 pt)."
           },
           {
-            step: 3,
-            name: "Roulade avant groupée",
-            diff: "A",
-            type: "roll_fwd",
-            location: "Côté 2 (Avant)",
-            hold: 0,
-            duration: 2.5,
-            tip: "Enroule la colonne vertébrale progressivement, genoux groupés serrés, relève-toi dynamique vers l'avant."
+            step: 3, name: "Roulade avant sautée (Plongée)", diff: "C", family: "Rotation avant",
+            type: "dive_roll", location: "Côté Haut (Ligne 2)", hold: 0, duration: 3.0,
+            gaze: "Vers les mains puis sternum",
+            quickCue: "Élan rapide, impulsion pieds joints vers l'avant-haut, envol corps tendu puis amorti et roulade groupée.",
+            prep: "Prends deux pas chassés dynamiques le long de la ligne haute du tapis.",
+            step1: "Impulsion puissante des deux pieds avec balancé des bras vers l'avant-haut.",
+            step2: "Phase d'envol visible corps gainé, puis réception souple sur les mains bras fléchissants.",
+            step3: "Enroule la nuque et le dos rond pour te relever en pleine course.",
+            jury: "Envol net avant la pose des mains et continuité fluide vers le saut suivant.",
+            faults: "Mains posées avant de sauter (-0.50 pt / déclassement), réception brutale (-0.20 pt)."
           },
           {
-            step: 4,
-            name: "Roulade avant sautée",
-            diff: "C",
-            type: "dive_roll",
-            location: "Côté 2 (Avant)",
-            hold: 0,
-            duration: 2.9,
-            tip: "Saute loin et haut avant que les mains ne touchent le tapis, amortis en fléchissant les coudes et enroule."
+            step: 4, name: "Saut de chat", diff: "B", family: "Sauts gymniques",
+            type: "cat_leap", location: "Côté Haut (Suite)", hold: 0, duration: 2.5,
+            gaze: "Horizon devant",
+            quickCue: "Appel dynamique, montée alternée des deux genoux fléchis au-dessus de l'horizontale, buste droit.",
+            prep: "Enchaîne directement après le relever de la plongée avec un pas chassé.",
+            step1: "Pousse fort sur la jambe d'appel en montant le premier genou fléchi très haut vers la poitrine.",
+            step2: "En l'air, monte immédiatement le second genou à la même hauteur (ciseau fléchi) bras en couronne.",
+            step3: "Réceptionne souplement pied après pied puis tourne d'un quart de tour vers le côté droit.",
+            jury: "Genoux montés au-dessus de l'horizontale en suspension et buste parfaitement vertical.",
+            faults: "Genoux trop bas (-0.20 pt), buste penché en avant pendant le saut (-0.10 pt)."
           },
           {
-            step: 5,
-            name: "Saut de chat",
-            diff: "B",
-            type: "cat_leap",
-            location: "Côté 3 (Saut)",
-            hold: 0,
-            duration: 2.4,
-            tip: "Monte un genou fléchi très haut puis l'autre alternativement en l'air (au-dessus de l'horizontale), bras en couronne."
+            step: 5, name: "Roulade avant groupée", diff: "A", family: "Rotation avant",
+            type: "roll_fwd", location: "Côté Droit (Ligne 3)", hold: 0, duration: 2.5,
+            gaze: "Menton collé au sternum",
+            quickCue: "Enroulement fluide et serré le long du côté droit, relever debout sans les mains.",
+            prep: "Après le quart de tour à l'angle haut-droit, fléchis les jambes et pose les mains au sol.",
+            step1: "Fléchis les bras et rentre le menton pour poser la nuque.",
+            step2: "Roule en boule serrée (genoux à la poitrine) dans l'axe de la ligne.",
+            step3: "Relève-toi debout en équilibre et pivote d'un demi-tour dos au sens de marche.",
+            jury: "Axe rectiligne, jambes serrées et relever sans appui des mains.",
+            faults: "Déviation de l'axe (-0.10 pt), mains au sol au relever (-0.30 pt)."
           },
           {
-            step: 6,
-            name: "Roulade arrière piquée",
-            diff: "C",
-            type: "roll_bwd_pike",
-            location: "Côté 3 (Arrière)",
-            hold: 0,
-            duration: 3.1,
-            tip: "Descente contrôlée jambes tendues, mains près des oreilles, repousse le sol jusqu'à la verticale avant de poser les pieds."
+            step: 6, name: "Roulade arrière piquée", diff: "C", family: "Rotation arrière",
+            type: "roll_bwd_pike", location: "Côté Droit (Suite)", hold: 0, duration: 3.2,
+            gaze: "Genoux puis mains",
+            quickCue: "Descente jambes tendues, poussée forte des bras près des oreilles pour passer à la verticale.",
+            prep: "Dos à l'angle bas-droit, bras levés aux oreilles, amorce la flexion de hanche jambes tendues.",
+            step1: "Freine la descente des fesses avec les mains puis bascule en arrière jambes verrouillées.",
+            step2: "Pousse explosivement sur les paumes à côté des oreilles pour monter le bassin à l'ATR.",
+            step3: "Referme le buste vers les jambes tendues pour revenir debout à l'angle.",
+            jury: "Genoux tendus tout au long de l'élément et passage vertical par l'ATR.",
+            faults: "Genoux pliés (-0.20 à -0.30 pt), roulade passée sur l'épaule (-0.20 pt)."
           },
           {
-            step: 7,
-            name: "Rondade + arrêt stabilisé 3s",
-            diff: "B",
-            type: "roundoff",
-            location: "Côté 4 (Sortie)",
-            hold: 3.0,
-            duration: 4.8,
-            tip: "Course dynamique sur le dernier côté, rondade explosive, réception pieds joints immobile 3 secondes et salut."
+            step: 7, name: "Rondade + arrêt stabilisé 3s", diff: "B", family: "Renversement",
+            type: "roundoff", location: "Côté Bas (Sortie)", hold: 3.0, duration: 4.8,
+            gaze: "Mains puis horizon",
+            quickCue: "Dernier côté du carré : rondade rapide, rebond vertical bras levés et arrêt immobile 3 secondes.",
+            prep: "Tourne vers l'angle de départ sur le côté bas et prends une course d'élan dynamique.",
+            step1: "Sursaut d'attaque long, pose des mains décalée avec quart de tour du tronc.",
+            step2: "Fermeture rapide des jambes à la verticale et poussée des épaules.",
+            step3: "Réception pieds joints avec rebond, arrêt fixe 3 secondes et salut au jury.",
+            jury: "Impulsion des épaules visible, jambes serrées et immobilisation stricte de 3s.",
+            faults: "Pas ou déséquilibre à l'arrivée (-0.20 pt), jambes fléchies (-0.10 pt)."
           }
         ]
       },
       {
         id: 3,
         shortTitle: "Ex 3 : Duo Avant-Arrière",
-        title: "Ex 3 : Le Duo Avant-Arrière (Par paires)",
-        subtitle: "3 paires d'éléments complémentaires + Rondade",
-        memoryTrick: "Paire Statique (ATR + Planche) → Paire Roulades (Avant + Arrière piquée) → Paire Aérienne (Saut 360° + Plongée) → Rondade",
-        darijaNote: "7fedha b jouj b jouj : 1) Statique (ATR + Planche), 2) Roulades (Avant + Arrière), 3) Sauts (360° + Plongée), o Rondade.",
+        tag: "Par Blocs",
+        title: "Ex 3 : Le Duo Avant-Arrière (Par Blocs Logiques)",
+        formula: "Bloc Équilibre [Planche A + ATR B] → Bloc Avant [Roulade A + Plongée C] → Bloc Final [Saut 360° B + Piquée C + Rondade B]",
+        darijaNote: "3 Blocs wad7in : Bloc 1 katw9ef (Planche + ATR), Bloc 2 katmchi l-gddam (Roulade + Plongée), Bloc 3 katsali b 360° + Piquée + Rondade.",
         pathPoints: [
           { x: 0.15, y: 0.85 },
-          { x: 0.45, y: 0.55 }, // ATR
-          { x: 0.78, y: 0.22 }, // Planche
-          { x: 0.52, y: 0.22 }, // Roulade avant
-          { x: 0.22, y: 0.22 }, // Roulade arrière piquée
-          { x: 0.45, y: 0.45 }, // Saut 360
-          { x: 0.78, y: 0.78 }, // Plongée
-          { x: 0.25, y: 0.85 }  // Rondade
+          { x: 0.42, y: 0.58 }, // 1. Planche
+          { x: 0.78, y: 0.22 }, // 2. ATR
+          { x: 0.50, y: 0.22 }, // 3. Roulade avant
+          { x: 0.20, y: 0.22 }, // 4. Plongée
+          { x: 0.45, y: 0.45 }, // 5. Saut 360
+          { x: 0.68, y: 0.68 }, // 6. Roulade arrière piquée
+          { x: 0.86, y: 0.86 }  // 7. Rondade
         ],
         moves: [
           {
-            step: 1,
-            name: "ATR (Appui Tendu Renversé) 2s",
-            diff: "B",
-            type: "handstand",
-            location: "Paire 1 (Statique)",
-            hold: 2.0,
-            duration: 4.2,
-            tip: "Alignement vertical parfait, repousse le sol avec les épaules, tiens 2 secondes complètes sans marcher sur les mains."
+            step: 1, name: "Planche faciale 2s", diff: "A", family: "Équilibre",
+            type: "t_scale", location: "Diagonale 1 (Bloc 1)", hold: 2.0, duration: 3.8,
+            gaze: "Horizon devant",
+            quickCue: "Entrée calme et maîtrisée : buste et jambe arrière à l'horizontale pendant 2 secondes.",
+            prep: "Salut initial à l'angle, pas en avant sur la jambe d'appui et ouverture des bras.",
+            step1: "Fixe un point devant toi et verrouille le genou d'appui.",
+            step2: "Bascule à l'horizontale en formant un T parfait pendant 2 secondes complètes.",
+            step3: "Redresse le buste et enchaîne immédiatement la fente vers l'ATR.",
+            jury: "2 secondes immobiles, alignement horizontal parfait.",
+            faults: "Maintien écourté (-0.30 pt), jambe libre basse (-0.15 pt)."
           },
           {
-            step: 2,
-            name: "Planche faciale 2s",
-            diff: "A",
-            type: "t_scale",
-            location: "Paire 1 (Statique)",
-            hold: 2.0,
-            duration: 3.6,
-            tip: "Enchaîne directement depuis la fente de descente d'ATR : lève la jambe arrière à l'horizontale et stabilise 2s."
+            step: 2, name: "ATR (Appui Tendu Renversé) 2s", diff: "B", family: "Renversement",
+            type: "handstand", location: "Diagonale 1 (Bloc 1)", hold: 2.0, duration: 4.3,
+            gaze: "Entre les mains",
+            quickCue: "Deuxième élément du bloc statique : montée verticale gainée et maintien 2 secondes.",
+            prep: "Dans la continuité de la planche, pose le pied avant en fente longue bras aux oreilles.",
+            step1: "Pose les mains largeur d'épaules et monte les jambes jointes à la verticale.",
+            step2: "Aligne poignets, épaules, bassin et pointes de pieds pendant 2 secondes.",
+            step3: "Redescends en fente avant et pivote vers la largeur haute.",
+            jury: "Verticalité stricte sans cambrure et maintien immobile de 2s.",
+            faults: "Déplacement des mains (-0.20 pt), dos creux (-0.15 pt)."
           },
           {
-            step: 3,
-            name: "Roulade avant groupée",
-            diff: "A",
-            type: "roll_fwd",
-            location: "Paire 2 (Roulades)",
-            hold: 0,
-            duration: 2.5,
-            tip: "Roulade fluide et rapide, menton rentré, relève-toi en position debout équilibrée."
+            step: 3, name: "Roulade avant groupée", diff: "A", family: "Rotation avant",
+            type: "roll_fwd", location: "Largeur haute (Bloc 2)", hold: 0, duration: 2.5,
+            gaze: "Menton sur sternum",
+            quickCue: "Début du bloc avant : enroulement rapide et groupé, relever sans les mains.",
+            prep: "Engage la roulade avant sur la largeur haute sans temps mort.",
+            step1: "Pose les mains, rentre la tête et enroule la nuque.",
+            step2: "Attrape les tibias pour accélérer la rotation groupée.",
+            step3: "Relève-toi dynamique pour prendre l'élan de la plongée.",
+            jury: "Enroulement fluide et relever équilibré sans les mains.",
+            faults: "Pose de la tête (-0.30 pt), aide des mains (-0.30 pt)."
           },
           {
-            step: 4,
-            name: "Roulade arrière piquée",
-            diff: "C",
-            type: "roll_bwd_pike",
-            location: "Paire 2 (Roulades)",
-            hold: 0,
-            duration: 3.1,
-            tip: "Dès la fin de la roulade avant, assieds-toi jambes tendues pour enchaîner la roulade arrière piquée par l'ATR."
+            step: 4, name: "Roulade avant sautée (Plongée)", diff: "C", family: "Rotation avant",
+            type: "dive_roll", location: "Largeur haute (Bloc 2)", hold: 0, duration: 3.0,
+            gaze: "Mains puis sternum",
+            quickCue: "Deuxième élément du bloc avant : saut d'envol corps tendu puis amorti et roulade.",
+            prep: "Enchaîne deux pas chassés rapides dès la sortie de la roulade avant.",
+            step1: "Impulsion pieds joints vers l'avant-haut.",
+            step2: "Phase aérienne tendue visible puis amorti progressif sur les bras.",
+            step3: "Enroulement groupé et relever debout vers le centre du tapis.",
+            jury: "Phase d'envol nette et réception amortie sans choc.",
+            faults: "Pas d'envol (-0.50 pt), jambes fléchies en l'air (-0.15 pt)."
           },
           {
-            step: 5,
-            name: "Saut tour complet 360°",
-            diff: "B",
-            type: "jump_360",
-            location: "Paire 3 (Aérien)",
-            hold: 0,
-            duration: 2.4,
-            tip: "Saut vertical bien droit, rotation complète de 360° dans l'axe, réception souple et contrôlée."
+            step: 5, name: "Saut tour complet 360°", diff: "B", family: "Sauts gymniques",
+            type: "jump_360", location: "Centre tapis (Bloc 3)", hold: 0, duration: 2.5,
+            gaze: "Horizon devant",
+            quickCue: "Transition aérienne : saut vertical 360° bien gainé avant de passer en arrière.",
+            prep: "Oriente-toi sur la diagonale descendante et fléchis les genoux pour l'appel.",
+            step1: "Poussée verticale complète des chevilles et élévation des bras.",
+            step2: "Rotation 360° dans l'axe vertical, corps droit et serré.",
+            step3: "Réception stable puis demi-tour dos à l'angle d'arrivée.",
+            jury: "Tour complet effectué en l'air et réception stable.",
+            faults: "Tour incomplet (-0.20 pt), sursaut à l'atterrissage (-0.15 pt)."
           },
           {
-            step: 6,
-            name: "Roulade avant sautée",
-            diff: "C",
-            type: "dive_roll",
-            location: "Paire 3 (Aérien)",
-            hold: 0,
-            duration: 2.9,
-            tip: "Utilise l'énergie de réception du saut pour prendre 2 pas d'élan et plonger vers l'avant."
+            step: 6, name: "Roulade arrière piquée", diff: "C", family: "Rotation arrière",
+            type: "roll_bwd_pike", location: "Diagonale 2 (Bloc 3)", hold: 0, duration: 3.2,
+            gaze: "Genoux puis mains",
+            quickCue: "Roulade arrière jambes tendues avec forte poussée des bras à la verticale.",
+            prep: "Dos à l'angle bas-droit, amorce la descente jambes verrouillées.",
+            step1: "Pose les mains pour amortir l'assise et roule en arrière jambes tendues.",
+            step2: "Pousse fortement sur les mains près des oreilles jusqu'à la verticale (ATR).",
+            step3: "Reviens debout jambes tendues et pivote face à la dernière diagonale.",
+            jury: "Genoux tendus et passage vertical par l'ATR.",
+            faults: "Genoux fléchis (-0.25 pt), manque de poussée bras (-0.20 pt)."
           },
           {
-            step: 7,
-            name: "Rondade + arrêt stabilisé 3s",
-            diff: "B",
-            type: "roundoff",
-            location: "Final (Diagonale)",
-            hold: 3.0,
-            duration: 4.8,
-            tip: "Dernière diagonale : rondade rapide, rebond vertical bras levés, arrêt net 3 secondes."
+            step: 7, name: "Rondade + arrêt stabilisé 3s", diff: "B", family: "Renversement",
+            type: "roundoff", location: "Diagonale 2 (Sortie)", hold: 3.0, duration: 4.8,
+            gaze: "Mains puis horizon",
+            quickCue: "Sortie explosive : rondade avec rebond vertical et immobilisation 3 secondes.",
+            prep: "Course d'élan rapide de 3 pas et sursaut d'attaque.",
+            step1: "Pose des mains décalée avec quart de tour et fouetté de la jambe arrière.",
+            step2: "Fermeture des jambes à la verticale et rebond des épaules.",
+            step3: "Réception pieds joints immobile 3 secondes et salut final.",
+            jury: "Rebond vertical dynamique et arrêt net de 3 secondes.",
+            faults: "Déséquilibre final (-0.20 pt), jambes écartées (-0.10 pt)."
           }
         ]
       },
       {
         id: 4,
         shortTitle: "Ex 4 : Spécial Dynamisme",
-        title: "Ex 4 : Spécial Dynamisme (Sans arrêt long)",
-        subtitle: "Enchaînement fluide et rythmé avec 1 seule pause",
-        memoryTrick: "Roue → Rondade → Saut de chat → Planche 2s → Plongée → ATR-roulade → Roulade arrière piquée",
-        darijaNote: "Ma fihach l-wa9fa bzaf : katbda b Roue + Rondade + Saut de chat, katrta7 2s f Planche, o katsali b 3 roulades !",
+        tag: "Rythmé",
+        title: "Ex 4 : Spécial Dynamisme & Sauts (1 seule pause)",
+        formula: "Roue (A) → Rondade (B) → Saut de chat (B) → Planche 2s (A) → Plongée (C) → ATR-roulade (B) → Roulade arrière piquée (C)",
+        darijaNote: "Enchaînement 7ayawi o sari3 : katbda b Roue + Rondade + Saut de chat, katrta7 2s f Planche, o katsali b 3 roulades (Plongée + ATR-roulade + Piquée).",
         pathPoints: [
           { x: 0.15, y: 0.85 },
-          { x: 0.48, y: 0.52 }, // Roue
-          { x: 0.82, y: 0.18 }, // Rondade
-          { x: 0.50, y: 0.18 }, // Saut de chat
-          { x: 0.22, y: 0.18 }, // Planche 2s
-          { x: 0.52, y: 0.48 }, // Plongée
-          { x: 0.72, y: 0.68 }, // ATR-roulade
-          { x: 0.86, y: 0.84 }  // Roulade arrière piquée
+          { x: 0.48, y: 0.52 }, // 1. Roue
+          { x: 0.82, y: 0.18 }, // 2. Rondade
+          { x: 0.50, y: 0.18 }, // 3. Saut de chat
+          { x: 0.20, y: 0.18 }, // 4. Planche 2s
+          { x: 0.48, y: 0.46 }, // 5. Plongée
+          { x: 0.70, y: 0.68 }, // 6. ATR-roulade
+          { x: 0.86, y: 0.84 }  // 7. Roulade arrière piquée
         ],
         moves: [
           {
-            step: 1,
-            name: "Roue",
-            diff: "A",
-            type: "cartwheel",
-            location: "Diagonale 1",
-            hold: 0,
-            duration: 2.7,
-            tip: "Alignement main-main-pied-pied sur une même ligne, jambes bien écartées et tendues à la verticale."
+            step: 1, name: "Roue latérale", diff: "A", family: "Renversement",
+            type: "cartwheel", location: "Diagonale 1 (Départ)", hold: 0, duration: 2.7,
+            gaze: "Vers les mains au sol",
+            quickCue: "Alignement main-main-pied-pied sur une même ligne droite, jambes bien écartées et tendues à la verticale.",
+            prep: "Fente avant dynamique à l'angle de départ, bras levés aux oreilles.",
+            step1: "Pose la première main loin devant puis la seconde dans l'axe avec quart de tour du corps.",
+            step2: "Passe par la verticale en grand écart latéral (jambes tendues, pointes tirées).",
+            step3: "Repose le premier pied puis le second en fente pour enchaîner le sursaut de la rondade.",
+            jury: "Passage par la verticale réelle, alignement des 4 appuis et genoux tendus.",
+            faults: "Passage oblique (hanches basses) (-0.20 pt), genoux fléchis (-0.15 pt)."
           },
           {
-            step: 2,
-            name: "Rondade",
-            diff: "B",
-            type: "roundoff",
-            location: "Diagonale 1 (Rebond)",
-            hold: 0,
-            duration: 2.8,
-            tip: "Enchaîne après la roue : quart de tour rapide à la pose des mains et fermeture dynamique des jambes."
+            step: 2, name: "Rondade", diff: "B", family: "Renversement",
+            type: "roundoff", location: "Diagonale 1 (Suite)", hold: 0, duration: 2.8,
+            gaze: "Mains puis horizon",
+            quickCue: "Enchaînée après la roue : fermeture rapide des jambes à la verticale et rebond dynamique.",
+            prep: "Utilise l'élan de sortie de la roue pour déclencher immédiatement le sursaut de rondade.",
+            step1: "Pose des mains décalée avec quart de tour et fouetté de la jambe libre.",
+            step2: "Resserre les jambes à l'ATR et pousse fort dans les épaules.",
+            step3: "Réception pieds joints avec rebond et quart de tour vers la largeur haute.",
+            jury: "Fermeture des jambes avant la pose des pieds et rebond vertical.",
+            faults: "Réception pied après pied (-0.30 pt), manque de rebond (-0.15 pt)."
           },
           {
-            step: 3,
-            name: "Saut de chat",
-            diff: "B",
-            type: "cat_leap",
-            location: "Largeur haute",
-            hold: 0,
-            duration: 2.4,
-            tip: "Grands pas chassés puis saut de chat ample avec genoux montés haut vers la poitrine."
+            step: 3, name: "Saut de chat", diff: "B", family: "Sauts gymniques",
+            type: "cat_leap", location: "Largeur haute", hold: 0, duration: 2.5,
+            gaze: "Horizon devant",
+            quickCue: "Grand saut bondissant avec montée alternée des genoux fléchis au-dessus de l'horizontale.",
+            prep: "Prends un pas chassé dynamique sur la largeur haute après le rebond de rondade.",
+            step1: "Appel dynamique d'un pied avec élévation du genou opposé.",
+            step2: "En l'air, monte le deuxième genou très haut en gardant le buste droit.",
+            step3: "Réceptionne souplement en fente avant pour placer la planche.",
+            jury: "Amplitude verticale et hauteur des deux genoux au-dessus de 90°.",
+            faults: "Saut rasant (-0.20 pt), buste penché (-0.10 pt)."
           },
           {
-            step: 4,
-            name: "Planche faciale 2s",
-            diff: "A",
-            type: "t_scale",
-            location: "Largeur (Pause 2s)",
-            hold: 2.0,
-            duration: 3.6,
-            tip: "Moment de calme et de maîtrise : stabilise ton équilibre sur une jambe pendant 2 secondes."
+            step: 4, name: "Planche faciale 2s", diff: "A", family: "Équilibre",
+            type: "t_scale", location: "Largeur haute (Pause 2s)", hold: 2.0, duration: 3.8,
+            gaze: "Horizon devant",
+            quickCue: "Seule pause de l'enchaînement : stabilise ton équilibre en T horizontal pendant 2 secondes.",
+            prep: "Stabilise la réception du saut de chat sur la jambe avant et ouvre les bras.",
+            step1: "Verrouille la jambe d'appui et contrôle ta respiration.",
+            step2: "Place le buste et la jambe libre à l'horizontale pendant 2 secondes complètes.",
+            step3: "Redresse-toi et oriente-toi vers la diagonale descendante.",
+            jury: "Immobilisation parfaite pendant 2s et alignement horizontal.",
+            faults: "Maintien inférieur à 2s (-0.30 pt), perte d'équilibre (-0.20 pt)."
           },
           {
-            step: 5,
-            name: "Roulade avant sautée",
-            diff: "C",
-            type: "dive_roll",
-            location: "Diagonale 2",
-            hold: 0,
-            duration: 2.9,
-            tip: "Repars en diagonale avec une impulsion dynamique des deux jambes, envol visible et roulade fluide."
+            step: 5, name: "Roulade avant sautée (Plongée)", diff: "C", family: "Rotation avant",
+            type: "dive_roll", location: "Diagonale 2", hold: 0, duration: 3.0,
+            gaze: "Mains puis sternum",
+            quickCue: "Relance dynamique en diagonale : impulsion pieds joints, envol corps tendu et roulade.",
+            prep: "Prends deux pas chassés rapides dès la sortie de la planche.",
+            step1: "Impulsion des deux pieds vers l'avant-haut bras levés.",
+            step2: "Phase d'envol horizontale puis amorti fluide sur les mains.",
+            step3: "Enroulement groupé et relever direct.",
+            jury: "Phase aérienne visible et réception fluide.",
+            faults: "Absence d'envol (-0.50 pt), dos plat à l'atterrissage (-0.20 pt)."
           },
           {
-            step: 6,
-            name: "ATR-roulade",
-            diff: "B",
-            type: "handstand_roll",
-            location: "Diagonale 2 (Suite)",
-            hold: 0.6,
-            duration: 3.4,
-            tip: "Monte à la verticale (ATR), déséquilibre légèrement vers l'avant, fléchis les bras et rentre la tête pour rouler."
+            step: 6, name: "ATR-roulade", diff: "B", family: "Renversement",
+            type: "handstand_roll", location: "Diagonale 2 (Suite)", hold: 0.5, duration: 3.4,
+            gaze: "Mains puis sternum",
+            quickCue: "Monte à la verticale (ATR), déséquilibre vers l'avant, fléchis les bras et rentre la tête pour rouler.",
+            prep: "Dans l'élan du relever de la plongée, pose les mains en fente pour monter à l'ATR.",
+            step1: "Passe brièvement par l'alignement vertical (ATR) jambes jointes et tendues.",
+            step2: "Laisse les épaules dépasser les mains vers l'avant, fléchis les coudes et rentre le menton.",
+            step3: "Pose la nuque au sol et termine par une roulade avant groupée fluide.",
+            jury: "Passage réel par la verticale jambes serrées avant de fléchir les bras.",
+            faults: "Bras fléchis avant d'atteindre la verticale (-0.30 pt), chute sur le dos (-0.30 pt)."
           },
           {
-            step: 7,
-            name: "Roulade arrière piquée",
-            diff: "C",
-            type: "roll_bwd_pike",
-            location: "Diagonale 2 (Sortie)",
-            hold: 0,
-            duration: 3.2,
-            tip: "Sortie originale : roulade arrière jambes tendues avec passage vertical, réception debout stable et salut."
+            step: 7, name: "Roulade arrière piquée + Salut", diff: "C", family: "Rotation arrière",
+            type: "roll_bwd_pike", location: "Diagonale 2 (Sortie)", hold: 0, duration: 3.3,
+            gaze: "Genoux puis mains",
+            quickCue: "Sortie originale : roulade arrière jambes tendues avec passage vertical, réception stable 3s et salut.",
+            prep: "Pivote d'un demi-tour à la sortie de l'ATR-roulade, bras levés.",
+            step1: "Descente contrôlée jambes tendues et serrées.",
+            step2: "Poussée explosive des bras pour monter le bassin à la verticale (ATR).",
+            step3: "Reviens debout jambes tendues, immobilise-toi 3 secondes et salue le jury.",
+            jury: "Jambes tendues, passage vertical complet et arrêt final maîtrisé.",
+            faults: "Genoux fléchis (-0.25 pt), pas à l'arrivée (-0.15 pt)."
           }
         ]
       },
       {
         id: 5,
         shortTitle: "Ex 5 : Parcours Z Express",
-        title: "Ex 5 : Le Parcours Z Express (3 lignes)",
-        subtitle: "Trajectoire géométrique en Z ultra-facile à retenir",
-        memoryTrick: "Montée calme (Planche → ATR → Roulade) → Largeur (Saut 360°) → Descente explosive (Plongée → Piquée → Rondade)",
-        darijaNote: "Katrsem 7arf Z f l-tapis : Tal3a hadya (Planche-ATR-Roulade), doura f l-fou9 (Saut 360°), o habta mjehda (Plongée-Piquée-Rondade).",
+        tag: "Géométrique",
+        title: "Ex 5 : Le Parcours Z Express (Trajet en Z)",
+        formula: "Diagonale 1 [Roulade A + Plongée C] → Largeur [Saut 360° B] → Diagonale 2 [ATR 2s B + Planche A + Piquée C + Rondade B]",
+        darijaNote: "Katrsem 7arf Z f l-tapis : katmchi b 2 avant (Roulade + Plongée), katdour 360° f l-fou9, o katrje3 b ATR + Planche + Piquée + Rondade.",
         pathPoints: [
-          { x: 0.15, y: 0.85 }, // Bottom-Left
-          { x: 0.35, y: 0.65 }, // Planche
-          { x: 0.60, y: 0.40 }, // ATR
-          { x: 0.85, y: 0.15 }, // Roulade avant (Top-Right)
-          { x: 0.20, y: 0.15 }, // Saut 360 across Top (Top-Left)
-          { x: 0.45, y: 0.40 }, // Plongée
-          { x: 0.65, y: 0.60 }, // Roulade arrière piquée
-          { x: 0.86, y: 0.86 }  // Rondade (Bottom-Right)
+          { x: 0.15, y: 0.85 },
+          { x: 0.48, y: 0.52 }, // 1. Roulade avant
+          { x: 0.85, y: 0.15 }, // 2. Plongée
+          { x: 0.20, y: 0.15 }, // 3. Saut 360 across top
+          { x: 0.42, y: 0.37 }, // 4. ATR 2s
+          { x: 0.58, y: 0.53 }, // 5. Planche
+          { x: 0.72, y: 0.67 }, // 6. Roulade arrière piquée
+          { x: 0.86, y: 0.86 }  // 7. Rondade
         ],
         moves: [
           {
-            step: 1,
-            name: "Planche faciale 2s",
-            diff: "A",
-            type: "t_scale",
-            location: "Ligne 1 (Montée Z)",
-            hold: 2.0,
-            duration: 3.6,
-            tip: "Début propre et maîtrisé : buste horizontal, jambe arrière tendue à hauteur de hanche pendant 2s."
+            step: 1, name: "Roulade avant groupée", diff: "A", family: "Rotation avant",
+            type: "roll_fwd", location: "Diagonale 1 (Montée Z)", hold: 0, duration: 2.5,
+            gaze: "Menton sur sternum",
+            quickCue: "Mise en route rapide sur la première diagonale : enroulement serré et relever sans les mains.",
+            prep: "Salut initial à l'angle bas-gauche, flexion et pose des mains largeur d'épaules.",
+            step1: "Enroule la nuque et le dos rond en gardant les jambes serrées.",
+            step2: "Attrape les tibias pour dynamiser la rotation.",
+            step3: "Relève-toi debout pour enchaîner la plongée.",
+            jury: "Fluidité, axe droit et relever sans les mains.",
+            faults: "Pose du sommet du crâne (-0.30 pt), mains au sol au relever (-0.30 pt)."
           },
           {
-            step: 2,
-            name: "ATR 2s",
-            diff: "B",
-            type: "handstand",
-            location: "Ligne 1 (Montée Z)",
-            hold: 2.0,
-            duration: 4.2,
-            tip: "Enchaîne sur la même diagonale : monte à l'ATR bien aligné et maintiens 2 secondes."
+            step: 2, name: "Roulade avant sautée (Plongée)", diff: "C", family: "Rotation avant",
+            type: "dive_roll", location: "Diagonale 1 (Haut du Z)", hold: 0, duration: 3.0,
+            gaze: "Mains puis sternum",
+            quickCue: "Deux pas d'élan, saut d'envol corps tendu vers l'angle haut-droit et roulade groupée.",
+            prep: "Enchaîne directement après la roulade avant avec deux pas chassés.",
+            step1: "Impulsion des deux pieds vers l'avant-haut.",
+            step2: "Phase aérienne tendue visible puis amorti des bras.",
+            step3: "Enroulement et relever face à la largeur haute.",
+            jury: "Envol net et réception amortie.",
+            faults: "Pas d'envol (-0.50 pt), jambes écartées (-0.10 pt)."
           },
           {
-            step: 3,
-            name: "Roulade avant groupée",
-            diff: "A",
-            type: "roll_fwd",
-            location: "Ligne 1 (Haut du Z)",
-            hold: 0,
-            duration: 2.5,
-            tip: "Termine la première diagonale par une roulade avant groupée rapide jusqu'à l'angle."
+            step: 3, name: "Saut tour complet 360°", diff: "B", family: "Sauts gymniques",
+            type: "jump_360", location: "Largeur haute (Barre du Z)", hold: 0, duration: 2.5,
+            gaze: "Horizon devant",
+            quickCue: "Traverse la largeur haute avec des pas chassés et exécute un saut 360° vertical.",
+            prep: "Pas chassés chorégraphiques bras ouverts le long de la ligne haute.",
+            step1: "Appel vertical pieds joints bras tirés vers le plafond.",
+            step2: "Rotation 360° gainée dans l'axe.",
+            step3: "Réception équilibrée à l'angle haut-gauche.",
+            jury: "Tour complet en l'air et réception immobile.",
+            faults: "Rotation incomplète (-0.20 pt), déséquilibre (-0.15 pt)."
           },
           {
-            step: 4,
-            name: "Saut tour complet 360°",
-            diff: "B",
-            type: "jump_360",
-            location: "Ligne 2 (Barre du Z)",
-            hold: 0,
-            duration: 2.5,
-            tip: "Traverse la largeur haute et exécute un saut tour complet 360° bien gainé avant de redescendre."
+            step: 4, name: "ATR (Appui Tendu Renversé) 2s", diff: "B", family: "Renversement",
+            type: "handstand", location: "Diagonale 2 (Descente Z)", hold: 2.0, duration: 4.3,
+            gaze: "Entre les mains",
+            quickCue: "Entame la descente du Z par un ATR vertical maintenu 2 secondes complètes.",
+            prep: "Fente avant longue vers le centre du tapis.",
+            step1: "Monte les jambes serrées à la verticale bras tendus.",
+            step2: "Maintiens l'alignement vertical 2 secondes immobiles.",
+            step3: "Redescends en fente avant contrôlée.",
+            jury: "Verticalité 180° et maintien fixe de 2s.",
+            faults: "Maintien trop court (-0.30 pt), dos creux (-0.15 pt)."
           },
           {
-            step: 5,
-            name: "Roulade avant sautée",
-            diff: "C",
-            type: "dive_roll",
-            location: "Ligne 3 (Descente Z)",
-            hold: 0,
-            duration: 2.9,
-            tip: "Démarre la descente du Z avec une plongée dynamique et une réception groupée fluide."
+            step: 5, name: "Planche faciale 2s", diff: "A", family: "Équilibre",
+            type: "t_scale", location: "Centre du Z (Pause 2s)", hold: 2.0, duration: 3.8,
+            gaze: "Horizon devant",
+            quickCue: "Enchaîne directement depuis la descente d'ATR : planche horizontale tenue 2 secondes.",
+            prep: "Transfert du poids sur la jambe avant, bras latéraux.",
+            step1: "Verrouille la jambe d'appui au sol.",
+            step2: "Bascule buste et jambe libre à 90° pendant 2 secondes.",
+            step3: "Redresse-toi et fais un demi-tour dos à l'angle bas-droit.",
+            jury: "Maintien 2s et alignement horizontal.",
+            faults: "Jambe libre basse (-0.15 pt), maintien < 2s (-0.30 pt)."
           },
           {
-            step: 6,
-            name: "Roulade arrière piquée",
-            diff: "C",
-            type: "roll_bwd_pike",
-            location: "Ligne 3 (Descente Z)",
-            hold: 0,
-            duration: 3.1,
-            tip: "Enchaîne directement par la roulade arrière jambes tendues avec poussée complète des bras."
+            step: 6, name: "Roulade arrière piquée", diff: "C", family: "Rotation arrière",
+            type: "roll_bwd_pike", location: "Diagonale 2 (Suite)", hold: 0, duration: 3.2,
+            gaze: "Genoux puis mains",
+            quickCue: "Roulade arrière jambes tendues avec poussée des bras à la verticale.",
+            prep: "Dos à l'angle bas-droit, amorce la descente jambes verrouillées.",
+            step1: "Freine l'assise et roule en arrière jambes tendues.",
+            step2: "Pousse fortement sur les paumes près des oreilles jusqu'à l'ATR.",
+            step3: "Reviens debout jambes tendues.",
+            jury: "Genoux tendus et passage vertical.",
+            faults: "Genoux fléchis (-0.25 pt), manque de poussée (-0.20 pt)."
           },
           {
-            step: 7,
-            name: "Rondade + arrêt stabilisé 3s",
-            diff: "B",
-            type: "roundoff",
-            location: "Ligne 3 (Sortie Z)",
-            hold: 3.0,
-            duration: 4.8,
-            tip: "Finis le Z en beauté : rondade dynamique, rebond vertical, arrêt immobile 3 secondes et salut."
+            step: 7, name: "Rondade + arrêt stabilisé 3s", diff: "B", family: "Renversement",
+            type: "roundoff", location: "Diagonale 2 (Fin du Z)", hold: 3.0, duration: 4.8,
+            gaze: "Mains puis horizon",
+            quickCue: "Termine le Z par une rondade dynamique, rebond vertical et arrêt immobile 3 secondes.",
+            prep: "Demi-tour face à l'angle final et course d'élan de 3 pas.",
+            step1: "Pose des mains décalée avec quart de tour.",
+            step2: "Fermeture des jambes à la verticale et rebond des épaules.",
+            step3: "Réception immobile 3 secondes et salut final.",
+            jury: "Rebond vertical et arrêt net de 3s.",
+            faults: "Sursaut final (-0.20 pt), jambes écartées (-0.10 pt)."
+          }
+        ]
+      },
+      {
+        id: 6,
+        shortTitle: "Ex 6 : Équilibre & Souplesse",
+        tag: "Maîtrise",
+        title: "Ex 6 : Spécial Équilibre & Souplesse (Sans Rondade)",
+        formula: "Planche (A) → ATR 2s (B) → Pont / Souplesse (B) → Roulade arrière (A) → Plongée (C) → Saut de chat (B) → Roulade arrière piquée (C)",
+        darijaNote: "Mzyan l-li 3ndhom la souplesse o l-équilibre : katbda b Planche + ATR + Pont, katrje3 b Roulade arrière, o katsali b Plongée + Saut de chat + Piquée.",
+        pathPoints: [
+          { x: 0.15, y: 0.85 },
+          { x: 0.40, y: 0.60 }, // 1. Planche
+          { x: 0.65, y: 0.35 }, // 2. ATR
+          { x: 0.84, y: 0.16 }, // 3. Pont
+          { x: 0.55, y: 0.16 }, // 4. Roulade arrière
+          { x: 0.22, y: 0.16 }, // 5. Plongée
+          { x: 0.52, y: 0.48 }, // 6. Saut de chat
+          { x: 0.85, y: 0.85 }  // 7. Roulade arrière piquée
+        ],
+        moves: [
+          {
+            step: 1, name: "Planche faciale 2s", diff: "A", family: "Équilibre",
+            type: "t_scale", location: "Diagonale 1", hold: 2.0, duration: 3.8,
+            gaze: "Horizon devant",
+            quickCue: "Ouverture élégante : buste et jambe libre à l'horizontale pendant 2 secondes.",
+            prep: "Salut initial, pas en avant sur la jambe d'appui et ouverture des bras.",
+            step1: "Verrouille la jambe d'appui et fixe un point devant.",
+            step2: "Maintiens la position en T horizontal pendant 2 secondes.",
+            step3: "Redresse le buste et engage la fente vers l'ATR.",
+            jury: "2s immobiles et alignement horizontal.",
+            faults: "Maintien trop court (-0.30 pt), jambe basse (-0.15 pt)."
+          },
+          {
+            step: 2, name: "ATR (Appui Tendu Renversé) 2s", diff: "B", family: "Renversement",
+            type: "handstand", location: "Diagonale 1 (Suite)", hold: 2.0, duration: 4.3,
+            gaze: "Entre les mains",
+            quickCue: "Montée verticale contrôlée, corps gainé aligné pendant 2 secondes.",
+            prep: "Fente avant longue depuis la sortie de planche.",
+            step1: "Pose les mains largeur d'épaules et monte les jambes serrées.",
+            step2: "Maintiens l'alignement vertical 2 secondes complètes.",
+            step3: "Redescends en fente avant contrôlée.",
+            jury: "Verticalité stricte et maintien 2s.",
+            faults: "Dos creusé (-0.15 pt), déplacement des mains (-0.20 pt)."
+          },
+          {
+            step: 3, name: "Pont tenu 2s (Souplesse)", diff: "B", family: "Souplesse / Maintien",
+            type: "bridge", location: "Angle haut (Maintien)", hold: 2.0, duration: 4.2,
+            gaze: "Vers les mains au sol",
+            quickCue: "Ouverture complète des épaules (aisselles au-dessus des poignets), jambes tendues et serrées pendant 2s.",
+            prep: "Depuis la sortie d'ATR, descends au sol contrôlé ou bascule en pont bras tendus.",
+            step1: "Place les mains à plat largeur d'épaules, doigts tournés vers les talons.",
+            step2: "Pousse fortement sur les bras et les jambes pour ouvrir la cage thoracique (épaules au-dessus des mains) pendant 2s.",
+            step3: "Reviens au sol en rentrant le menton et enroulant la colonne vertébrale.",
+            jury: "Bras et genoux tendus, épaules avancées au-dessus des poignets et maintien 2s.",
+            faults: "Bras fléchis ou épaules en arrière des mains (-0.20 pt), maintien < 2s (-0.30 pt)."
+          },
+          {
+            step: 4, name: "Roulade arrière simple", diff: "A", family: "Rotation arrière",
+            type: "roll_bwd", location: "Largeur haute", hold: 0, duration: 2.6,
+            gaze: "Vers le nombril",
+            quickCue: "Enroulement arrière groupé fluide avec poussée des bras pour dégager la nuque.",
+            prep: "Depuis la position assise/groupée après le pont, enchaîne la bascule arrière.",
+            step1: "Place les paumes à plat à côté des oreilles.",
+            step2: "Roule sur le dos rond et pousse fort sur les mains.",
+            step3: "Réceptionne sur les pieds groupés et relève-toi debout.",
+            jury: "Axe rectiligne et poussée symétrique des deux bras.",
+            faults: "Passage sur une épaule (-0.20 pt), genoux écartés (-0.10 pt)."
+          },
+          {
+            step: 5, name: "Roulade avant sautée (Plongée)", diff: "C", family: "Rotation avant",
+            type: "dive_roll", location: "Angle haut-gauche", hold: 0, duration: 3.0,
+            gaze: "Mains puis sternum",
+            quickCue: "Demi-tour vers la diagonale descendante, impulsion pieds joints, envol tendu et roulade.",
+            prep: "Tourne vers l'angle opposé et prends deux pas chassés dynamiques.",
+            step1: "Impulsion des deux pieds vers l'avant-haut.",
+            step2: "Envol corps tendu visible puis amorti progressif sur les bras.",
+            step3: "Enroulement groupé et relever fluide.",
+            jury: "Phase d'envol ample et réception amortie.",
+            faults: "Absence d'envol (-0.50 pt), chute lourde (-0.20 pt)."
+          },
+          {
+            step: 6, name: "Saut de chat", diff: "B", family: "Sauts gymniques",
+            type: "cat_leap", location: "Centre tapis", hold: 0, duration: 2.5,
+            gaze: "Horizon devant",
+            quickCue: "Grand saut bondissant avec genoux montés haut au-dessus de l'horizontale.",
+            prep: "Enchaîne directement après la plongée avec un pas chassé.",
+            step1: "Appel dynamique et montée alternée des deux genoux fléchis.",
+            step2: "Suspension aérienne buste droit, bras en couronne.",
+            step3: "Réception souple puis demi-tour dos à l'angle final.",
+            jury: "Hauteur des genoux au-dessus de 90° et posture droite.",
+            faults: "Genoux bas (-0.20 pt), déséquilibre (-0.15 pt)."
+          },
+          {
+            step: 7, name: "Roulade arrière piquée + Salut", diff: "C", family: "Rotation arrière",
+            type: "roll_bwd_pike", location: "Diagonale 2 (Sortie)", hold: 0, duration: 3.3,
+            gaze: "Genoux puis mains",
+            quickCue: "Sortie technique : roulade arrière jambes tendues avec passage vertical, arrêt 3s et salut.",
+            prep: "Dos à l'angle d'arrivée, amorce la descente jambes verrouillées.",
+            step1: "Descente freinée et bascule arrière jambes tendues.",
+            step2: "Poussée explosive des bras pour passer par l'ATR.",
+            step3: "Relever jambes tendues, arrêt immobile 3 secondes et salut.",
+            jury: "Genoux tendus, passage vertical complet et arrêt final stable.",
+            faults: "Genoux fléchis (-0.25 pt), pas à l'arrivée (-0.15 pt)."
+          }
+        ]
+      },
+      {
+        id: 7,
+        shortTitle: "Ex 7 : Le Parcours U",
+        tag: "Aller-Retour",
+        title: "Ex 7 : Le Parcours en U (Aller-Retour Simple)",
+        formula: "Aller [Roue A + Plongée C + Saut 360° B] → Virage [ATR 2s B] → Retour [Roulade arrière A + Piquée C + Rondade B]",
+        darijaNote: "B7al 7arf U : katmchi f l-ysar l-gddam (Roue + Plongée + 360°), katdour f l-fou9 b ATR 2s, o katrje3 f l-imin b 2 arrière + Rondade.",
+        pathPoints: [
+          { x: 0.16, y: 0.85 },
+          { x: 0.16, y: 0.48 }, // 1. Roue
+          { x: 0.16, y: 0.16 }, // 2. Plongée
+          { x: 0.50, y: 0.16 }, // 3. Saut 360
+          { x: 0.84, y: 0.16 }, // 4. ATR 2s
+          { x: 0.84, y: 0.45 }, // 5. Roulade arrière
+          { x: 0.84, y: 0.72 }, // 6. Roulade arrière piquée
+          { x: 0.84, y: 0.88 }  // 7. Rondade
+        ],
+        moves: [
+          {
+            step: 1, name: "Roue latérale", diff: "A", family: "Renversement",
+            type: "cartwheel", location: "Branche Gauche du U", hold: 0, duration: 2.7,
+            gaze: "Vers les mains au sol",
+            quickCue: "Départ dynamique le long de la ligne gauche : passage vertical jambes écartées et tendues.",
+            prep: "Salut à l'angle bas-gauche, fente avant longue bras aux oreilles.",
+            step1: "Pose alternée des mains sur une ligne droite avec quart de tour.",
+            step2: "Passage vertical en grand écart latéral tendu.",
+            step3: "Relever en fente dans l'axe de la ligne.",
+            jury: "Alignement des appuis, passage vertical et genoux tendus.",
+            faults: "Passage oblique (-0.20 pt), genoux fléchis (-0.15 pt)."
+          },
+          {
+            step: 2, name: "Roulade avant sautée (Plongée)", diff: "C", family: "Rotation avant",
+            type: "dive_roll", location: "Branche Gauche (Suite)", hold: 0, duration: 3.0,
+            gaze: "Mains puis sternum",
+            quickCue: "Enchaîne sur la même ligne : saut d'envol corps tendu et roulade groupée jusqu'à l'angle.",
+            prep: "Quart de tour face à la ligne gauche et deux pas chassés.",
+            step1: "Impulsion pieds joints vers l'avant-haut.",
+            step2: "Envol tendu visible puis amorti des bras.",
+            step3: "Enroulement et relever debout à l'angle haut-gauche.",
+            jury: "Envol réel et réception fluide.",
+            faults: "Pas d'envol (-0.50 pt), chute lourde (-0.20 pt)."
+          },
+          {
+            step: 3, name: "Saut tour complet 360°", diff: "B", family: "Sauts gymniques",
+            type: "jump_360", location: "Base haute du U", hold: 0, duration: 2.5,
+            gaze: "Horizon devant",
+            quickCue: "Traverse le haut du U et exécute un saut 360° vertical bien gainé.",
+            prep: "Pas chassés sur la largeur haute du tapis.",
+            step1: "Appel vertical pieds joints bras aux oreilles.",
+            step2: "Rotation 360° dans l'axe vertical.",
+            step3: "Réception équilibrée à l'angle haut-droit.",
+            jury: "Tour complet en l'air et réception stable.",
+            faults: "Tour incomplet (-0.20 pt), pas à l'arrivée (-0.15 pt)."
+          },
+          {
+            step: 4, name: "ATR (Appui Tendu Renversé) 2s", diff: "B", family: "Renversement",
+            type: "handstand", location: "Angle Haut-Droit (Virage U)", hold: 2.0, duration: 4.3,
+            gaze: "Entre les mains",
+            quickCue: "Virage du U : montée à la verticale et maintien immobile 2 secondes.",
+            prep: "Fente avant vers la branche droite du U.",
+            step1: "Pose des mains largeur d'épaules et montée des jambes serrées.",
+            step2: "Alignement vertical tenu 2 secondes complètes.",
+            step3: "Descente en fente avant contrôlée.",
+            jury: "Verticalité stricte et maintien 2s.",
+            faults: "Maintien trop court (-0.30 pt), dos creux (-0.15 pt)."
+          },
+          {
+            step: 5, name: "Roulade arrière simple", diff: "A", family: "Rotation arrière",
+            type: "roll_bwd", location: "Branche Droite du U", hold: 0, duration: 2.6,
+            gaze: "Vers le nombril",
+            quickCue: "Demi-tour dos à la ligne droite et enroulement arrière groupé dynamique.",
+            prep: "Pivote dos à l'angle bas-droit.",
+            step1: "Assise près des talons et pose des mains près des oreilles.",
+            step2: "Bascule arrière groupée et poussée des bras.",
+            step3: "Réception sur les pieds groupés.",
+            jury: "Axe rectiligne et poussée symétrique des bras.",
+            faults: "Passage sur l'épaule (-0.20 pt), jambes croisées (-0.10 pt)."
+          },
+          {
+            step: 6, name: "Roulade arrière piquée", diff: "C", family: "Rotation arrière",
+            type: "roll_bwd_pike", location: "Branche Droite (Suite)", hold: 0, duration: 3.2,
+            gaze: "Genoux puis mains",
+            quickCue: "Enchaîne directement par la roulade arrière jambes tendues avec passage vertical.",
+            prep: "Garde les jambes tendues dès la sortie de la roulade arrière.",
+            step1: "Descente freinée et bascule arrière jambes verrouillées.",
+            step2: "Poussée explosive des bras pour passer par l'ATR.",
+            step3: "Relever jambes tendues.",
+            jury: "Genoux tendus et passage vertical.",
+            faults: "Genoux fléchis (-0.25 pt), manque de poussée (-0.20 pt)."
+          },
+          {
+            step: 7, name: "Rondade + arrêt stabilisé 3s", diff: "B", family: "Renversement",
+            type: "roundoff", location: "Fin Branche Droite (Sortie)", hold: 3.0, duration: 4.8,
+            gaze: "Mains puis horizon",
+            quickCue: "Demi-tour final, rondade explosive avec rebond vertical et arrêt 3 secondes.",
+            prep: "Demi-tour face à l'angle bas-droit et course d'élan.",
+            step1: "Pose des mains décalée avec quart de tour.",
+            step2: "Fermeture des jambes à la verticale et rebond des épaules.",
+            step3: "Réception immobile 3 secondes et salut final.",
+            jury: "Rebond vertical et arrêt net de 3s.",
+            faults: "Déséquilibre final (-0.20 pt), jambes écartées (-0.10 pt)."
+          }
+        ]
+      },
+      {
+        id: 8,
+        shortTitle: "Ex 8 : Acrobatie Finale",
+        tag: "Explosif",
+        title: "Ex 8 : Spécial Acrobatie Finale (Rondade + Flip-flap)",
+        formula: "Planche (A) → Roulade avant (A) → Saut de chat (B) → ATR 2s (B) → Plongée (C) → Rondade (B) + Flip-flap arrière (C)",
+        darijaNote: "L-li kayt9en l-acrobatie : katjm3 ga3 l-A o l-B f l-bdaya, o katsali b combo nadi f l-akhir : Rondade (B) + Flip-flap arrière (C) !",
+        pathPoints: [
+          { x: 0.14, y: 0.86 },
+          { x: 0.45, y: 0.55 }, // 1. Planche
+          { x: 0.84, y: 0.16 }, // 2. Roulade avant
+          { x: 0.50, y: 0.16 }, // 3. Saut de chat
+          { x: 0.20, y: 0.16 }, // 4. ATR 2s
+          { x: 0.52, y: 0.48 }, // 5. Plongée
+          { x: 0.72, y: 0.68 }, // 6. Rondade
+          { x: 0.86, y: 0.86 }  // 7. Flip-flap arrière
+        ],
+        moves: [
+          {
+            step: 1, name: "Planche faciale 2s", diff: "A", family: "Équilibre",
+            type: "t_scale", location: "Diagonale 1 (Départ)", hold: 2.0, duration: 3.8,
+            gaze: "Horizon devant",
+            quickCue: "Début calme et maîtrisé : buste et jambe arrière à l'horizontale pendant 2 secondes.",
+            prep: "Salut initial à l'angle bas-gauche, pas en avant sur la jambe d'appui.",
+            step1: "Verrouille la jambe d'appui et ouvre les bras latéralement.",
+            step2: "Maintiens l'alignement horizontal en T pendant 2 secondes.",
+            step3: "Redresse le buste et engage la roulade avant.",
+            jury: "2s immobiles et alignement horizontal.",
+            faults: "Maintien trop court (-0.30 pt), jambe basse (-0.15 pt)."
+          },
+          {
+            step: 2, name: "Roulade avant groupée", diff: "A", family: "Rotation avant",
+            type: "roll_fwd", location: "Diagonale 1 (Suite)", hold: 0, duration: 2.5,
+            gaze: "Menton sur sternum",
+            quickCue: "Enroulement fluide et serré jusqu'à l'angle haut-droit, relever sans les mains.",
+            prep: "Fléchis les jambes et pose les mains largeur d'épaules.",
+            step1: "Enroule la nuque et le dos rond.",
+            step2: "Attrape les tibias pour accélérer la rotation.",
+            step3: "Relève-toi debout et pivote vers la largeur haute.",
+            jury: "Fluidité et relever sans les mains.",
+            faults: "Pose du sommet du crâne (-0.30 pt), aide des mains (-0.30 pt)."
+          },
+          {
+            step: 3, name: "Saut de chat", diff: "B", family: "Sauts gymniques",
+            type: "cat_leap", location: "Largeur haute", hold: 0, duration: 2.5,
+            gaze: "Horizon devant",
+            quickCue: "Grand saut bondissant avec montée alternée des genoux au-dessus de l'horizontale.",
+            prep: "Pas chassé dynamique le long de la ligne haute.",
+            step1: "Appel dynamique d'un pied avec élévation du genou opposé.",
+            step2: "Suspension aérienne genoux hauts, buste droit.",
+            step3: "Réception souple à l'angle haut-gauche.",
+            jury: "Hauteur des genoux et posture droite.",
+            faults: "Saut rasant (-0.20 pt), buste penché (-0.10 pt)."
+          },
+          {
+            step: 4, name: "ATR (Appui Tendu Renversé) 2s", diff: "B", family: "Renversement",
+            type: "handstand", location: "Angle Haut-Gauche (Maintien)", hold: 2.0, duration: 4.3,
+            gaze: "Entre les mains",
+            quickCue: "Montée à la verticale et maintien immobile 2 secondes complètes.",
+            prep: "Fente avant longue vers la diagonale descendante.",
+            step1: "Pose les mains largeur d'épaules et monte les jambes serrées.",
+            step2: "Maintiens l'alignement vertical 2 secondes.",
+            step3: "Descente en fente avant contrôlée.",
+            jury: "Verticalité stricte et maintien 2s.",
+            faults: "Maintien trop court (-0.30 pt), dos creux (-0.15 pt)."
+          },
+          {
+            step: 5, name: "Roulade avant sautée (Plongée)", diff: "C", family: "Rotation avant",
+            type: "dive_roll", location: "Diagonale 2", hold: 0, duration: 3.0,
+            gaze: "Mains puis sternum",
+            quickCue: "Impulsion pieds joints, envol corps tendu et roulade groupée fluide.",
+            prep: "Deux pas chassés rapides sur la diagonale.",
+            step1: "Appel des deux pieds vers l'avant-haut.",
+            step2: "Phase d'envol tendue puis amorti progressif sur les bras.",
+            step3: "Relever dynamique pour lancer la ligne acrobatique finale.",
+            jury: "Envol net et réception fluide.",
+            faults: "Pas d'envol (-0.50 pt), chute lourde (-0.20 pt)."
+          },
+          {
+            step: 6, name: "Rondade (Liaison acrobatique)", diff: "B", family: "Renversement",
+            type: "roundoff", location: "Diagonale 2 (Liaison)", hold: 0, duration: 2.6,
+            gaze: "Mains puis horizon",
+            quickCue: "Rondade rapide et basse pour transformer la vitesse horizontale en poussée arrière.",
+            prep: "Course d'élan rapide et sursaut d'attaque rasant.",
+            step1: "Pose des mains décalée avec quart de tour.",
+            step2: "Fouetté puissant des jambes serrées avec courbette.",
+            step3: "Réception pieds joints légèrement inclinée en arrière pour déclencher le flip-flap.",
+            jury: "Vitesse de rotation, fermeture des jambes et rebond immédiat.",
+            faults: "Arrêt entre rondade et flip-flap (-0.30 pt), jambes écartées (-0.10 pt)."
+          },
+          {
+            step: 7, name: "Flip-flap arrière + arrêt 3s", diff: "C", family: "Acrobatie arrière",
+            type: "back_handspring", location: "Diagonale 2 (Sortie)", hold: 3.0, duration: 4.5,
+            gaze: "Vers les mains en arrière",
+            quickCue: "Enchaîné sans arrêt après la rondade : saut arrière bras aux oreilles, passage par l'ATR, courbette et arrêt 3s.",
+            prep: "Dès le contact des pieds de la rondade, lance les bras aux oreilles en poussant vers l'arrière.",
+            step1: "Déséquilibre arrière assis suivi d'une extension explosive des jambes et des hanches.",
+            step2: "Pose des mains largeur d'épaules bras verrouillés, passage par la verticale (ATR) et fouetté des jambes (courbette).",
+            step3: "Réception pieds joints buste redressé, arrêt immobile 3 secondes et salut final au jury.",
+            jury: "Enchaînement direct sans temps mort, bras tendus à l'appui, courbette dynamique et arrêt final 3s.",
+            faults: "Bras fléchis à l'appui (-0.20 à -0.30 pt), trajet trop haut ('cloche') (-0.20 pt), déséquilibre final (-0.20 pt)."
           }
         ]
       }
@@ -781,47 +1301,72 @@
       isPlaying: true,
       loopStep: false,
       speed: 1.0,
-      showJoints: true,
+      showGhost: true,
+      showTrajectory: true,
+      showSummaryTable: false,
       lastFrameTime: null
     };
 
     /**
      * ============================================================================
-     * DOM REFERENCES
+     * DOM ELEMENTS
      * ============================================================================
      */
     const routineTabsEl = document.getElementById('routineTabs');
-    const routineSubtitleEl = document.getElementById('routineSubtitle');
-    const memoryTrickTextEl = document.getElementById('memoryTrickText');
-    const memoryDarijaNoteEl = document.getElementById('memoryDarijaNote');
-    const stepCardsGridEl = document.getElementById('stepCardsGrid');
+    const routineTitleBadgeEl = document.getElementById('routineTitleBadge');
+    const memoryFormulaTextEl = document.getElementById('memoryFormulaText');
+    const memoryDarijaExplanationEl = document.getElementById('memoryDarijaExplanation');
 
-    const activeStepBadgeEl = document.getElementById('activeStepBadge');
+    const btnToggleSummaryTable = document.getElementById('btnToggleSummaryTable');
+    const btnCloseSummaryTable = document.getElementById('btnCloseSummaryTable');
+    const summaryTableBtnLabel = document.getElementById('summaryTableBtnLabel');
+    const summaryTableSection = document.getElementById('summaryTableSection');
+    const summaryTableTitle = document.getElementById('summaryTableTitle');
+    const summaryTableBody = document.getElementById('summaryTableBody');
+
+    const btnToggleGhost = document.getElementById('btnToggleGhost');
+    const ghostLabel = document.getElementById('ghostLabel');
+    const btnToggleTrajectory = document.getElementById('btnToggleTrajectory');
+    const trajLabel = document.getElementById('trajLabel');
+
+    const activeStepNumberEl = document.getElementById('activeStepNumber');
     const activeMoveTitleEl = document.getElementById('activeMoveTitle');
-    const activeMoveDifficultyEl = document.getElementById('activeMoveDifficulty');
+    const activeMoveDiffEl = document.getElementById('activeMoveDiff');
+    const activeMoveFamilyEl = document.getElementById('activeMoveFamily');
     const activeMoveLocationEl = document.getElementById('activeMoveLocation');
-    const activeMoveTipEl = document.getElementById('activeMoveTip');
-    const phaseBadgeEl = document.getElementById('phaseBadge');
-    const holdOverlayEl = document.getElementById('holdOverlay');
-    const holdOverlayTextEl = document.getElementById('holdOverlayText');
+    const canvasPhasePillEl = document.getElementById('canvasPhasePill');
+    const holdBadgeEl = document.getElementById('holdBadge');
+    const holdBadgeTextEl = document.getElementById('holdBadgeText');
+    const activeGazeCueEl = document.getElementById('activeGazeCue');
+    const activeQuickCueEl = document.getElementById('activeQuickCue');
 
     const scrubberTrackEl = document.getElementById('scrubberTrack');
     const scrubberFillEl = document.getElementById('scrubberFill');
-    const stepProgressLabelEl = document.getElementById('stepProgressLabel');
-    const percentLabelEl = document.getElementById('percentLabel');
+    const stepRatioLabelEl = document.getElementById('stepRatioLabel');
+    const percentTextEl = document.getElementById('percentText');
 
     const btnPlayPause = document.getElementById('btnPlayPause');
     const iconPlay = document.getElementById('iconPlay');
     const iconPause = document.getElementById('iconPause');
-    const playPauseText = document.getElementById('playPauseText');
+    const playPauseLabel = document.getElementById('playPauseLabel');
     const btnRestart = document.getElementById('btnRestart');
     const btnPrev = document.getElementById('btnPrev');
     const btnNext = document.getElementById('btnNext');
-    const btnLoopStep = document.getElementById('btnLoopStep');
-    const loopStatusText = document.getElementById('loopStatusText');
-    const btnToggleStickFigure = document.getElementById('btnToggleStickFigure');
-    const jointsLabel = document.getElementById('jointsLabel');
+    const chkLoopStep = document.getElementById('chkLoopStep');
     const speedButtons = document.querySelectorAll('.speed-btn');
+    const phaseJumpButtons = document.querySelectorAll('.phase-jump-btn');
+
+    const mapLineInfoEl = document.getElementById('mapLineInfo');
+    const stepPillsGridEl = document.getElementById('stepPillsGrid');
+
+    const detailHeaderTitleEl = document.getElementById('detailHeaderTitle');
+    const detailFamilyPillEl = document.getElementById('detailFamilyPill');
+    const detailPrepTextEl = document.getElementById('detailPrepText');
+    const detailJuryTextEl = document.getElementById('detailJuryText');
+    const detailStep1El = document.getElementById('detailStep1');
+    const detailStep2El = document.getElementById('detailStep2');
+    const detailStep3El = document.getElementById('detailStep3');
+    const detailFaultsTextEl = document.getElementById('detailFaultsText');
 
     const gymCanvas = document.getElementById('gymCanvas');
     const gymCtx = gymCanvas.getContext('2d');
@@ -830,15 +1375,9 @@
 
     /**
      * ============================================================================
-     * HELPERS & DIFFICULTY STYLING
+     * MATH & STYLE HELPERS
      * ============================================================================
      */
-    function getDiffBadgeClasses(diff) {
-      if (diff === 'A') return 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40';
-      if (diff === 'B') return 'bg-sky-500/20 text-sky-300 border-sky-500/40';
-      return 'bg-amber-500/20 text-amber-300 border-amber-500/40';
-    }
-
     function lerp(a, b, t) {
       return a + (b - a) * t;
     }
@@ -851,9 +1390,15 @@
       return -(Math.cos(Math.PI * t) - 1) / 2;
     }
 
+    function getDiffStyle(diff) {
+      if (diff === 'A') return 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40';
+      if (diff === 'B') return 'bg-blue-500/20 text-blue-300 border-blue-500/40';
+      return 'bg-amber-500/20 text-amber-300 border-amber-500/40';
+    }
+
     /**
      * ============================================================================
-     * UI RENDERING: ROUTINE TABS & STEP CARDS
+     * UI RENDERING: ROUTINE TABS, SUMMARY TABLE, STEP PILLS & TECHNICAL DETAILS
      * ============================================================================
      */
     function renderRoutineTabs() {
@@ -863,24 +1408,62 @@
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = isActive
-          ? 'text-left p-3 rounded-xl bg-sky-500/15 border-2 border-sky-400 shadow-lg shadow-sky-500/10 transition'
-          : 'text-left p-3 rounded-xl bg-slate-900 hover:bg-slate-800/90 border border-slate-800 transition';
+          ? 'text-left p-3 rounded-xl bg-blue-600/20 border-2 border-blue-400 shadow-lg shadow-blue-500/10 transition flex flex-col justify-between gap-1.5'
+          : 'text-left p-3 rounded-xl bg-slate-900 hover:bg-slate-850 border border-slate-800 transition flex flex-col justify-between gap-1.5';
 
         btn.innerHTML = `
-          <div class="flex items-center justify-between gap-1 mb-1">
-            <span class="text-xs font-extrabold ${isActive ? 'text-sky-300' : 'text-slate-200'}">${r.shortTitle}</span>
-            <span class="text-[10px] font-bold px-1.5 py-0.5 rounded ${isActive ? 'bg-sky-500 text-slate-950' : 'bg-slate-800 text-slate-400'}">2A·3B·2C</span>
+          <div class="flex items-center justify-between gap-1.5">
+            <span class="text-xs sm:text-sm font-extrabold ${isActive ? 'text-white' : 'text-slate-200'}">${r.shortTitle}</span>
+            <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-md ${isActive ? 'bg-blue-500 text-white' : 'bg-slate-800 text-slate-400'}">${r.tag}</span>
           </div>
-          <p class="text-[11px] leading-snug ${isActive ? 'text-slate-200' : 'text-slate-400'} line-clamp-2">${r.subtitle}</p>
+          <p class="text-[11px] leading-snug ${isActive ? 'text-blue-200' : 'text-slate-400'} line-clamp-2">${r.formula}</p>
         `;
-        btn.addEventListener('click', () => selectRoutine(idx));
+        btn.addEventListener('click', () => {
+          state.routineIndex = idx;
+          state.stepIndex = 0;
+          state.stepElapsed = 0;
+          state.isPlaying = true;
+          renderRoutineTabs();
+          syncAllUI();
+        });
         routineTabsEl.appendChild(btn);
       });
     }
 
-    function renderStepCards() {
+    function renderSummaryTable() {
       const routine = ROUTINES[state.routineIndex];
-      stepCardsGridEl.innerHTML = '';
+      summaryTableTitle.textContent = `Tableau Récapitulatif : ${routine.title}`;
+      summaryTableBody.innerHTML = '';
+
+      routine.moves.forEach((m, idx) => {
+        const isCurrent = idx === state.stepIndex;
+        const tr = document.createElement('tr');
+        tr.className = isCurrent
+          ? 'bg-blue-500/15 text-white cursor-pointer'
+          : 'hover:bg-slate-850/80 text-slate-200 cursor-pointer transition';
+
+        tr.innerHTML = `
+          <td class="py-2.5 px-3 font-black text-blue-400">${m.step}</td>
+          <td class="py-2.5 px-3 font-bold">${m.name}</td>
+          <td class="py-2.5 px-3 text-center">
+            <span class="px-2 py-0.5 rounded text-xs font-extrabold border ${getDiffStyle(m.diff)}">${m.diff}</span>
+          </td>
+          <td class="py-2.5 px-3 text-slate-300">${m.family}</td>
+          <td class="py-2.5 px-3 text-slate-400">${m.location}</td>
+          <td class="py-2.5 px-3 text-slate-300 max-w-xs">${m.quickCue}</td>
+        `;
+        tr.addEventListener('click', () => {
+          state.stepIndex = idx;
+          state.stepElapsed = 0;
+          syncAllUI();
+        });
+        summaryTableBody.appendChild(tr);
+      });
+    }
+
+    function renderStepPills() {
+      const routine = ROUTINES[state.routineIndex];
+      stepPillsGridEl.innerHTML = '';
 
       routine.moves.forEach((m, idx) => {
         const isActive = idx === state.stepIndex;
@@ -888,33 +1471,33 @@
 
         const card = document.createElement('button');
         card.type = 'button';
-        card.className = `text-left p-3.5 rounded-2xl border transition flex flex-col justify-between gap-2.5 relative ${
+        card.className = `text-left p-3 rounded-2xl border transition flex flex-col justify-between gap-2 ${
           isActive
-            ? 'bg-slate-800/95 border-sky-400 ring-2 ring-sky-400/30 shadow-lg shadow-sky-500/10'
+            ? 'bg-slate-800 border-blue-400 ring-2 ring-blue-400/30 shadow-lg'
             : isDone
-            ? 'bg-slate-900/80 border-slate-700/80 opacity-85 hover:opacity-100'
+            ? 'bg-slate-900/90 border-slate-700/80 opacity-85 hover:opacity-100'
             : 'bg-slate-900 border-slate-800 hover:border-slate-700'
         }`;
 
-        const holdTag = m.hold > 0
-          ? `<span class="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-md bg-amber-500/15 text-amber-300 border border-amber-500/30">⏱ ${m.hold}s</span>`
-          : `<span class="text-[10px] font-medium text-slate-500">Enchaîné</span>`;
+        const holdChip = m.hold > 0
+          ? `<span class="text-[10px] font-extrabold px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30">⏱ ${m.hold}s</span>`
+          : `<span class="text-[10px] font-semibold text-slate-500">Enchaîné</span>`;
 
         card.innerHTML = `
           <div>
-            <div class="flex items-center justify-between gap-1.5 mb-2">
-              <span class="w-6 h-6 rounded-lg text-xs font-extrabold flex items-center justify-center ${
-                isActive ? 'bg-sky-400 text-slate-950' : isDone ? 'bg-emerald-500/20 text-emerald-300' : 'bg-slate-800 text-slate-300'
+            <div class="flex items-center justify-between gap-1 mb-1.5">
+              <span class="w-6 h-6 rounded-lg text-xs font-black flex items-center justify-center ${
+                isActive ? 'bg-blue-500 text-white' : isDone ? 'bg-emerald-500/20 text-emerald-300' : 'bg-slate-800 text-slate-300'
               }">${m.step}</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-extrabold border ${getDiffBadgeClasses(m.diff)}">${m.diff}</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-extrabold border ${getDiffStyle(m.diff)}">${m.diff}</span>
             </div>
-            <h4 class="text-xs sm:text-sm font-bold text-white leading-snug mb-1">${m.name}</h4>
-            <p class="text-[11px] text-slate-400">${m.location}</p>
+            <h4 class="text-xs sm:text-sm font-extrabold text-white leading-snug">${m.name}</h4>
+            <p class="text-[11px] text-slate-400 mt-0.5">${m.family}</p>
           </div>
           <div class="pt-2 border-t border-slate-800/80 flex items-center justify-between">
-            ${holdTag}
-            <span class="text-[10px] font-semibold ${isActive ? 'text-sky-400' : 'text-slate-500'}">
-              ${isActive ? 'En cours ▶' : 'Voir'}
+            ${holdChip}
+            <span class="text-[10px] font-bold ${isActive ? 'text-blue-400' : 'text-slate-500'}">
+              ${isActive ? 'Actif ▶' : 'Voir'}
             </span>
           </div>
         `;
@@ -922,315 +1505,349 @@
         card.addEventListener('click', () => {
           state.stepIndex = idx;
           state.stepElapsed = 0;
-          syncUI();
+          syncAllUI();
         });
 
-        stepCardsGridEl.appendChild(card);
+        stepPillsGridEl.appendChild(card);
       });
     }
 
-    function syncUI() {
+    function syncAllUI() {
       const routine = ROUTINES[state.routineIndex];
       const move = routine.moves[state.stepIndex];
 
-      routineSubtitleEl.textContent = routine.title;
-      memoryTrickTextEl.textContent = routine.memoryTrick;
-      memoryDarijaNoteEl.textContent = `💡 ${routine.darijaNote}`;
+      // Banner & Memory Trick
+      routineTitleBadgeEl.textContent = routine.title;
+      memoryFormulaTextEl.textContent = routine.formula;
+      memoryDarijaExplanationEl.textContent = `💡 Astuce Darija : ${routine.darijaNote}`;
 
-      activeStepBadgeEl.textContent = move.step;
+      // Stage Header & Cues
+      activeStepNumberEl.textContent = move.step;
       activeMoveTitleEl.textContent = move.name;
-      activeMoveDifficultyEl.textContent = `Niveau ${move.diff}`;
-      activeMoveDifficultyEl.className = `px-2 py-0.5 rounded text-xs font-extrabold border ${getDiffBadgeClasses(move.diff)}`;
+      activeMoveDiffEl.textContent = `Niveau ${move.diff}`;
+      activeMoveDiffEl.className = `px-2 py-0.5 rounded-md text-xs font-extrabold border ${getDiffStyle(move.diff)}`;
+      activeMoveFamilyEl.textContent = move.family;
       activeMoveLocationEl.textContent = move.location;
-      activeMoveTipEl.textContent = move.tip;
+      activeGazeCueEl.textContent = `👁 Regard : ${move.gaze}`;
+      activeQuickCueEl.textContent = move.quickCue;
+      mapLineInfoEl.textContent = `Trajet actif : ${move.location}`;
 
-      stepProgressLabelEl.textContent = `${move.step} / ${routine.moves.length}`;
+      stepRatioLabelEl.textContent = `${move.step} / ${routine.moves.length}`;
 
-      // Play/Pause button state
+      // Deep Step-by-Step Pedagogical Breakdown
+      detailHeaderTitleEl.textContent = `Élément ${move.step} : ${move.name} (Niveau ${move.diff})`;
+      detailFamilyPillEl.textContent = `Famille gymnique : ${move.family}`;
+      detailPrepTextEl.textContent = move.prep;
+      detailJuryTextEl.textContent = move.jury;
+      detailStep1El.textContent = move.step1;
+      detailStep2El.textContent = move.step2;
+      detailStep3El.textContent = move.step3;
+      detailFaultsTextEl.textContent = move.faults;
+
+      // Play/Pause button
       if (state.isPlaying) {
         iconPlay.classList.add('hidden');
         iconPause.classList.remove('hidden');
-        playPauseText.textContent = 'Pause';
+        playPauseLabel.textContent = 'Pause';
       } else {
         iconPlay.classList.remove('hidden');
         iconPause.classList.add('hidden');
-        playPauseText.textContent = 'Lecture';
+        playPauseLabel.textContent = 'Lecture';
       }
 
-      renderStepCards();
-    }
-
-    function selectRoutine(index) {
-      state.routineIndex = index;
-      state.stepIndex = 0;
-      state.stepElapsed = 0;
-      state.isPlaying = true;
-      renderRoutineTabs();
-      syncUI();
+      renderStepPills();
+      if (state.showSummaryTable) renderSummaryTable();
     }
 
     /**
      * ============================================================================
-     * BIOMECHANICAL ARTICULATED GYMNAST POSE ENGINE (KEYFRAME INTERPOLATION)
+     * ANATOMICAL KEYFRAME ENGINE & IDEAL KEY-POSITION TARGET POSES
      * ============================================================================
-     * Each pose defines:
-     * - hipX: normalized horizontal displacement (-0.38 to +0.38)
-     * - hipY: height of hip above mat in body-lengths (standing ~ 0.52, mat = 0)
-     * - torsoAngle: radians (0 = upright vertical, +PI/2 = leaning forward horizontal, PI = upside down handstand)
-     * - shoulderAngle: relative to torso (0 = arms down at sides, PI = arms overhead by ears)
-     * - elbowAngle: bend at elbow (0 = straight)
-     * - hipBend: angle of thigh relative to torso (0 = straight body line, >0 = folded forward)
-     * - kneeBend: bend at knee (0 = straight leg, >0 = tucked knee)
-     * - splitAngle: scissor spread between left and right legs (for cartwheel, scale, cat leap)
-     * - scale360: horizontal foreshortening cos(yaw) for 360° twist jump
      */
-    function interpolatePose(poseA, poseB, t) {
+    function interpolatePose(pA, pB, t) {
       const e = easeInOutSine(clamp01(t));
       const res = {};
-      for (const key of Object.keys(poseA)) {
-        res[key] = lerp(poseA[key], poseB[key], e);
+      for (const k of Object.keys(pA)) {
+        res[k] = lerp(pA[k], pB[k], e);
       }
       return res;
     }
 
-    function evaluateKeyframes(keyframes, progress) {
-      const p = clamp01(progress);
-      for (let i = 0; i < keyframes.length - 1; i++) {
-        const k0 = keyframes[i];
-        const k1 = keyframes[i + 1];
-        if (p >= k0.t && p <= k1.t) {
-          const localT = (p - k0.t) / (k1.t - k0.t || 1);
-          return interpolatePose(k0.pose, k1.pose, localT);
+    function evaluateKeyframes(kfs, p) {
+      const t = clamp01(p);
+      for (let i = 0; i < kfs.length - 1; i++) {
+        if (t >= kfs[i].t && t <= kfs[i + 1].t) {
+          const local = (t - kfs[i].t) / (kfs[i + 1].t - kfs[i].t || 1);
+          return interpolatePose(kfs[i].pose, kfs[i + 1].pose, local);
         }
       }
-      return keyframes[keyframes.length - 1].pose;
+      return kfs[kfs.length - 1].pose;
     }
 
-    // Standard reusable poses
-    const POSE_SALUTE = {
-      hipX: -0.32, hipY: 0.52, torsoAngle: 0, shoulderAngle: 2.85,
-      elbowAngle: 0.1, hipBend: 0, kneeBend: 0, splitAngle: 0, yaw: 0
-    };
-
-    const POSE_STAND_END = {
-      hipX: 0.32, hipY: 0.52, torsoAngle: 0, shoulderAngle: 2.95,
-      elbowAngle: 0.08, hipBend: 0, kneeBend: 0, splitAngle: 0, yaw: 0
-    };
+    function getTargetGhostPose(moveType) {
+      switch (moveType) {
+        case 't_scale':
+          return { hipX: 0.0, hipY: 0.52, torsoAngle: 1.56, shoulderAngle: 2.95, elbowAngle: 0.04, hipBend: 1.56, kneeBend: 0.0, splitAngle: 1.57, backArch: 0.05 };
+        case 'handstand':
+        case 'handstand_roll':
+          return { hipX: 0.0, hipY: 0.58, torsoAngle: 3.1416, shoulderAngle: 3.10, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0.0 };
+        case 'roll_fwd':
+          return { hipX: 0.0, hipY: 0.21, torsoAngle: 3.14, shoulderAngle: 0.75, elbowAngle: 1.1, hipBend: 2.25, kneeBend: 2.3, splitAngle: 0.0, backArch: -0.25 };
+        case 'dive_roll':
+          return { hipX: -0.06, hipY: 0.72, torsoAngle: 1.32, shoulderAngle: 2.95, elbowAngle: 0.05, hipBend: 0.1, kneeBend: 0.05, splitAngle: 0.0, backArch: 0.1 };
+        case 'jump_360':
+          return { hipX: 0.0, hipY: 0.84, torsoAngle: 0.0, shoulderAngle: 3.08, elbowAngle: 0.04, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0.0 };
+        case 'cat_leap':
+          return { hipX: 0.0, hipY: 0.84, torsoAngle: -0.04, shoulderAngle: 2.55, elbowAngle: 0.4, hipBend: 1.6, kneeBend: 1.8, splitAngle: 0.75, backArch: 0.0 };
+        case 'roll_bwd':
+          return { hipX: 0.0, hipY: 0.22, torsoAngle: -3.14, shoulderAngle: 2.7, elbowAngle: 0.9, hipBend: 2.2, kneeBend: 2.25, splitAngle: 0.0, backArch: -0.25 };
+        case 'roll_bwd_pike':
+          return { hipX: 0.0, hipY: 0.56, torsoAngle: -3.1416, shoulderAngle: 3.08, elbowAngle: 0.04, hipBend: 0.08, kneeBend: 0.0, splitAngle: 0.0, backArch: 0.0 };
+        case 'cartwheel':
+          return { hipX: 0.0, hipY: 0.56, torsoAngle: 3.1416, shoulderAngle: 3.08, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 1.75, backArch: 0.0 };
+        case 'roundoff':
+          return { hipX: 0.0, hipY: 0.58, torsoAngle: 3.1416, shoulderAngle: 3.10, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0.0 };
+        case 'bridge':
+          return { hipX: 0.0, hipY: 0.44, torsoAngle: 2.25, shoulderAngle: 3.05, elbowAngle: 0.04, hipBend: -0.75, kneeBend: 0.25, splitAngle: 0.0, backArch: 0.85 };
+        case 'back_handspring':
+          return { hipX: 0.0, hipY: 0.58, torsoAngle: -3.1416, shoulderAngle: 3.10, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0.1 };
+        default:
+          return null;
+      }
+    }
 
     function getGymnastPose(moveType, p, holdDuration) {
-      let phaseLabel = 'Exécution';
+      let phaseLabel = 'Phase 2 : Exécution';
       let holdRemaining = 0;
 
-      // 1. ROULADE AVANT GROUPÉE (A)
-      if (moveType === 'roll_fwd') {
-        if (p < 0.25) phaseLabel = 'Impulsion & Pose des mains';
-        else if (p < 0.72) phaseLabel = 'Enroulement dos rond (Groupé)';
-        else phaseLabel = 'Relever sans les mains';
-
-        const pose = evaluateKeyframes([
-          { t: 0.00, pose: { hipX: -0.34, hipY: 0.52, torsoAngle: 0.05, shoulderAngle: 2.7, elbowAngle: 0.1, hipBend: 0.1, kneeBend: 0.15, splitAngle: 0, yaw: 0 } },
-          { t: 0.22, pose: { hipX: -0.22, hipY: 0.34, torsoAngle: 1.45, shoulderAngle: 1.65, elbowAngle: 0.2, hipBend: 1.5, kneeBend: 1.3, splitAngle: 0, yaw: 0 } },
-          { t: 0.45, pose: { hipX: -0.02, hipY: 0.22, torsoAngle: 3.14, shoulderAngle: 0.7, elbowAngle: 1.1, hipBend: 2.2, kneeBend: 2.25, splitAngle: 0, yaw: 0 } },
-          { t: 0.70, pose: { hipX: 0.16, hipY: 0.20, torsoAngle: 4.85, shoulderAngle: 0.8, elbowAngle: 1.0, hipBend: 2.3, kneeBend: 2.3, splitAngle: 0, yaw: 0 } },
-          { t: 0.86, pose: { hipX: 0.26, hipY: 0.34, torsoAngle: 5.85, shoulderAngle: 2.2, elbowAngle: 0.3, hipBend: 1.3, kneeBend: 1.4, splitAngle: 0, yaw: 0 } },
-          { t: 1.00, pose: { hipX: 0.34, hipY: 0.52, torsoAngle: 6.28, shoulderAngle: 2.8, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0, yaw: 0 } }
-        ], p);
-        return { pose, phaseLabel, holdRemaining };
-      }
-
-      // 2. ROULADE AVANT SAUTÉE / PLONGÉE (C)
-      if (moveType === 'dive_roll') {
-        if (p < 0.22) phaseLabel = 'Appel dynamique';
-        else if (p < 0.46) phaseLabel = 'Phase d\'envol (Plongée)';
-        else if (p < 0.78) phaseLabel = 'Amorti bras & Roulade';
-        else phaseLabel = 'Relever dynamique';
-
-        const pose = evaluateKeyframes([
-          { t: 0.00, pose: { hipX: -0.36, hipY: 0.52, torsoAngle: 0.15, shoulderAngle: 0.4, elbowAngle: 0.2, hipBend: 0.2, kneeBend: 0.25, splitAngle: 0, yaw: 0 } },
-          { t: 0.18, pose: { hipX: -0.26, hipY: 0.40, torsoAngle: 0.35, shoulderAngle: -0.4, elbowAngle: 0.3, hipBend: 0.75, kneeBend: 0.9, splitAngle: 0, yaw: 0 } },
-          { t: 0.34, pose: { hipX: -0.10, hipY: 0.68, torsoAngle: 1.35, shoulderAngle: 2.95, elbowAngle: 0.05, hipBend: 0.12, kneeBend: 0.05, splitAngle: 0, yaw: 0 } },
-          { t: 0.48, pose: { hipX: 0.04, hipY: 0.52, torsoAngle: 2.15, shoulderAngle: 2.85, elbowAngle: 0.15, hipBend: 0.25, kneeBend: 0.1, splitAngle: 0, yaw: 0 } },
-          { t: 0.64, pose: { hipX: 0.15, hipY: 0.22, torsoAngle: 3.65, shoulderAngle: 0.9, elbowAngle: 1.0, hipBend: 2.1, kneeBend: 2.2, splitAngle: 0, yaw: 0 } },
-          { t: 0.82, pose: { hipX: 0.26, hipY: 0.26, torsoAngle: 5.35, shoulderAngle: 1.8, elbowAngle: 0.5, hipBend: 1.8, kneeBend: 1.8, splitAngle: 0, yaw: 0 } },
-          { t: 1.00, pose: { hipX: 0.36, hipY: 0.52, torsoAngle: 6.28, shoulderAngle: 2.9, elbowAngle: 0.08, hipBend: 0, kneeBend: 0, splitAngle: 0, yaw: 0 } }
-        ], p);
-        return { pose, phaseLabel, holdRemaining };
-      }
-
-      // 3. SAUT TOUR COMPLET 360° (B)
-      if (moveType === 'jump_360') {
-        if (p < 0.25) phaseLabel = 'Préparation / Flexion';
-        else if (p < 0.75) phaseLabel = 'Envol & Rotation 360°';
-        else phaseLabel = 'Réception équilibrée';
-
-        const pose = evaluateKeyframes([
-          { t: 0.00, pose: { hipX: -0.18, hipY: 0.52, torsoAngle: 0.05, shoulderAngle: 1.4, elbowAngle: 0.1, hipBend: 0.1, kneeBend: 0.1, splitAngle: 0, yaw: 0 } },
-          { t: 0.22, pose: { hipX: -0.10, hipY: 0.39, torsoAngle: 0.28, shoulderAngle: -0.5, elbowAngle: 0.2, hipBend: 0.65, kneeBend: 0.85, splitAngle: 0, yaw: 0 } },
-          { t: 0.50, pose: { hipX: 0.02, hipY: 0.82, torsoAngle: 0.0, shoulderAngle: 3.05, elbowAngle: 0.05, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0, yaw: Math.PI } },
-          { t: 0.76, pose: { hipX: 0.12, hipY: 0.40, torsoAngle: 0.25, shoulderAngle: 1.3, elbowAngle: 0.15, hipBend: 0.6, kneeBend: 0.8, splitAngle: 0, yaw: Math.PI * 2 } },
-          { t: 1.00, pose: { hipX: 0.18, hipY: 0.52, torsoAngle: 0.0, shoulderAngle: 2.6, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0, yaw: Math.PI * 2 } }
-        ], p);
-        return { pose, phaseLabel, holdRemaining };
-      }
-
-      // 4. ATR / APPUI TENDU RENVERSÉ 2s (B)
-      if (moveType === 'handstand') {
-        if (p < 0.28) phaseLabel = 'Montée en fente vers ATR';
-        else if (p < 0.76) {
-          phaseLabel = 'Maintien ATR (2 secondes)';
-          const holdRatio = (p - 0.28) / (0.76 - 0.28);
-          holdRemaining = Math.max(0, holdDuration * (1 - holdRatio));
-        } else phaseLabel = 'Descente contrôlée en fente';
-
-        const pose = evaluateKeyframes([
-          { t: 0.00, pose: { hipX: -0.32, hipY: 0.52, torsoAngle: 0.1, shoulderAngle: 2.9, elbowAngle: 0.05, hipBend: 0.1, kneeBend: 0.1, splitAngle: 0.35, yaw: 0 } },
-          { t: 0.16, pose: { hipX: -0.14, hipY: 0.44, torsoAngle: 1.65, shoulderAngle: 3.05, elbowAngle: 0.05, hipBend: 0.2, kneeBend: 0.05, splitAngle: 1.1, yaw: 0 } },
-          { t: 0.28, pose: { hipX: 0.00, hipY: 0.58, torsoAngle: 3.14, shoulderAngle: 3.10, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, yaw: 0 } },
-          { t: 0.76, pose: { hipX: 0.00, hipY: 0.58, torsoAngle: 3.14, shoulderAngle: 3.10, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, yaw: 0 } },
-          { t: 0.88, pose: { hipX: 0.14, hipY: 0.44, torsoAngle: 1.65, shoulderAngle: 3.05, elbowAngle: 0.05, hipBend: 0.2, kneeBend: 0.05, splitAngle: 1.0, yaw: 0 } },
-          { t: 1.00, pose: { hipX: 0.32, hipY: 0.52, torsoAngle: 0.0, shoulderAngle: 2.85, elbowAngle: 0.08, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.25, yaw: 0 } }
-        ], p);
-        return { pose, phaseLabel, holdRemaining };
-      }
-
-      // 5. PLANCHE FACIALE 2s (A)
       if (moveType === 't_scale') {
-        if (p < 0.24) phaseLabel = 'Placement de la planche';
+        if (p < 0.24) phaseLabel = 'Phase 1 : Placement du T';
         else if (p < 0.78) {
-          phaseLabel = 'Maintien Planche (2 secondes)';
-          const holdRatio = (p - 0.24) / (0.78 - 0.24);
-          holdRemaining = Math.max(0, holdDuration * (1 - holdRatio));
-        } else phaseLabel = 'Redressement contrôlé';
+          phaseLabel = 'Phase 2 : Maintien Planche (2s)';
+          holdRemaining = Math.max(0, holdDuration * (1 - (p - 0.24) / 0.54));
+        } else phaseLabel = 'Phase 3 : Redressement';
 
         const pose = evaluateKeyframes([
-          { t: 0.00, pose: { hipX: -0.22, hipY: 0.52, torsoAngle: 0.0, shoulderAngle: 2.6, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, yaw: 0 } },
-          { t: 0.24, pose: { hipX: 0.00, hipY: 0.52, torsoAngle: 1.55, shoulderAngle: 2.95, elbowAngle: 0.05, hipBend: 1.55, kneeBend: 0.0, splitAngle: 1.57, yaw: 0 } },
-          { t: 0.78, pose: { hipX: 0.00, hipY: 0.52, torsoAngle: 1.55, shoulderAngle: 2.95, elbowAngle: 0.05, hipBend: 1.55, kneeBend: 0.0, splitAngle: 1.57, yaw: 0 } },
-          { t: 1.00, pose: { hipX: 0.22, hipY: 0.52, torsoAngle: 0.0, shoulderAngle: 2.6, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, yaw: 0 } }
+          { t: 0.00, pose: { hipX: -0.22, hipY: 0.52, torsoAngle: 0.0, shoulderAngle: 2.5, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0.0 } },
+          { t: 0.24, pose: { hipX: 0.00, hipY: 0.52, torsoAngle: 1.56, shoulderAngle: 2.95, elbowAngle: 0.04, hipBend: 1.56, kneeBend: 0.0, splitAngle: 1.57, backArch: 0.05 } },
+          { t: 0.78, pose: { hipX: 0.00, hipY: 0.52, torsoAngle: 1.56, shoulderAngle: 2.95, elbowAngle: 0.04, hipBend: 1.56, kneeBend: 0.0, splitAngle: 1.57, backArch: 0.05 } },
+          { t: 1.00, pose: { hipX: 0.22, hipY: 0.52, torsoAngle: 0.0, shoulderAngle: 2.6, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0.0 } }
         ], p);
         return { pose, phaseLabel, holdRemaining };
       }
 
-      // 6. ROULADE ARRIÈRE SIMPLE (A)
-      if (moveType === 'roll_bwd') {
-        if (p < 0.28) phaseLabel = 'Déséquilibre arrière groupé';
-        else if (p < 0.72) phaseLabel = 'Poussée des bras & Passage nuque';
-        else phaseLabel = 'Réception pieds groupés';
+      if (moveType === 'handstand') {
+        if (p < 0.28) phaseLabel = 'Phase 1 : Montée en fente';
+        else if (p < 0.76) {
+          phaseLabel = 'Phase 2 : Maintien ATR (2s)';
+          holdRemaining = Math.max(0, holdDuration * (1 - (p - 0.28) / 0.48));
+        } else phaseLabel = 'Phase 3 : Descente contrôlée';
 
         const pose = evaluateKeyframes([
-          { t: 0.00, pose: { hipX: 0.32, hipY: 0.52, torsoAngle: 0.0, shoulderAngle: 2.6, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0, yaw: 0 } },
-          { t: 0.24, pose: { hipX: 0.18, hipY: 0.22, torsoAngle: -0.75, shoulderAngle: 2.5, elbowAngle: 1.3, hipBend: 2.1, kneeBend: 2.2, splitAngle: 0, yaw: 0 } },
-          { t: 0.50, pose: { hipX: 0.00, hipY: 0.22, torsoAngle: -3.14, shoulderAngle: 2.7, elbowAngle: 0.9, hipBend: 2.15, kneeBend: 2.2, splitAngle: 0, yaw: 0 } },
-          { t: 0.76, pose: { hipX: -0.18, hipY: 0.26, torsoAngle: -4.95, shoulderAngle: 2.4, elbowAngle: 0.3, hipBend: 1.6, kneeBend: 1.6, splitAngle: 0, yaw: 0 } },
-          { t: 1.00, pose: { hipX: -0.32, hipY: 0.52, torsoAngle: -6.28, shoulderAngle: 2.7, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0, yaw: 0 } }
+          { t: 0.00, pose: { hipX: -0.32, hipY: 0.52, torsoAngle: 0.1, shoulderAngle: 2.9, elbowAngle: 0.05, hipBend: 0.1, kneeBend: 0.1, splitAngle: 0.35, backArch: 0.0 } },
+          { t: 0.16, pose: { hipX: -0.14, hipY: 0.44, torsoAngle: 1.65, shoulderAngle: 3.05, elbowAngle: 0.04, hipBend: 0.2, kneeBend: 0.05, splitAngle: 1.1, backArch: 0.0 } },
+          { t: 0.28, pose: { hipX: 0.00, hipY: 0.58, torsoAngle: 3.1416, shoulderAngle: 3.10, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0.0 } },
+          { t: 0.76, pose: { hipX: 0.00, hipY: 0.58, torsoAngle: 3.1416, shoulderAngle: 3.10, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0.0 } },
+          { t: 0.88, pose: { hipX: 0.14, hipY: 0.44, torsoAngle: 1.65, shoulderAngle: 3.05, elbowAngle: 0.04, hipBend: 0.2, kneeBend: 0.05, splitAngle: 1.0, backArch: 0.0 } },
+          { t: 1.00, pose: { hipX: 0.32, hipY: 0.52, torsoAngle: 0.0, shoulderAngle: 2.85, elbowAngle: 0.08, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.25, backArch: 0.0 } }
         ], p);
         return { pose, phaseLabel, holdRemaining };
       }
 
-      // 7. ROULADE ARRIÈRE PIQUÉE (C)
-      if (moveType === 'roll_bwd_pike') {
-        if (p < 0.28) phaseLabel = 'Descente jambes tendues';
-        else if (p < 0.64) phaseLabel = 'Poussée bras → Passage vertical ATR';
-        else phaseLabel = 'Fermeture piquée & Redressement';
+      if (moveType === 'roll_fwd') {
+        if (p < 0.25) phaseLabel = 'Phase 1 : Pose mains & nuque';
+        else if (p < 0.72) phaseLabel = 'Phase 2 : Enroulement groupé';
+        else phaseLabel = 'Phase 3 : Relever sans les mains';
 
         const pose = evaluateKeyframes([
-          { t: 0.00, pose: { hipX: 0.32, hipY: 0.52, torsoAngle: 0.0, shoulderAngle: 2.7, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0, yaw: 0 } },
-          { t: 0.24, pose: { hipX: 0.16, hipY: 0.20, torsoAngle: -0.85, shoulderAngle: 2.6, elbowAngle: 1.2, hipBend: 2.35, kneeBend: 0.05, splitAngle: 0, yaw: 0 } },
-          { t: 0.52, pose: { hipX: 0.00, hipY: 0.56, torsoAngle: -3.14, shoulderAngle: 3.08, elbowAngle: 0.05, hipBend: 0.1, kneeBend: 0.0, splitAngle: 0, yaw: 0 } },
-          { t: 0.76, pose: { hipX: -0.18, hipY: 0.36, torsoAngle: -4.85, shoulderAngle: 2.8, elbowAngle: 0.15, hipBend: 1.5, kneeBend: 0.05, splitAngle: 0, yaw: 0 } },
-          { t: 1.00, pose: { hipX: -0.32, hipY: 0.52, torsoAngle: -6.28, shoulderAngle: 2.85, elbowAngle: 0.08, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0, yaw: 0 } }
+          { t: 0.00, pose: { hipX: -0.34, hipY: 0.52, torsoAngle: 0.05, shoulderAngle: 2.7, elbowAngle: 0.1, hipBend: 0.1, kneeBend: 0.15, splitAngle: 0, backArch: 0 } },
+          { t: 0.22, pose: { hipX: -0.22, hipY: 0.34, torsoAngle: 1.45, shoulderAngle: 1.65, elbowAngle: 0.2, hipBend: 1.5, kneeBend: 1.3, splitAngle: 0, backArch: -0.15 } },
+          { t: 0.48, pose: { hipX: 0.00, hipY: 0.21, torsoAngle: 3.14, shoulderAngle: 0.75, elbowAngle: 1.1, hipBend: 2.25, kneeBend: 2.3, splitAngle: 0, backArch: -0.25 } },
+          { t: 0.72, pose: { hipX: 0.16, hipY: 0.20, torsoAngle: 4.85, shoulderAngle: 0.85, elbowAngle: 1.0, hipBend: 2.3, kneeBend: 2.3, splitAngle: 0, backArch: -0.2 } },
+          { t: 0.86, pose: { hipX: 0.26, hipY: 0.34, torsoAngle: 5.85, shoulderAngle: 2.2, elbowAngle: 0.3, hipBend: 1.3, kneeBend: 1.4, splitAngle: 0, backArch: 0 } },
+          { t: 1.00, pose: { hipX: 0.34, hipY: 0.52, torsoAngle: 6.283, shoulderAngle: 2.8, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0, backArch: 0 } }
         ], p);
         return { pose, phaseLabel, holdRemaining };
       }
 
-      // 8. SAUT DE CHAT (B)
+      if (moveType === 'dive_roll') {
+        if (p < 0.22) phaseLabel = 'Phase 1 : Appel pieds joints';
+        else if (p < 0.48) phaseLabel = 'Phase 2 : Envol (Plongée)';
+        else phaseLabel = 'Phase 3 : Amorti & Roulade';
+
+        const pose = evaluateKeyframes([
+          { t: 0.00, pose: { hipX: -0.36, hipY: 0.52, torsoAngle: 0.15, shoulderAngle: 0.4, elbowAngle: 0.2, hipBend: 0.2, kneeBend: 0.25, splitAngle: 0, backArch: 0 } },
+          { t: 0.18, pose: { hipX: -0.26, hipY: 0.39, torsoAngle: 0.35, shoulderAngle: -0.45, elbowAngle: 0.3, hipBend: 0.75, kneeBend: 0.9, splitAngle: 0, backArch: 0 } },
+          { t: 0.35, pose: { hipX: -0.06, hipY: 0.72, torsoAngle: 1.32, shoulderAngle: 2.95, elbowAngle: 0.05, hipBend: 0.1, kneeBend: 0.05, splitAngle: 0, backArch: 0.1 } },
+          { t: 0.50, pose: { hipX: 0.06, hipY: 0.52, torsoAngle: 2.15, shoulderAngle: 2.85, elbowAngle: 0.15, hipBend: 0.25, kneeBend: 0.1, splitAngle: 0, backArch: 0 } },
+          { t: 0.66, pose: { hipX: 0.16, hipY: 0.21, torsoAngle: 3.65, shoulderAngle: 0.9, elbowAngle: 1.0, hipBend: 2.15, kneeBend: 2.25, splitAngle: 0, backArch: -0.2 } },
+          { t: 0.84, pose: { hipX: 0.27, hipY: 0.26, torsoAngle: 5.35, shoulderAngle: 1.8, elbowAngle: 0.5, hipBend: 1.8, kneeBend: 1.8, splitAngle: 0, backArch: -0.1 } },
+          { t: 1.00, pose: { hipX: 0.36, hipY: 0.52, torsoAngle: 6.283, shoulderAngle: 2.9, elbowAngle: 0.08, hipBend: 0, kneeBend: 0, splitAngle: 0, backArch: 0 } }
+        ], p);
+        return { pose, phaseLabel, holdRemaining };
+      }
+
+      if (moveType === 'jump_360') {
+        if (p < 0.24) phaseLabel = 'Phase 1 : Flexion d\'appel';
+        else if (p < 0.74) phaseLabel = 'Phase 2 : Envol & Tour 360°';
+        else phaseLabel = 'Phase 3 : Réception stabilisée';
+
+        const pose = evaluateKeyframes([
+          { t: 0.00, pose: { hipX: -0.18, hipY: 0.52, torsoAngle: 0.05, shoulderAngle: 1.4, elbowAngle: 0.1, hipBend: 0.1, kneeBend: 0.1, splitAngle: 0, backArch: 0 } },
+          { t: 0.22, pose: { hipX: -0.10, hipY: 0.39, torsoAngle: 0.28, shoulderAngle: -0.5, elbowAngle: 0.2, hipBend: 0.65, kneeBend: 0.85, splitAngle: 0, backArch: 0 } },
+          { t: 0.50, pose: { hipX: 0.00, hipY: 0.84, torsoAngle: 0.0, shoulderAngle: 3.08, elbowAngle: 0.04, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0, backArch: 0 } },
+          { t: 0.76, pose: { hipX: 0.12, hipY: 0.40, torsoAngle: 0.25, shoulderAngle: 1.3, elbowAngle: 0.15, hipBend: 0.6, kneeBend: 0.8, splitAngle: 0, backArch: 0 } },
+          { t: 1.00, pose: { hipX: 0.18, hipY: 0.52, torsoAngle: 0.0, shoulderAngle: 2.6, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0, backArch: 0 } }
+        ], p);
+        return { pose, phaseLabel, holdRemaining };
+      }
+
       if (moveType === 'cat_leap') {
-        if (p < 0.25) phaseLabel = 'Pas chassé d\'élan';
-        else if (p < 0.72) phaseLabel = 'Suspension (Genoux hauts alternés)';
-        else phaseLabel = 'Réception souple';
+        if (p < 0.24) phaseLabel = 'Phase 1 : Pas chassé d\'appel';
+        else if (p < 0.74) phaseLabel = 'Phase 2 : Genoux hauts alternés';
+        else phaseLabel = 'Phase 3 : Réception souple';
 
         const pose = evaluateKeyframes([
-          { t: 0.00, pose: { hipX: -0.32, hipY: 0.52, torsoAngle: 0.08, shoulderAngle: 1.3, elbowAngle: 0.2, hipBend: 0.15, kneeBend: 0.2, splitAngle: 0.3, yaw: 0 } },
-          { t: 0.22, pose: { hipX: -0.16, hipY: 0.42, torsoAngle: 0.15, shoulderAngle: 0.8, elbowAngle: 0.25, hipBend: 0.45, kneeBend: 0.65, splitAngle: 0.2, yaw: 0 } },
-          { t: 0.48, pose: { hipX: 0.02, hipY: 0.84, torsoAngle: -0.05, shoulderAngle: 2.45, elbowAngle: 0.45, hipBend: 1.55, kneeBend: 1.75, splitAngle: 0.75, yaw: 0 } },
-          { t: 0.74, pose: { hipX: 0.18, hipY: 0.42, torsoAngle: 0.15, shoulderAngle: 1.5, elbowAngle: 0.2, hipBend: 0.45, kneeBend: 0.65, splitAngle: 0.25, yaw: 0 } },
-          { t: 1.00, pose: { hipX: 0.32, hipY: 0.52, torsoAngle: 0.0, shoulderAngle: 2.6, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, yaw: 0 } }
+          { t: 0.00, pose: { hipX: -0.32, hipY: 0.52, torsoAngle: 0.08, shoulderAngle: 1.3, elbowAngle: 0.2, hipBend: 0.15, kneeBend: 0.2, splitAngle: 0.3, backArch: 0 } },
+          { t: 0.22, pose: { hipX: -0.16, hipY: 0.42, torsoAngle: 0.15, shoulderAngle: 0.8, elbowAngle: 0.25, hipBend: 0.45, kneeBend: 0.65, splitAngle: 0.2, backArch: 0 } },
+          { t: 0.50, pose: { hipX: 0.00, hipY: 0.84, torsoAngle: -0.04, shoulderAngle: 2.55, elbowAngle: 0.4, hipBend: 1.6, kneeBend: 1.8, splitAngle: 0.75, backArch: 0 } },
+          { t: 0.76, pose: { hipX: 0.18, hipY: 0.42, torsoAngle: 0.15, shoulderAngle: 1.5, elbowAngle: 0.2, hipBend: 0.45, kneeBend: 0.65, splitAngle: 0.25, backArch: 0 } },
+          { t: 1.00, pose: { hipX: 0.32, hipY: 0.52, torsoAngle: 0.0, shoulderAngle: 2.6, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0 } }
         ], p);
         return { pose, phaseLabel, holdRemaining };
       }
 
-      // 9. ROUE (A)
+      if (moveType === 'roll_bwd') {
+        if (p < 0.28) phaseLabel = 'Phase 1 : Bascule arrière groupée';
+        else if (p < 0.72) phaseLabel = 'Phase 2 : Poussée des bras';
+        else phaseLabel = 'Phase 3 : Réception groupée';
+
+        const pose = evaluateKeyframes([
+          { t: 0.00, pose: { hipX: 0.32, hipY: 0.52, torsoAngle: 0.0, shoulderAngle: 2.6, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0, backArch: 0 } },
+          { t: 0.24, pose: { hipX: 0.18, hipY: 0.22, torsoAngle: -0.75, shoulderAngle: 2.5, elbowAngle: 1.3, hipBend: 2.1, kneeBend: 2.2, splitAngle: 0, backArch: -0.2 } },
+          { t: 0.50, pose: { hipX: 0.00, hipY: 0.22, torsoAngle: -3.14, shoulderAngle: 2.7, elbowAngle: 0.9, hipBend: 2.2, kneeBend: 2.25, splitAngle: 0, backArch: -0.25 } },
+          { t: 0.76, pose: { hipX: -0.18, hipY: 0.26, torsoAngle: -4.95, shoulderAngle: 2.4, elbowAngle: 0.3, hipBend: 1.6, kneeBend: 1.6, splitAngle: 0, backArch: -0.1 } },
+          { t: 1.00, pose: { hipX: -0.32, hipY: 0.52, torsoAngle: -6.283, shoulderAngle: 2.7, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0, backArch: 0 } }
+        ], p);
+        return { pose, phaseLabel, holdRemaining };
+      }
+
+      if (moveType === 'roll_bwd_pike') {
+        if (p < 0.28) phaseLabel = 'Phase 1 : Descente jambes tendues';
+        else if (p < 0.64) phaseLabel = 'Phase 2 : Passage vertical ATR';
+        else phaseLabel = 'Phase 3 : Redressement piqué';
+
+        const pose = evaluateKeyframes([
+          { t: 0.00, pose: { hipX: 0.32, hipY: 0.52, torsoAngle: 0.0, shoulderAngle: 2.7, elbowAngle: 0.1, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0, backArch: 0 } },
+          { t: 0.24, pose: { hipX: 0.16, hipY: 0.20, torsoAngle: -0.85, shoulderAngle: 2.6, elbowAngle: 1.2, hipBend: 2.35, kneeBend: 0.04, splitAngle: 0, backArch: -0.1 } },
+          { t: 0.52, pose: { hipX: 0.00, hipY: 0.56, torsoAngle: -3.1416, shoulderAngle: 3.08, elbowAngle: 0.04, hipBend: 0.08, kneeBend: 0.0, splitAngle: 0, backArch: 0 } },
+          { t: 0.76, pose: { hipX: -0.18, hipY: 0.36, torsoAngle: -4.85, shoulderAngle: 2.8, elbowAngle: 0.15, hipBend: 1.5, kneeBend: 0.04, splitAngle: 0, backArch: 0 } },
+          { t: 1.00, pose: { hipX: -0.32, hipY: 0.52, torsoAngle: -6.283, shoulderAngle: 2.85, elbowAngle: 0.08, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0, backArch: 0 } }
+        ], p);
+        return { pose, phaseLabel, holdRemaining };
+      }
+
       if (moveType === 'cartwheel') {
-        if (p < 0.25) phaseLabel = 'Fente avant & Pose main 1';
-        else if (p < 0.70) phaseLabel = 'Passage vertical jambes écartées';
-        else phaseLabel = 'Relever en fente';
+        if (p < 0.25) phaseLabel = 'Phase 1 : Fente & Pose main 1';
+        else if (p < 0.70) phaseLabel = 'Phase 2 : Passage écart vertical';
+        else phaseLabel = 'Phase 3 : Relever en fente';
 
         const pose = evaluateKeyframes([
-          { t: 0.00, pose: { hipX: -0.34, hipY: 0.52, torsoAngle: 0.05, shoulderAngle: 2.9, elbowAngle: 0.05, hipBend: 0.1, kneeBend: 0.1, splitAngle: 0.3, yaw: 0 } },
-          { t: 0.24, pose: { hipX: -0.16, hipY: 0.46, torsoAngle: 1.65, shoulderAngle: 3.05, elbowAngle: 0.05, hipBend: 0.15, kneeBend: 0.05, splitAngle: 1.2, yaw: 0.6 } },
-          { t: 0.50, pose: { hipX: 0.00, hipY: 0.56, torsoAngle: 3.14, shoulderAngle: 3.08, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 1.65, yaw: 1.4 } },
-          { t: 0.76, pose: { hipX: 0.16, hipY: 0.46, torsoAngle: 4.65, shoulderAngle: 3.05, elbowAngle: 0.05, hipBend: 0.15, kneeBend: 0.05, splitAngle: 1.2, yaw: 2.4 } },
-          { t: 1.00, pose: { hipX: 0.34, hipY: 0.52, torsoAngle: 6.28, shoulderAngle: 2.85, elbowAngle: 0.08, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.3, yaw: 3.14 } }
+          { t: 0.00, pose: { hipX: -0.34, hipY: 0.52, torsoAngle: 0.05, shoulderAngle: 2.9, elbowAngle: 0.05, hipBend: 0.1, kneeBend: 0.1, splitAngle: 0.3, backArch: 0 } },
+          { t: 0.24, pose: { hipX: -0.16, hipY: 0.46, torsoAngle: 1.65, shoulderAngle: 3.05, elbowAngle: 0.04, hipBend: 0.15, kneeBend: 0.05, splitAngle: 1.25, backArch: 0 } },
+          { t: 0.50, pose: { hipX: 0.00, hipY: 0.56, torsoAngle: 3.1416, shoulderAngle: 3.08, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 1.75, backArch: 0 } },
+          { t: 0.76, pose: { hipX: 0.16, hipY: 0.46, torsoAngle: 4.65, shoulderAngle: 3.05, elbowAngle: 0.04, hipBend: 0.15, kneeBend: 0.05, splitAngle: 1.25, backArch: 0 } },
+          { t: 1.00, pose: { hipX: 0.34, hipY: 0.52, torsoAngle: 6.283, shoulderAngle: 2.85, elbowAngle: 0.08, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.3, backArch: 0 } }
         ], p);
         return { pose, phaseLabel, holdRemaining };
       }
 
-      // 10. ATR-ROULADE (B)
       if (moveType === 'handstand_roll') {
-        if (p < 0.30) phaseLabel = 'Montée à l\'ATR';
-        else if (p < 0.48) phaseLabel = 'Passage vertical ATR';
-        else if (p < 0.80) phaseLabel = 'Fléchissement bras & Roulade';
-        else phaseLabel = 'Relever fluide';
+        if (p < 0.30) phaseLabel = 'Phase 1 : Montée à l\'ATR';
+        else if (p < 0.52) phaseLabel = 'Phase 2 : Passage vertical ATR';
+        else phaseLabel = 'Phase 3 : Flexion bras & Roulade';
 
         const pose = evaluateKeyframes([
-          { t: 0.00, pose: { hipX: -0.34, hipY: 0.52, torsoAngle: 0.1, shoulderAngle: 2.9, elbowAngle: 0.05, hipBend: 0.1, kneeBend: 0.1, splitAngle: 0.3, yaw: 0 } },
-          { t: 0.30, pose: { hipX: -0.08, hipY: 0.58, torsoAngle: 3.14, shoulderAngle: 3.10, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, yaw: 0 } },
-          { t: 0.46, pose: { hipX: -0.02, hipY: 0.56, torsoAngle: 3.35, shoulderAngle: 3.00, elbowAngle: 0.25, hipBend: 0.15, kneeBend: 0.05, splitAngle: 0.0, yaw: 0 } },
-          { t: 0.68, pose: { hipX: 0.14, hipY: 0.22, torsoAngle: 4.85, shoulderAngle: 0.9, elbowAngle: 1.0, hipBend: 2.2, kneeBend: 2.25, splitAngle: 0.0, yaw: 0 } },
-          { t: 1.00, pose: { hipX: 0.34, hipY: 0.52, torsoAngle: 6.28, shoulderAngle: 2.85, elbowAngle: 0.08, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, yaw: 0 } }
+          { t: 0.00, pose: { hipX: -0.34, hipY: 0.52, torsoAngle: 0.1, shoulderAngle: 2.9, elbowAngle: 0.05, hipBend: 0.1, kneeBend: 0.1, splitAngle: 0.3, backArch: 0 } },
+          { t: 0.30, pose: { hipX: -0.06, hipY: 0.58, torsoAngle: 3.1416, shoulderAngle: 3.10, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0 } },
+          { t: 0.48, pose: { hipX: 0.00, hipY: 0.56, torsoAngle: 3.35, shoulderAngle: 3.00, elbowAngle: 0.25, hipBend: 0.15, kneeBend: 0.05, splitAngle: 0.0, backArch: 0 } },
+          { t: 0.70, pose: { hipX: 0.14, hipY: 0.22, torsoAngle: 4.85, shoulderAngle: 0.9, elbowAngle: 1.0, hipBend: 2.2, kneeBend: 2.25, splitAngle: 0.0, backArch: -0.2 } },
+          { t: 1.00, pose: { hipX: 0.34, hipY: 0.52, torsoAngle: 6.283, shoulderAngle: 2.85, elbowAngle: 0.08, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0 } }
         ], p);
         return { pose, phaseLabel, holdRemaining };
       }
 
-      // 11. RONDADE + ARRÊT STABILISÉ 3s (B)
-      if (moveType === 'roundoff') {
-        const hasHold = holdDuration > 0;
-        const moveEnd = hasHold ? 0.58 : 1.0;
+      if (moveType === 'bridge') {
+        if (p < 0.24) phaseLabel = 'Phase 1 : Placement du pont';
+        else if (p < 0.78) {
+          phaseLabel = 'Phase 2 : Maintien Pont (2s)';
+          holdRemaining = Math.max(0, holdDuration * (1 - (p - 0.24) / 0.54));
+        } else phaseLabel = 'Phase 3 : Retour contrôlé';
 
-        if (p < moveEnd * 0.35) phaseLabel = 'Course & Fente d\'attaque';
-        else if (p < moveEnd * 0.72) phaseLabel = 'Passage ATR + Fouetté jambes';
-        else if (p < moveEnd) phaseLabel = 'Rebond vertical & Réception';
+        const pose = evaluateKeyframes([
+          { t: 0.00, pose: { hipX: -0.20, hipY: 0.16, torsoAngle: 1.45, shoulderAngle: 2.2, elbowAngle: 0.8, hipBend: 0.8, kneeBend: 1.5, splitAngle: 0.0, backArch: 0.1 } },
+          { t: 0.24, pose: { hipX: 0.00, hipY: 0.44, torsoAngle: 2.25, shoulderAngle: 3.05, elbowAngle: 0.04, hipBend: -0.75, kneeBend: 0.25, splitAngle: 0.0, backArch: 0.85 } },
+          { t: 0.78, pose: { hipX: 0.00, hipY: 0.44, torsoAngle: 2.25, shoulderAngle: 3.05, elbowAngle: 0.04, hipBend: -0.75, kneeBend: 0.25, splitAngle: 0.0, backArch: 0.85 } },
+          { t: 1.00, pose: { hipX: 0.20, hipY: 0.16, torsoAngle: 1.35, shoulderAngle: 1.9, elbowAngle: 0.7, hipBend: 1.2, kneeBend: 1.6, splitAngle: 0.0, backArch: -0.1 } }
+        ], p);
+        return { pose, phaseLabel, holdRemaining };
+      }
+
+      if (moveType === 'back_handspring') {
+        const moveEnd = 0.58;
+        if (p < 0.18) phaseLabel = 'Phase 1 : Impulsion arrière';
+        else if (p < 0.42) phaseLabel = 'Phase 2 : Passage ATR & Courbette';
+        else if (p < moveEnd) phaseLabel = 'Phase 3 : Réception redressée';
         else {
-          phaseLabel = 'Arrêt immobile (3s) + Salut';
-          const holdRatio = (p - moveEnd) / (1.0 - moveEnd);
-          holdRemaining = Math.max(0, holdDuration * (1 - holdRatio));
+          phaseLabel = 'Arrêt final (3s) + Salut';
+          holdRemaining = Math.max(0, holdDuration * (1 - (p - moveEnd) / (1 - moveEnd)));
         }
 
-        const kfs = hasHold ? [
-          { t: 0.00, pose: { hipX: -0.38, hipY: 0.52, torsoAngle: 0.18, shoulderAngle: 2.85, elbowAngle: 0.08, hipBend: 0.15, kneeBend: 0.15, splitAngle: 0.35, yaw: 0 } },
-          { t: 0.18, pose: { hipX: -0.18, hipY: 0.45, torsoAngle: 1.75, shoulderAngle: 3.05, elbowAngle: 0.05, hipBend: 0.15, kneeBend: 0.05, splitAngle: 1.15, yaw: 0.8 } },
-          { t: 0.34, pose: { hipX: 0.00, hipY: 0.58, torsoAngle: 3.14, shoulderAngle: 3.10, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, yaw: 2.2 } },
-          { t: 0.46, pose: { hipX: 0.14, hipY: 0.68, torsoAngle: 6.10, shoulderAngle: 3.05, elbowAngle: 0.05, hipBend: 0.1, kneeBend: 0.0, splitAngle: 0.0, yaw: 3.14 } },
-          { t: 0.58, pose: { hipX: 0.24, hipY: 0.52, torsoAngle: 6.28, shoulderAngle: 2.95, elbowAngle: 0.05, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, yaw: 3.14 } },
-          { t: 1.00, pose: { hipX: 0.24, hipY: 0.52, torsoAngle: 6.28, shoulderAngle: 2.95, elbowAngle: 0.05, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, yaw: 3.14 } }
-        ] : [
-          { t: 0.00, pose: { hipX: -0.36, hipY: 0.52, torsoAngle: 0.18, shoulderAngle: 2.85, elbowAngle: 0.08, hipBend: 0.15, kneeBend: 0.15, splitAngle: 0.35, yaw: 0 } },
-          { t: 0.30, pose: { hipX: -0.14, hipY: 0.45, torsoAngle: 1.75, shoulderAngle: 3.05, elbowAngle: 0.05, hipBend: 0.15, kneeBend: 0.05, splitAngle: 1.15, yaw: 0.8 } },
-          { t: 0.56, pose: { hipX: 0.02, hipY: 0.58, torsoAngle: 3.14, shoulderAngle: 3.10, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, yaw: 2.2 } },
-          { t: 0.80, pose: { hipX: 0.20, hipY: 0.68, torsoAngle: 6.10, shoulderAngle: 3.05, elbowAngle: 0.05, hipBend: 0.1, kneeBend: 0.0, splitAngle: 0.0, yaw: 3.14 } },
-          { t: 1.00, pose: { hipX: 0.34, hipY: 0.52, torsoAngle: 6.28, shoulderAngle: 2.95, elbowAngle: 0.05, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, yaw: 3.14 } }
-        ];
-
-        const pose = evaluateKeyframes(kfs, p);
+        const pose = evaluateKeyframes([
+          { t: 0.00, pose: { hipX: -0.34, hipY: 0.46, torsoAngle: -0.25, shoulderAngle: 2.5, elbowAngle: 0.15, hipBend: 0.45, kneeBend: 0.55, splitAngle: 0.0, backArch: 0.0 } },
+          { t: 0.16, pose: { hipX: -0.18, hipY: 0.54, torsoAngle: -1.65, shoulderAngle: 3.05, elbowAngle: 0.04, hipBend: -0.45, kneeBend: 0.1, splitAngle: 0.0, backArch: 0.55 } },
+          { t: 0.30, pose: { hipX: 0.00, hipY: 0.58, torsoAngle: -3.1416, shoulderAngle: 3.10, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0.1 } },
+          { t: 0.44, pose: { hipX: 0.14, hipY: 0.62, torsoAngle: -5.45, shoulderAngle: 3.00, elbowAngle: 0.05, hipBend: 0.25, kneeBend: 0.05, splitAngle: 0.0, backArch: -0.1 } },
+          { t: 0.58, pose: { hipX: 0.24, hipY: 0.52, torsoAngle: -6.283, shoulderAngle: 2.95, elbowAngle: 0.05, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0.0 } },
+          { t: 1.00, pose: { hipX: 0.24, hipY: 0.52, torsoAngle: -6.283, shoulderAngle: 2.95, elbowAngle: 0.05, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0.0 } }
+        ], p);
         return { pose, phaseLabel, holdRemaining };
       }
 
-      return { pose: POSE_SALUTE, phaseLabel, holdRemaining };
+      // Default: roundoff
+      const hasHold = holdDuration > 0;
+      const moveEnd = hasHold ? 0.58 : 1.0;
+
+      if (p < moveEnd * 0.35) phaseLabel = 'Phase 1 : Fente & Pose mains';
+      else if (p < moveEnd * 0.72) phaseLabel = 'Phase 2 : Passage ATR + Courbette';
+      else if (p < moveEnd) phaseLabel = 'Phase 3 : Rebond vertical';
+      else {
+        phaseLabel = 'Arrêt immobile (3s) + Salut';
+        holdRemaining = Math.max(0, holdDuration * (1 - (p - moveEnd) / (1 - moveEnd)));
+      }
+
+      const kfs = hasHold ? [
+        { t: 0.00, pose: { hipX: -0.38, hipY: 0.52, torsoAngle: 0.18, shoulderAngle: 2.85, elbowAngle: 0.08, hipBend: 0.15, kneeBend: 0.15, splitAngle: 0.35, backArch: 0 } },
+        { t: 0.18, pose: { hipX: -0.18, hipY: 0.45, torsoAngle: 1.75, shoulderAngle: 3.05, elbowAngle: 0.04, hipBend: 0.15, kneeBend: 0.05, splitAngle: 1.15, backArch: 0 } },
+        { t: 0.34, pose: { hipX: 0.00, hipY: 0.58, torsoAngle: 3.1416, shoulderAngle: 3.10, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0 } },
+        { t: 0.46, pose: { hipX: 0.14, hipY: 0.68, torsoAngle: 6.10, shoulderAngle: 3.05, elbowAngle: 0.04, hipBend: 0.1, kneeBend: 0.0, splitAngle: 0.0, backArch: 0 } },
+        { t: 0.58, pose: { hipX: 0.24, hipY: 0.52, torsoAngle: 6.283, shoulderAngle: 2.95, elbowAngle: 0.05, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0 } },
+        { t: 1.00, pose: { hipX: 0.24, hipY: 0.52, torsoAngle: 6.283, shoulderAngle: 2.95, elbowAngle: 0.05, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0 } }
+      ] : [
+        { t: 0.00, pose: { hipX: -0.36, hipY: 0.52, torsoAngle: 0.18, shoulderAngle: 2.85, elbowAngle: 0.08, hipBend: 0.15, kneeBend: 0.15, splitAngle: 0.35, backArch: 0 } },
+        { t: 0.30, pose: { hipX: -0.14, hipY: 0.45, torsoAngle: 1.75, shoulderAngle: 3.05, elbowAngle: 0.04, hipBend: 0.15, kneeBend: 0.05, splitAngle: 1.15, backArch: 0 } },
+        { t: 0.56, pose: { hipX: 0.00, hipY: 0.58, torsoAngle: 3.1416, shoulderAngle: 3.10, elbowAngle: 0.02, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0 } },
+        { t: 0.80, pose: { hipX: 0.20, hipY: 0.68, torsoAngle: 6.10, shoulderAngle: 3.05, elbowAngle: 0.04, hipBend: 0.1, kneeBend: 0.0, splitAngle: 0.0, backArch: 0 } },
+        { t: 1.00, pose: { hipX: 0.34, hipY: 0.52, torsoAngle: 6.283, shoulderAngle: 2.95, elbowAngle: 0.05, hipBend: 0.0, kneeBend: 0.0, splitAngle: 0.0, backArch: 0 } }
+      ];
+
+      const pose = evaluateKeyframes(kfs, p);
+      return { pose, phaseLabel, holdRemaining };
     }
 
     /**
      * ============================================================================
-     * CANVAS DRAWING: ARTICULATED GYMNAST STAGE
+     * ANATOMICAL HUMAN FIGURE RENDERER (WITH GAZE, HAIR, MUSCLE CONTOURS & GHOST)
      * ============================================================================
      */
     function resizeCanvasForDPR(canvas) {
@@ -1243,108 +1860,33 @@
       return { width: rect.width, height: rect.height, dpr };
     }
 
-    function drawGymnastStage(pose, phaseLabel, holdRemaining, move) {
-      const { width, height, dpr } = resizeCanvasForDPR(gymCanvas);
-      const ctx = gymCtx;
-
-      ctx.save();
-      ctx.scale(dpr, dpr);
-
-      // 1. Arena / Gym Hall Gradient Background
-      const bgGrad = ctx.createLinearGradient(0, 0, 0, height);
-      bgGrad.addColorStop(0, '#0f172a');
-      bgGrad.addColorStop(0.75, '#131f38');
-      bgGrad.addColorStop(1, '#090d16');
-      ctx.fillStyle = bgGrad;
-      ctx.fillRect(0, 0, width, height);
-
-      // Subtle architectural grid lines in background
-      ctx.strokeStyle = 'rgba(148, 163, 184, 0.05)';
-      ctx.lineWidth = 1;
-      const gridStep = 40;
-      for (let x = 0; x < width; x += gridStep) {
-        ctx.beginPath();
-        ctx.moveTo(x, 0);
-        ctx.lineTo(x, height);
-        ctx.stroke();
-      }
-      for (let y = 0; y < height; y += gridStep) {
-        ctx.beginPath();
-        ctx.moveTo(0, y);
-        ctx.lineTo(width, y);
-        ctx.stroke();
-      }
-
-      // 2. Floor Mat Surface
-      const matY = height * 0.77;
-      const matThickness = 18;
-
-      // Mat body
-      const matGrad = ctx.createLinearGradient(0, matY, 0, matY + matThickness);
-      matGrad.addColorStop(0, '#1d4ed8');
-      matGrad.addColorStop(1, '#1e3a8a');
-      ctx.fillStyle = matGrad;
-      ctx.fillRect(width * 0.06, matY, width * 0.88, matThickness);
-
-      // Mat top white boundary line
-      ctx.strokeStyle = '#60a5fa';
-      ctx.lineWidth = 2.5;
-      ctx.beginPath();
-      ctx.moveTo(width * 0.06, matY);
-      ctx.lineTo(width * 0.94, matY);
-      ctx.stroke();
-
-      // Direction Arrow on Mat
-      const isBackwardMove = move.type === 'roll_bwd' || move.type === 'roll_bwd_pike';
-      ctx.save();
-      ctx.strokeStyle = 'rgba(148, 163, 184, 0.35)';
-      ctx.fillStyle = 'rgba(148, 163, 184, 0.35)';
-      ctx.lineWidth = 2;
-      const arrowY = matY + matThickness + 16;
-      const arrowStart = isBackwardMove ? width * 0.65 : width * 0.35;
-      const arrowEnd = isBackwardMove ? width * 0.35 : width * 0.65;
-      ctx.beginPath();
-      ctx.moveTo(arrowStart, arrowY);
-      ctx.lineTo(arrowEnd, arrowY);
-      ctx.stroke();
-      const dirSign = arrowEnd > arrowStart ? 1 : -1;
-      ctx.beginPath();
-      ctx.moveTo(arrowEnd, arrowY);
-      ctx.lineTo(arrowEnd - dirSign * 8, arrowY - 4);
-      ctx.lineTo(arrowEnd - dirSign * 8, arrowY + 4);
-      ctx.closePath();
-      ctx.fill();
-      ctx.restore();
-
-      // 3. Compute Joint Coordinates from Pose
+    function drawAnatomicalFigure(ctx, pose, width, height, matY, isGhost, isBackwardMove) {
       const bodyUnit = Math.min(width * 0.36, height * 0.44);
-      const torsoLen = bodyUnit * 0.34;
-      const upperArmLen = bodyUnit * 0.20;
-      const forearmLen = bodyUnit * 0.19;
-      const thighLen = bodyUnit * 0.25;
-      const shinLen = bodyUnit * 0.25;
-      const headRadius = bodyUnit * 0.075;
+      const torsoLen = bodyUnit * 0.33;
+      const upperArmLen = bodyUnit * 0.19;
+      const forearmLen = bodyUnit * 0.18;
+      const thighLen = bodyUnit * 0.24;
+      const shinLen = bodyUnit * 0.24;
+      const headRadius = bodyUnit * 0.072;
 
       const hipX = width * 0.5 + pose.hipX * (width * 0.72);
       const hipY = matY - pose.hipY * bodyUnit;
 
-      // Ground contact shadow under gymnast
-      const shadowScale = Math.max(0.35, 1 - (pose.hipY - 0.5) * 0.8);
-      ctx.fillStyle = 'rgba(2, 6, 23, 0.55)';
-      ctx.beginPath();
-      ctx.ellipse(hipX, matY + 2, 28 * shadowScale, 5 * shadowScale, 0, 0, Math.PI * 2);
-      ctx.fill();
-
-      // Torso vector (angle 0 = straight up: dx = sin(a), dy = -cos(a))
       const tAng = pose.torsoAngle;
+      // Mid-spine point for subtle anatomical arch/tuck curve
+      const midSpineX = hipX + Math.sin(tAng - (pose.backArch || 0) * 0.35) * (torsoLen * 0.52);
+      const midSpineY = hipY - Math.cos(tAng - (pose.backArch || 0) * 0.35) * (torsoLen * 0.52);
+
       const shoulderX = hipX + Math.sin(tAng) * torsoLen;
       const shoulderY = hipY - Math.cos(tAng) * torsoLen;
 
-      // Head center
-      const headX = shoulderX + Math.sin(tAng) * (headRadius * 1.45);
-      const headY = shoulderY - Math.cos(tAng) * (headRadius * 1.45);
+      // Neck & Head
+      const neckX = shoulderX + Math.sin(tAng) * (headRadius * 0.55);
+      const neckY = shoulderY - Math.cos(tAng) * (headRadius * 0.55);
+      const headX = shoulderX + Math.sin(tAng) * (headRadius * 1.55);
+      const headY = shoulderY - Math.cos(tAng) * (headRadius * 1.55);
 
-      // Arms (front & back arm slightly offset when twisting)
+      // Arms
       const armBaseAngle = tAng + Math.PI - pose.shoulderAngle;
       const elbowX = shoulderX + Math.sin(armBaseAngle) * upperArmLen;
       const elbowY = shoulderY - Math.cos(armBaseAngle) * upperArmLen;
@@ -1352,7 +1894,7 @@
       const handX = elbowX + Math.sin(forearmAngle) * forearmLen;
       const handY = elbowY - Math.cos(forearmAngle) * forearmLen;
 
-      // Legs (Front leg & Back leg with splitAngle support)
+      // Legs
       const baseLegAngle = tAng + Math.PI - pose.hipBend;
       const leg1ThighAngle = baseLegAngle - pose.splitAngle * 0.5;
       const leg2ThighAngle = baseLegAngle + pose.splitAngle * 0.5;
@@ -1369,34 +1911,75 @@
       const foot2X = knee2X + Math.sin(shin2Angle) * shinLen;
       const foot2Y = knee2Y - Math.cos(shin2Angle) * shinLen;
 
-      // Vertical alignment guide line during Handstand (ATR) or Planche
-      if (state.showJoints && (move.type === 'handstand' || move.type === 't_scale' || move.type === 'handstand_roll')) {
-        ctx.save();
-        ctx.setLineDash([4, 4]);
-        ctx.strokeStyle = 'rgba(56, 189, 248, 0.35)';
-        ctx.lineWidth = 1.5;
-        ctx.beginPath();
-        ctx.moveTo(hipX, matY);
-        ctx.lineTo(hipX, matY - bodyUnit * 1.15);
-        ctx.stroke();
-        ctx.restore();
-      }
-
-      // Draw Back Limb Layer (darker slate-blue for depth)
+      ctx.save();
       ctx.lineCap = 'round';
       ctx.lineJoin = 'round';
 
-      // Back Leg
-      ctx.strokeStyle = '#0284c7';
-      ctx.lineWidth = 9;
+      if (isGhost) {
+        ctx.globalAlpha = 0.24;
+        ctx.strokeStyle = '#34d399';
+        ctx.fillStyle = '#34d399';
+
+        // Ghost Torso
+        ctx.lineWidth = 14;
+        ctx.beginPath();
+        ctx.moveTo(hipX, hipY);
+        ctx.quadraticCurveTo(midSpineX, midSpineY, shoulderX, shoulderY);
+        ctx.stroke();
+
+        // Ghost Limbs
+        ctx.lineWidth = 8;
+        ctx.beginPath();
+        ctx.moveTo(shoulderX, shoulderY);
+        ctx.lineTo(elbowX, elbowY);
+        ctx.lineTo(handX, handY);
+        ctx.moveTo(hipX, hipY);
+        ctx.lineTo(knee1X, knee1Y);
+        ctx.lineTo(foot1X, foot1Y);
+        ctx.moveTo(hipX, hipY);
+        ctx.lineTo(knee2X, knee2Y);
+        ctx.lineTo(foot2X, foot2Y);
+        ctx.stroke();
+
+        // Ghost Head
+        ctx.beginPath();
+        ctx.arc(headX, headY, headRadius, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.restore();
+        return;
+      }
+
+      // Ground contact shadow
+      const shadowScale = Math.max(0.35, 1 - (pose.hipY - 0.5) * 0.75);
+      ctx.fillStyle = 'rgba(2, 6, 23, 0.6)';
+      ctx.beginPath();
+      ctx.ellipse(hipX, matY + 2, 30 * shadowScale, 5 * shadowScale, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // 1. Back Leg (anatomical thigh + calf taper)
+      ctx.strokeStyle = '#d97706';
+      ctx.lineWidth = 9.5;
       ctx.beginPath();
       ctx.moveTo(hipX, hipY);
       ctx.lineTo(knee2X, knee2Y);
+      ctx.stroke();
+
+      ctx.strokeStyle = '#b45309';
+      ctx.lineWidth = 7;
+      ctx.beginPath();
+      ctx.moveTo(knee2X, knee2Y);
       ctx.lineTo(foot2X, foot2Y);
       ctx.stroke();
 
-      // Back Arm
-      ctx.strokeStyle = '#0369a1';
+      // Back Pointed Foot
+      ctx.fillStyle = '#fde68a';
+      ctx.beginPath();
+      ctx.ellipse(foot2X, foot2Y, 5.5, 2.8, shin2Angle, 0, Math.PI * 2);
+      ctx.fill();
+
+      // 2. Back Arm
+      ctx.strokeStyle = '#d97706';
       ctx.lineWidth = 7;
       ctx.beginPath();
       ctx.moveTo(shoulderX, shoulderY);
@@ -1404,41 +1987,87 @@
       ctx.lineTo(handX, handY);
       ctx.stroke();
 
-      // Torso (Singlet / Leotard)
-      ctx.strokeStyle = '#38bdf8';
-      ctx.lineWidth = 14;
+      // 3. Athletic Singlet / Torso (Curved spine with chest & hip volume)
+      const torsoGrad = ctx.createLinearGradient(hipX, hipY, shoulderX, shoulderY);
+      torsoGrad.addColorStop(0, '#1d4ed8');
+      torsoGrad.addColorStop(0.55, '#2563eb');
+      torsoGrad.addColorStop(1, '#38bdf8');
+      ctx.strokeStyle = torsoGrad;
+      ctx.lineWidth = 15;
       ctx.beginPath();
       ctx.moveTo(hipX, hipY);
-      ctx.lineTo(shoulderX, shoulderY);
+      ctx.quadraticCurveTo(midSpineX, midSpineY, shoulderX, shoulderY);
       ctx.stroke();
 
-      // Front Leg
-      ctx.strokeStyle = '#7dd3fc';
-      ctx.lineWidth = 9.5;
+      // Hip / Shorts accent
+      ctx.fillStyle = '#1e3a8a';
       ctx.beginPath();
-      ctx.moveTo(hipX, hipY);
-      ctx.lineTo(knee1X, knee1Y);
-      ctx.lineTo(foot1X, foot1Y);
+      ctx.arc(hipX, hipY, 7.5, 0, Math.PI * 2);
+      ctx.fill();
+
+      // 4. Neck & Head with Ponytail + Gaze Eye Indicator
+      ctx.strokeStyle = '#fcd34d';
+      ctx.lineWidth = 5.5;
+      ctx.beginPath();
+      ctx.moveTo(shoulderX, shoulderY);
+      ctx.lineTo(neckX, neckY);
       ctx.stroke();
 
-      // Pointed toes indicator
-      ctx.fillStyle = '#f8fafc';
+      const facingSign = isBackwardMove ? -1 : 1;
+      // Ponytail at back of head
+      const ponyX = headX - Math.cos(tAng) * (headRadius * 1.15) * facingSign;
+      const ponyY = headY - Math.sin(tAng) * (headRadius * 1.15) * facingSign;
+      ctx.fillStyle = '#451a03';
       ctx.beginPath();
-      ctx.arc(foot1X, foot1Y, 3.5, 0, Math.PI * 2);
-      ctx.arc(foot2X, foot2Y, 3.2, 0, Math.PI * 2);
+      ctx.arc(ponyX, ponyY, headRadius * 0.58, 0, Math.PI * 2);
       ctx.fill();
 
       // Head
-      ctx.fillStyle = '#f1f5f9';
+      ctx.fillStyle = '#fde68a';
       ctx.strokeStyle = '#0f172a';
-      ctx.lineWidth = 2;
+      ctx.lineWidth = 1.8;
       ctx.beginPath();
       ctx.arc(headX, headY, headRadius, 0, Math.PI * 2);
       ctx.fill();
       ctx.stroke();
 
-      // Front Arm
-      ctx.strokeStyle = '#bae6fd';
+      // Hair cap
+      ctx.fillStyle = '#451a03';
+      ctx.beginPath();
+      ctx.arc(headX, headY, headRadius, tAng + Math.PI * 0.65, tAng + Math.PI * 1.55);
+      ctx.fill();
+
+      // Eye / Gaze Dot showing head orientation
+      const eyeX = headX + Math.cos(tAng) * (headRadius * 0.48) * facingSign;
+      const eyeY = headY + Math.sin(tAng) * (headRadius * 0.48) * facingSign;
+      ctx.fillStyle = '#0f172a';
+      ctx.beginPath();
+      ctx.arc(eyeX, eyeY, 2.2, 0, Math.PI * 2);
+      ctx.fill();
+
+      // 5. Front Leg (Thigh + Calf + Pointed Toes)
+      ctx.strokeStyle = '#fde68a';
+      ctx.lineWidth = 10;
+      ctx.beginPath();
+      ctx.moveTo(hipX, hipY);
+      ctx.lineTo(knee1X, knee1Y);
+      ctx.stroke();
+
+      ctx.strokeStyle = '#fcd34d';
+      ctx.lineWidth = 7.5;
+      ctx.beginPath();
+      ctx.moveTo(knee1X, knee1Y);
+      ctx.lineTo(foot1X, foot1Y);
+      ctx.stroke();
+
+      // Front Pointed Foot
+      ctx.fillStyle = '#ffffff';
+      ctx.beginPath();
+      ctx.ellipse(foot1X, foot1Y, 6, 3, shin1Angle, 0, Math.PI * 2);
+      ctx.fill();
+
+      // 6. Front Arm + Hand
+      ctx.strokeStyle = '#fde68a';
       ctx.lineWidth = 7.5;
       ctx.beginPath();
       ctx.moveTo(shoulderX, shoulderY);
@@ -1446,67 +2075,163 @@
       ctx.lineTo(handX, handY);
       ctx.stroke();
 
-      // Hands marker
-      ctx.fillStyle = '#38bdf8';
+      ctx.fillStyle = '#ffffff';
       ctx.beginPath();
-      ctx.arc(handX, handY, 3.5, 0, Math.PI * 2);
+      ctx.arc(handX, handY, 3.6, 0, Math.PI * 2);
       ctx.fill();
-
-      // Optional Biomechanical Joint Dots (Repères articulaires)
-      if (state.showJoints) {
-        const joints = [
-          { x: hipX, y: hipY, c: '#f59e0b' },
-          { x: shoulderX, y: shoulderY, c: '#38bdf8' },
-          { x: elbowX, y: elbowY, c: '#e2e8f0' },
-          { x: knee1X, y: knee1Y, c: '#34d399' },
-          { x: knee2X, y: knee2Y, c: '#10b981' }
-        ];
-        joints.forEach(j => {
-          ctx.fillStyle = j.c;
-          ctx.beginPath();
-          ctx.arc(j.x, j.y, 3.5, 0, Math.PI * 2);
-          ctx.fill();
-        });
-      }
-
-      // 4. Hold Progress Arc if holding ATR / Planche / Final Stop
-      if (holdRemaining > 0) {
-        const totalHold = move.hold;
-        const ratio = clamp01(1 - holdRemaining / totalHold);
-        const cx = width - 48;
-        const cy = 44;
-        const r = 22;
-
-        ctx.fillStyle = 'rgba(15, 23, 42, 0.85)';
-        ctx.beginPath();
-        ctx.arc(cx, cy, r + 5, 0, Math.PI * 2);
-        ctx.fill();
-
-        ctx.strokeStyle = 'rgba(245, 158, 11, 0.25)';
-        ctx.lineWidth = 4;
-        ctx.beginPath();
-        ctx.arc(cx, cy, r, 0, Math.PI * 2);
-        ctx.stroke();
-
-        ctx.strokeStyle = '#f59e0b';
-        ctx.lineWidth = 4;
-        ctx.beginPath();
-        ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + ratio * Math.PI * 2);
-        ctx.stroke();
-
-        ctx.fillStyle = '#fef3c7';
-        ctx.font = 'bold 11px Inter, sans-serif';
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
-        ctx.fillText(`${holdRemaining.toFixed(1)}s`, cx, cy);
-      }
 
       ctx.restore();
     }
 
     /**
      * ============================================================================
-     * CANVAS DRAWING: TOP-DOWN 12m x 12m FLOOR MAT TRAJECTORY MAP
+     * RENDER SIDE-VIEW STAGE CANVAS
+     * ============================================================================
+     */
+    function drawGymnastStage(pose, holdRemaining, move) {
+      const { width, height, dpr } = resizeCanvasForDPR(gymCanvas);
+      const ctx = gymCtx;
+
+      ctx.save();
+      ctx.scale(dpr, dpr);
+
+      // Arena Backdrop
+      const bgGrad = ctx.createLinearGradient(0, 0, 0, height);
+      bgGrad.addColorStop(0, '#0b1222');
+      bgGrad.addColorStop(0.76, '#13203b');
+      bgGrad.addColorStop(1, '#080c15');
+      ctx.fillStyle = bgGrad;
+      ctx.fillRect(0, 0, width, height);
+
+      // Subtle architectural grid
+      ctx.strokeStyle = 'rgba(148, 163, 184, 0.05)';
+      ctx.lineWidth = 1;
+      for (let x = 0; x < width; x += 40) {
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, height);
+        ctx.stroke();
+      }
+      for (let y = 0; y < height; y += 40) {
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(width, y);
+        ctx.stroke();
+      }
+
+      // Blue Gymnastics Mat with Meter Markings
+      const matY = height * 0.76;
+      const matH = 20;
+      const matLeft = width * 0.05;
+      const matW = width * 0.90;
+
+      const matGrad = ctx.createLinearGradient(0, matY, 0, matY + matH);
+      matGrad.addColorStop(0, '#2563eb');
+      matGrad.addColorStop(1, '#1e3a8a');
+      ctx.fillStyle = matGrad;
+      ctx.fillRect(matLeft, matY, matW, matH);
+
+      // White Top Line
+      ctx.strokeStyle = '#93c5fd';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(matLeft, matY);
+      ctx.lineTo(matLeft + matW, matY);
+      ctx.stroke();
+
+      // Meter tick marks on mat
+      ctx.fillStyle = 'rgba(226, 232, 240, 0.45)';
+      ctx.font = '600 9px Inter, sans-serif';
+      ctx.textAlign = 'center';
+      for (let m = 0; m <= 6; m++) {
+        const mx = matLeft + (matW / 6) * m;
+        ctx.fillRect(mx - 0.5, matY + 2, 1.5, 6);
+        ctx.fillText(`${m}m`, mx, matY + 16);
+      }
+
+      // Direction Arrow below mat
+      const isBackwardMove = move.type === 'roll_bwd' || move.type === 'roll_bwd_pike' || move.type === 'back_handspring';
+      ctx.save();
+      ctx.strokeStyle = 'rgba(148, 163, 184, 0.4)';
+      ctx.fillStyle = 'rgba(148, 163, 184, 0.4)';
+      ctx.lineWidth = 2;
+      const ay = matY + matH + 14;
+      const ax1 = isBackwardMove ? width * 0.65 : width * 0.35;
+      const ax2 = isBackwardMove ? width * 0.35 : width * 0.65;
+      ctx.beginPath();
+      ctx.moveTo(ax1, ay);
+      ctx.lineTo(ax2, ay);
+      ctx.stroke();
+      const sgn = ax2 > ax1 ? 1 : -1;
+      ctx.beginPath();
+      ctx.moveTo(ax2, ay);
+      ctx.lineTo(ax2 - sgn * 8, ay - 4);
+      ctx.lineTo(ax2 - sgn * 8, ay + 4);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+
+      // Vertical & Horizontal Alignment Reference Lines for Key Moves
+      const bodyUnit = Math.min(width * 0.36, height * 0.44);
+      if (move.type === 'handstand' || move.type === 'handstand_roll' || move.type === 'roundoff' || move.type === 'cartwheel') {
+        ctx.save();
+        ctx.setLineDash([4, 4]);
+        ctx.strokeStyle = 'rgba(52, 211, 153, 0.32)';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(width * 0.5, matY);
+        ctx.lineTo(width * 0.5, matY - bodyUnit * 1.15);
+        ctx.stroke();
+        ctx.restore();
+      } else if (move.type === 't_scale') {
+        ctx.save();
+        ctx.setLineDash([4, 4]);
+        ctx.strokeStyle = 'rgba(52, 211, 153, 0.32)';
+        ctx.lineWidth = 1.5;
+        const hLineY = matY - 0.52 * bodyUnit;
+        ctx.beginPath();
+        ctx.moveTo(width * 0.25, hLineY);
+        ctx.lineTo(width * 0.75, hLineY);
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      // Dotted Center-of-Mass Trajectory Arc
+      if (state.showTrajectory) {
+        ctx.save();
+        ctx.setLineDash([3, 5]);
+        ctx.strokeStyle = 'rgba(96, 165, 250, 0.45)';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        for (let i = 0; i <= 24; i++) {
+          const sampleP = i / 24;
+          const samplePose = getGymnastPose(move.type, sampleP, move.hold).pose;
+          const sx = width * 0.5 + samplePose.hipX * (width * 0.72);
+          const sy = matY - samplePose.hipY * bodyUnit;
+          if (i === 0) ctx.moveTo(sx, sy);
+          else ctx.lineTo(sx, sy);
+        }
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      // Ideal Target Position Ghost Silhouette
+      if (state.showGhost) {
+        const ghostPose = getTargetGhostPose(move.type);
+        if (ghostPose) {
+          drawAnatomicalFigure(ctx, ghostPose, width, height, matY, true, isBackwardMove);
+        }
+      }
+
+      // Active Anatomical Gymnast Figure
+      drawAnatomicalFigure(ctx, pose, width, height, matY, false, isBackwardMove);
+
+      ctx.restore();
+    }
+
+    /**
+     * ============================================================================
+     * RENDER TOP-DOWN 12m x 12m PRATICABLE MAP
      * ============================================================================
      */
     function drawFloorMap(moveProgress) {
@@ -1518,23 +2243,28 @@
       ctx.save();
       ctx.scale(dpr, dpr);
 
-      // Outer border area
-      ctx.fillStyle = '#090d16';
+      ctx.fillStyle = '#080c15';
       ctx.fillRect(0, 0, width, height);
 
-      const pad = 22;
+      const pad = 24;
       const matSize = width - pad * 2;
 
-      // Blue gymnastics floor carpet (12m x 12m)
+      // 12m x 12m Blue Praticable
       ctx.fillStyle = '#172554';
       ctx.fillRect(pad, pad, matSize, matSize);
 
-      // White boundary lines
       ctx.strokeStyle = '#e2e8f0';
       ctx.lineWidth = 2;
       ctx.strokeRect(pad, pad, matSize, matSize);
 
-      // Faint diagonal reference lines
+      // Corner Labels
+      ctx.fillStyle = 'rgba(148, 163, 184, 0.55)';
+      ctx.font = '700 9px Inter, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('Angle Départ', pad + 32, pad + matSize + 13);
+      ctx.fillText('12m × 12m', pad + matSize - 26, pad - 8);
+
+      // Diagonal Reference Lines
       ctx.strokeStyle = 'rgba(148, 163, 184, 0.16)';
       ctx.lineWidth = 1;
       ctx.setLineDash([4, 4]);
@@ -1546,26 +2276,25 @@
       ctx.stroke();
       ctx.setLineDash([]);
 
-      // Helper to convert normalized 0..1 to canvas px
       const toPx = (pt) => ({
         x: pad + pt.x * matSize,
         y: pad + pt.y * matSize
       });
 
-      // Draw full routine path (dashed future path)
+      // Full Future Path (Dashed)
       ctx.strokeStyle = 'rgba(148, 163, 184, 0.45)';
       ctx.lineWidth = 2.5;
       ctx.setLineDash([5, 4]);
       ctx.beginPath();
-      pts.forEach((p, idx) => {
+      pts.forEach((p, i) => {
         const c = toPx(p);
-        if (idx === 0) ctx.moveTo(c.x, c.y);
+        if (i === 0) ctx.moveTo(c.x, c.y);
         else ctx.lineTo(c.x, c.y);
       });
       ctx.stroke();
       ctx.setLineDash([]);
 
-      // Draw completed segments up to active step
+      // Completed Path (Solid Blue)
       ctx.strokeStyle = '#38bdf8';
       ctx.lineWidth = 3.5;
       ctx.beginPath();
@@ -1574,50 +2303,48 @@
         if (i === 0) ctx.moveTo(c.x, c.y);
         else ctx.lineTo(c.x, c.y);
       }
-      // Interpolate active segment
-      const startPt = toPx(pts[state.stepIndex]);
-      const endPt = toPx(pts[state.stepIndex + 1]);
-      const curX = lerp(startPt.x, endPt.x, moveProgress);
-      const curY = lerp(startPt.y, endPt.y, moveProgress);
+      const p0 = toPx(pts[state.stepIndex]);
+      const p1 = toPx(pts[state.stepIndex + 1]);
+      const curX = lerp(p0.x, p1.x, moveProgress);
+      const curY = lerp(p0.y, p1.y, moveProgress);
       ctx.lineTo(curX, curY);
       ctx.stroke();
 
-      // Draw numbered waypoints for each of the 7 steps
+      // Numbered Waypoints (1 to 7)
       for (let i = 0; i < 7; i++) {
-        const midX = lerp(toPx(pts[i]).x, toPx(pts[i + 1]).x, 0.5);
-        const midY = lerp(toPx(pts[i]).y, toPx(pts[i + 1]).y, 0.5);
-        const isCurrent = i === state.stepIndex;
+        const mx = lerp(toPx(pts[i]).x, toPx(pts[i + 1]).x, 0.5);
+        const my = lerp(toPx(pts[i]).y, toPx(pts[i + 1]).y, 0.5);
+        const active = i === state.stepIndex;
 
-        ctx.fillStyle = isCurrent ? '#38bdf8' : i < state.stepIndex ? '#0284c7' : '#1e293b';
-        ctx.strokeStyle = isCurrent ? '#ffffff' : '#64748b';
+        ctx.fillStyle = active ? '#38bdf8' : i < state.stepIndex ? '#0284c7' : '#1e293b';
+        ctx.strokeStyle = active ? '#ffffff' : '#64748b';
         ctx.lineWidth = 1.5;
         ctx.beginPath();
-        ctx.arc(midX, midY, isCurrent ? 10 : 8, 0, Math.PI * 2);
+        ctx.arc(mx, my, active ? 10 : 8, 0, Math.PI * 2);
         ctx.fill();
         ctx.stroke();
 
-        ctx.fillStyle = isCurrent ? '#090d16' : '#f8fafc';
-        ctx.font = 'bold 9px Inter, sans-serif';
+        ctx.fillStyle = active ? '#080c15' : '#f8fafc';
+        ctx.font = '800 9px Inter, sans-serif';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
-        ctx.fillText(String(i + 1), midX, midY);
+        ctx.fillText(String(i + 1), mx, my);
       }
 
-      // Start Corner Dot (Emerald)
-      const pStart = toPx(pts[0]);
+      // Start & End Dots
+      const startC = toPx(pts[0]);
       ctx.fillStyle = '#34d399';
       ctx.beginPath();
-      ctx.arc(pStart.x, pStart.y, 5, 0, Math.PI * 2);
+      ctx.arc(startC.x, startC.y, 5, 0, Math.PI * 2);
       ctx.fill();
 
-      // End Corner Dot (Rose)
-      const pEnd = toPx(pts[pts.length - 1]);
+      const endC = toPx(pts[pts.length - 1]);
       ctx.fillStyle = '#fb7185';
       ctx.beginPath();
-      ctx.arc(pEnd.x, pEnd.y, 5, 0, Math.PI * 2);
+      ctx.arc(endC.x, endC.y, 5, 0, Math.PI * 2);
       ctx.fill();
 
-      // Live Gymnast Marker Pulse
+      // Active Gymnast Pulse Marker
       ctx.fillStyle = 'rgba(56, 189, 248, 0.35)';
       ctx.beginPath();
       ctx.arc(curX, curY, 12, 0, Math.PI * 2);
@@ -1655,12 +2382,11 @@
           } else if (state.stepIndex < routine.moves.length - 1) {
             state.stepIndex += 1;
             state.stepElapsed = 0;
-            syncUI();
+            syncAllUI();
           } else {
-            // End of routine: pause cleanly on final salute
             state.stepElapsed = move.duration;
             state.isPlaying = false;
-            syncUI();
+            syncAllUI();
           }
         }
       }
@@ -1668,25 +2394,23 @@
       const activeMove = ROUTINES[state.routineIndex].moves[state.stepIndex];
       const progress = clamp01(state.stepElapsed / activeMove.duration);
 
-      // Update scrubber UI
       const pct = Math.round(progress * 100);
       scrubberFillEl.style.width = `${pct}%`;
-      percentLabelEl.textContent = `${pct}%`;
+      percentTextEl.textContent = `${pct}%`;
 
-      // Evaluate biomechanical pose & draw canvases
       const { pose, phaseLabel, holdRemaining } = getGymnastPose(activeMove.type, progress, activeMove.hold);
-      phaseBadgeEl.textContent = `Phase : ${phaseLabel}`;
+      canvasPhasePillEl.textContent = phaseLabel;
 
       if (holdRemaining > 0) {
-        holdOverlayEl.classList.remove('hidden');
-        holdOverlayEl.classList.add('flex');
-        holdOverlayTextEl.textContent = `Maintien : ${holdRemaining.toFixed(1)}s`;
+        holdBadgeEl.classList.remove('hidden');
+        holdBadgeEl.classList.add('flex');
+        holdBadgeTextEl.textContent = `Maintien : ${holdRemaining.toFixed(1)}s / ${activeMove.hold.toFixed(1)}s`;
       } else {
-        holdOverlayEl.classList.add('hidden');
-        holdOverlayEl.classList.remove('flex');
+        holdBadgeEl.classList.add('hidden');
+        holdBadgeEl.classList.remove('flex');
       }
 
-      drawGymnastStage(pose, phaseLabel, holdRemaining, activeMove);
+      drawGymnastStage(pose, holdRemaining, activeMove);
       drawFloorMap(progress);
 
       requestAnimationFrame(animate);
@@ -1700,20 +2424,19 @@
     btnPlayPause.addEventListener('click', () => {
       const routine = ROUTINES[state.routineIndex];
       const move = routine.moves[state.stepIndex];
-      // If finished at very end, replay from start
       if (!state.isPlaying && state.stepIndex === routine.moves.length - 1 && state.stepElapsed >= move.duration - 0.05) {
         state.stepIndex = 0;
         state.stepElapsed = 0;
       }
       state.isPlaying = !state.isPlaying;
-      syncUI();
+      syncAllUI();
     });
 
     btnRestart.addEventListener('click', () => {
       state.stepIndex = 0;
       state.stepElapsed = 0;
       state.isPlaying = true;
-      syncUI();
+      syncAllUI();
     });
 
     btnPrev.addEventListener('click', () => {
@@ -1723,27 +2446,18 @@
         state.stepIndex = Math.max(0, state.stepIndex - 1);
         state.stepElapsed = 0;
       }
-      syncUI();
+      syncAllUI();
     });
 
     btnNext.addEventListener('click', () => {
       const routine = ROUTINES[state.routineIndex];
       state.stepIndex = Math.min(routine.moves.length - 1, state.stepIndex + 1);
       state.stepElapsed = 0;
-      syncUI();
+      syncAllUI();
     });
 
-    btnLoopStep.addEventListener('click', () => {
-      state.loopStep = !state.loopStep;
-      loopStatusText.textContent = state.loopStep ? 'ON' : 'OFF';
-      loopStatusText.className = state.loopStep ? 'text-sky-400 font-bold' : 'text-slate-400';
-      btnLoopStep.classList.toggle('border-sky-500/60', state.loopStep);
-      btnLoopStep.classList.toggle('bg-sky-500/10', state.loopStep);
-    });
-
-    btnToggleStickFigure.addEventListener('click', () => {
-      state.showJoints = !state.showJoints;
-      jointsLabel.textContent = state.showJoints ? 'Repères: ON' : 'Repères: OFF';
+    chkLoopStep.addEventListener('change', (e) => {
+      state.loopStep = e.target.checked;
     });
 
     speedButtons.forEach(btn => {
@@ -1752,13 +2466,22 @@
         speedButtons.forEach(b => {
           const active = b === btn;
           b.className = active
-            ? 'speed-btn px-2.5 py-1 rounded-lg bg-sky-500 text-slate-950 font-bold transition'
-            : 'speed-btn px-2.5 py-1 rounded-lg text-slate-400 hover:text-white transition';
+            ? 'speed-btn px-2.5 py-1 rounded-lg bg-blue-600 text-white transition'
+            : 'speed-btn px-2 py-1 rounded-lg text-slate-400 hover:text-white transition';
         });
       });
     });
 
-    // Scrubber click / drag to scrub within current move
+    phaseJumpButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const targetRatio = parseFloat(btn.dataset.phase);
+        const move = ROUTINES[state.routineIndex].moves[state.stepIndex];
+        state.stepElapsed = targetRatio * move.duration;
+        state.isPlaying = false;
+        syncAllUI();
+      });
+    });
+
     scrubberTrackEl.addEventListener('click', (e) => {
       const rect = scrubberTrackEl.getBoundingClientRect();
       const ratio = clamp01((e.clientX - rect.left) / rect.width);
@@ -1766,7 +2489,31 @@
       state.stepElapsed = ratio * move.duration;
     });
 
-    // Keyboard shortcuts (Space = Play/Pause, Left/Right = Prev/Next step)
+    btnToggleGhost.addEventListener('click', () => {
+      state.showGhost = !state.showGhost;
+      ghostLabel.textContent = state.showGhost ? 'Silhouette Repère: ON' : 'Silhouette Repère: OFF';
+    });
+
+    btnToggleTrajectory.addEventListener('click', () => {
+      state.showTrajectory = !state.showTrajectory;
+      trajLabel.textContent = state.showTrajectory ? 'Trajectoire: ON' : 'Trajectoire: OFF';
+    });
+
+    btnToggleSummaryTable.addEventListener('click', () => {
+      state.showSummaryTable = !state.showSummaryTable;
+      summaryTableSection.classList.toggle('hidden', !state.showSummaryTable);
+      summaryTableBtnLabel.textContent = state.showSummaryTable
+        ? 'Masquer le Tableau Récapitulatif'
+        : 'Voir le Tableau Récapitulatif (7 éléments)';
+      if (state.showSummaryTable) renderSummaryTable();
+    });
+
+    btnCloseSummaryTable.addEventListener('click', () => {
+      state.showSummaryTable = false;
+      summaryTableSection.classList.add('hidden');
+      summaryTableBtnLabel.textContent = 'Voir le Tableau Récapitulatif (7 éléments)';
+    });
+
     window.addEventListener('keydown', (e) => {
       if (e.code === 'Space') {
         e.preventDefault();
@@ -1778,10 +2525,9 @@
       }
     });
 
-    // Initialize on load
     window.onload = function () {
       renderRoutineTabs();
-      syncUI();
+      syncAllUI();
       requestAnimationFrame(animate);
     };
   </script>
